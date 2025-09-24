@@ -1,0 +1,2 @@
+domain,pages,extracted,tp,fp,fn,precision,recall,f1
+auto,2689,2689,1227,1462,0,45.63,100.0,62.67

@@ -1,0 +1,4328 @@
+{
+  "thenerds-0000.html": {
+    "35": {
+      "label": "model",
+      "text": "Samsung NV3 Point & Shoot Digital Camera - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $141.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "thenerds-0001.html": {
+    "35": {
+      "label": "model",
+      "text": "Sakar 14097-Heart Point & Shoot Digital Camera"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $11.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GIRL GEAR"
+    }
+  },
+  "thenerds-0002.html": {
+    "35": {
+      "label": "model",
+      "text": "VuPoint Solutions DC-WPC-ST531T-VP Point & Shoot Digital Camera"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $66.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "VUPOINT SOLUTIONS"
+    }
+  },
+  "thenerds-0003.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FX55 Point & Shoot Digital Camera - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $299.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0004.html": {
+    "35": {
+      "label": "model",
+      "text": "Agfa DC-8330i Digital Camera - Black"
+    },
+    "60": {
+      "label": "price",
+      "text": "Price: $137.99"
+    },
+    "56": {
+      "label": "manufacturer",
+      "text": "VISTAQUEST"
+    }
+  },
+  "thenerds-0005.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix J50 Point & Shoot Digital Camera"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $124.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0006.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FX500 Point & Shoot Digital Camera - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $208.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0007.html": {
+    "35": {
+      "label": "model",
+      "text": "Argus bean Carabiner Point & Shoot Digital Camera - Green"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $50.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "VISIONTEK"
+    }
+  },
+  "thenerds-0008.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-LX3 Point & Shoot Digital Camera - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $499.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0009.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FX37 Point & Shoot Digital Camera - White"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $299.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0010.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FX37 Point & Shoot Digital Camera - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $299.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0011.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FX37 Point & Shoot Digital Camera - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $263.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0012.html": {
+    "35": {
+      "label": "model",
+      "text": "Cobra DC150 Point & Shoot Digital Camera - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $20.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "COBRA ELECTRONICS"
+    }
+  },
+  "thenerds-0013.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam 8025 Digital Camera"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $60.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "VIVITAR"
+    }
+  },
+  "thenerds-0014.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-FS10 Point & Shoot Digital Camera - Gray"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $141.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0015.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix A150 Point & Shoot Digital Camera - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $99.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0016.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD960 IS Digital Camera - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $277.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0017.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot D10 Point & Shoot Digital Camera - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $311.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0018.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FX580 Point & Shoot Digital Camera - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $307.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0019.html": {
+    "35": {
+      "label": "model",
+      "text": "VuPoint Solutions DC-ST12G-VP 3-in-1 Keychain Point & Shoot Digital Camera - Green"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $10.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "VUPOINT SOLUTIONS"
+    }
+  },
+  "thenerds-0020.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FX580 Point & Shoot Digital Camera - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $307.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0021.html": {
+    "35": {
+      "label": "model",
+      "text": "EasyShare Z915 Point & Shoot Digital Camera - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $195.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0022.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare C180 Digital Camera - Teal"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $92.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0023.html": {
+    "35": {
+      "label": "model",
+      "text": "Polaroid PoGo Instant Digital Camera - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $216.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "POLAROID CORPORATION"
+    }
+  },
+  "thenerds-0024.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam 5024 Point & Shoot Digital Camera - 5.1 Megapixel - 2.40\" Active Matrix TFT Color LCD"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $51.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "VIVITAR"
+    }
+  },
+  "thenerds-0025.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-S12 Point & Shoot Digital Camera - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $114.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0026.html": {
+    "35": {
+      "label": "model",
+      "text": "Refurbished - Cyber-shot DSC-W180 Point & Shoot Digital Camera -"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $90.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SONY"
+    }
+  },
+  "thenerds-0027.html": {
+    "35": {
+      "label": "model",
+      "text": "Sony Cyber-shot DSC-TX1 Point & Shoot Digital Camera - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $354.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SONY"
+    }
+  },
+  "thenerds-0028.html": {
+    "35": {
+      "label": "model",
+      "text": "EasyShare C190 Point & Shoot Digital Camera - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $109.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0029.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S70 Point & Shoot Digital Camera - Champagne, Brown"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $230.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0030.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S1000PJ Point & Shoot Digital Camera - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $333.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0031.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD980 IS Point & Shoot Digital Camera - Gold"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $244.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0032.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD980 IS Point & Shoot Digital Camera - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $227.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0033.html": {
+    "35": {
+      "label": "model",
+      "text": "Sony Cyber-shot DSC-WX1 Point & Shoot Digital Camera - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $320.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SONY"
+    }
+  },
+  "thenerds-0034.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD980 IS Point & Shoot Digital Camera - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $244.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0035.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD980 IS Point & Shoot Digital Camera - Purple"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $227.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0036.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot S90 Point & Shoot Digital Camera"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $395.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0037.html": {
+    "35": {
+      "label": "model",
+      "text": "VistaQuest VQ-7220 Point & Shoot Digital Camera - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $50.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "VISTAQUEST"
+    }
+  },
+  "thenerds-0038.html": {
+    "35": {
+      "label": "model",
+      "text": "VQ-1024 Point & Shoot Digital Camera - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $54.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "VISTAQUEST"
+    }
+  },
+  "thenerds-0039.html": {
+    "35": {
+      "label": "model",
+      "text": "GE A1255 Point & Shoot Digital Camera - 12.2 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $87.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0040.html": {
+    "35": {
+      "label": "model",
+      "text": "GE A1255 Point & Shoot Digital Camera - 12.2 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $87.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0041.html": {
+    "35": {
+      "label": "model",
+      "text": "GE A1255 Point & Shoot Digital Camera - 12.2 Megapixel - 2.70\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $87.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0042.html": {
+    "35": {
+      "label": "model",
+      "text": "General Imaging C1233 12.4 Megapixel - Point & Shoot Digital Camera - 15.72 mm - 5.24 mm - 2.4\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $87.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0043.html": {
+    "35": {
+      "label": "model",
+      "text": "General Imaging G5WP Point & Shoot Digital Camera - 12.2 Megapixel - 2.7\" Active Matrix TFT Color LCD - Graphite Gray"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $160.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0044.html": {
+    "35": {
+      "label": "model",
+      "text": "General Imaging G5WP Point & Shoot Digital Camera - 12.2 Megapixel - 2.7\" Active Matrix TFT Color LCD - Ocean Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $160.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0045.html": {
+    "35": {
+      "label": "model",
+      "text": "General Imaging C1233 12.4 Megapixel - Point & Shoot Digital Camera - 15.72 mm - 5.24 mm - 2.4\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $87.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0046.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z35 Point & Shoot Digital Camera - 12.1 Megapixel - 2.50\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $94.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0047.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z35 Point & Shoot Digital Camera - 12.1 Megapixel - 2.50\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $94.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0048.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z35 Point & Shoot Digital Camera - 12.1 Megapixel - 2.50\" Active Matrix TFT Color LCD - Purple"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $94.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0049.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z35 Point & Shoot Digital Camera - 12.1 Megapixel - 2.50\" Active Matrix TFT Color LCD - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $94.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0050.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z35 Point & Shoot Digital Camera - 12.1 Megapixel - 2.50\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $94.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0051.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z550 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $135.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0052.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z550 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $135.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0053.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z2000 Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $170.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0054.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z2000 Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Active Matrix TFT Color LCD - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $170.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0055.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z2000 Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $170.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0056.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z2000 Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $170.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0057.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z2000 Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Active Matrix TFT Color LCD - Violet"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $170.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0058.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-S8 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $109.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0059.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-S8 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $109.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0060.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-S8 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $109.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0061.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-S8 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Purple"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $109.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0062.html": {
+    "35": {
+      "label": "model",
+      "text": "VistaQuest VQ8900 Point & Shoot Digital Camera - 8 Megapixel - 2.4\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $54.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "VISTAQUEST"
+    }
+  },
+  "thenerds-0063.html": {
+    "35": {
+      "label": "model",
+      "text": "VistaQuest VQ-8950 Point & Shoot Digital Camera - 8 Megapixel - 2.7\" Active Matrix TFT Color LCD - Purple"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $59.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "VISTAQUEST"
+    }
+  },
+  "thenerds-0064.html": {
+    "35": {
+      "label": "model",
+      "text": "VistaQuest VQ-8950 Point & Shoot Digital Camera - 8 Megapixel - 2.7\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $59.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "VISTAQUEST"
+    }
+  },
+  "thenerds-0065.html": {
+    "35": {
+      "label": "model",
+      "text": "Sakar 94045 Point & Shoot Digital Camera"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $13.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0066.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD4000 IS 10 Megapixel - Point & Shoot Digital Camera - 4.90 mm - 18.60 mm - 3\" Active Matrix TFT Color LCD - Black"
+    },
+    "60": {
+      "label": "price",
+      "text": "Price: $293.99"
+    },
+    "56": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0067.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD4000 IS 10 Megapixel Point & Shoot Digital Camera - 4.90 mm-18.60 mm - 3\" Active Matrix TFT Color LCD - Silver"
+    },
+    "60": {
+      "label": "price",
+      "text": "Price: $293.99"
+    },
+    "56": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0068.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD4000 IS 10 Megapixel - Point & Shoot Digital Camera - 4.90 mm - 18.60 mm - 3\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $293.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0069.html": {
+    "35": {
+      "label": "model",
+      "text": "VistaQuest VQ5218 Point & Shoot Digital Camera - 5 Megapixel - 1.8\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $39.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "VISTAQUEST"
+    }
+  },
+  "thenerds-0070.html": {
+    "35": {
+      "label": "model",
+      "text": "VistaQuest VQ5218 Point & Shoot Digital Camera - 5 Megapixel - 1.8\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $39.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "VISTAQUEST"
+    }
+  },
+  "thenerds-0071.html": {
+    "35": {
+      "label": "model",
+      "text": "VistaQuest VQ5218 Point & Shoot Digital Camera - 5 Megapixel - 1.8\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $39.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "VISTAQUEST"
+    }
+  },
+  "thenerds-0072.html": {
+    "35": {
+      "label": "model",
+      "text": "Disney Interactive Pix Jr. Point & Shoot Digital Camera - 1.3 Megapixel - 1.5\" Color LCD - My Friends Tigger & Pooh"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $24.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "DISNEY"
+    }
+  },
+  "thenerds-0073.html": {
+    "35": {
+      "label": "model",
+      "text": "Polaroid i1437 14 Megapixel Compact Camera - Red"
+    },
+    "60": {
+      "label": "price",
+      "text": "Price: $87.99"
+    },
+    "56": {
+      "label": "manufacturer",
+      "text": "POLAROID CORPORATION"
+    }
+  },
+  "thenerds-0074.html": {
+    "35": {
+      "label": "model",
+      "text": "Olympus Stylus 1040 Point & Shoot Digital Camera - 10 Megapixel - 2.7\" Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $136.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "OLYMPUS"
+    }
+  },
+  "thenerds-0075.html": {
+    "35": {
+      "label": "model",
+      "text": "Intova CP9 9 Megapixel Compact Camera-7.10 mm - 2.5\" LCD"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $97.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "INTERNATIONAL INNOVATIONS"
+    }
+  },
+  "thenerds-0076.html": {
+    "35": {
+      "label": "model",
+      "text": "HP PW550 Point & Shoot Digital Camera - 12.2 Megapixel - 2.7\" Color LCD - Touchscreen: Yes"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $148.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "HEWLETT-PACKARD"
+    }
+  },
+  "thenerds-0077.html": {
+    "35": {
+      "label": "model",
+      "text": "HP PW550 Point & Shoot Digital Camera - 12.2 Megapixel - 2.7\" Color LCD - Touchscreen: Yes"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $148.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "HEWLETT-PACKARD"
+    }
+  },
+  "thenerds-0078.html": {
+    "35": {
+      "label": "model",
+      "text": "VistaQuest VQ8900 Point & Shoot Digital Camera - 8 Megapixel - 2.4\" Active Matrix TFT Color LCD - Purple"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $54.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "VISTAQUEST"
+    }
+  },
+  "thenerds-0079.html": {
+    "35": {
+      "label": "model",
+      "text": "GE Power E1486TW 14.1 Megapixel Point & Shoot Digital Camera - 5.10 mm-40.80 mm - 3\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $160.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0080.html": {
+    "35": {
+      "label": "model",
+      "text": "General Imaging E1486TW 14.1 Megapixel Compact Camera - 5.10 mm-40.80 mm - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $160.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0081.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam X029 10.1 Megapixel Compact Camera-7.45 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $57.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0082.html": {
+    "35": {
+      "label": "model",
+      "text": "Polaroid i1437 14 Megapixel - Point & Shoot Digital Camera - 2.7\" Active Matrix TFT Color LCD - Titanium"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $87.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "POLAROID CORPORATION"
+    }
+  },
+  "thenerds-0083.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M590 14 Megapixel Compact Camera - 2.7\" LCD - Purple"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $181.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0084.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M590 14 Megapixel Point & Shoot Digital Camera - 2.7\" LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $187.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0085.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M590 14 Megapixel Compact Camera - 2.7\" LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $187.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0086.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M590 14 Megapixel Compact Camera - 2.7\" LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $181.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0087.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix Z800EXR 12 Megapixel Compact Camera - 6.40 mm-32 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $197.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0088.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix Z800EXR 12 Megapixel Compact Camera - 6.40 mm-32 mm - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $197.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0089.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix Z800EXR 12 Megapixel Compact Camera - 6.40 mm-32 mm - 3.5\" LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $197.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0090.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix Z800EXR 12 Megapixel Compact Camera - 6.40 mm-32 mm - 3.5\" LCD - Gold"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $197.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0091.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix F300EXR 12 Megapixel Compact Camera - 4.40 mm-66 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $285.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0092.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix JX280 14.1 Megapixel Compact Camera - 5 mm-25 mm - 2.7\" LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $130.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0093.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare C143 12 Megapixel Compact Camera - Green"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $75.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0094.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare C143 12 Megapixel Compact Camera - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $75.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0095.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FX75 14.1 Megapixel Compact Camera - 4.30 mm-21.50 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $318.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0096.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare C195 14 Megapixel Compact Camera - Purple"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $92.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0097.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare C195 14 Megapixel Compact Camera - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $92.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0098.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-S200 14.1 Megapixel Compact Camera - 4.90 mm-19.60 mm - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $162.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0099.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-S200 14.1 Megapixel Compact Camera - 4.90 mm-19.60 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $162.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0100.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-S200 14.1 Megapixel Compact Camera - 4.90 mm-19.60 mm - Orange"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $162.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0101.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-S200 14.1 Megapixel Compact Camera - 4.90 mm-19.60 mm - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $162.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0102.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix REAL 3D W3 10 Megapixel Compact Camera - 6.30 mm-18.90 mm (Lens 1), 6.30 mm-18.90 mm (Lens 2) - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $431.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0103.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot S95 10 Megapixel Compact Camera - 6 mm-22.50 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $390.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0104.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SX130 IS 12.1 Megapixel Compact Camera - 5 mm-60 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $244.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0105.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD4500 IS 10 Megapixel Compact Camera - 6.30 mm-63 mm - Brown"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $342.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0106.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FX75 14.1 Megapixel Compact Camera - 4.30 mm-21.50 mm - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $318.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0107.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-TS10 14.1 Megapixel Compact Camera - 6.30 mm-25.20 mm - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $265.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0108.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-TS10 14.1 Megapixel Compact Camera - 6.30 mm-25.20 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $265.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0109.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-TS10 14.1 Megapixel Compact Camera - 6.30 mm-25.20 mm - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $265.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0110.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z800 14.1 Megapixel Compact Camera - 4.90 mm-19.60 mm - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $135.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0111.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z800 14.1 Megapixel Compact Camera - 4.90 mm-19.60 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $135.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0112.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z800 14.1 Megapixel Compact Camera - 4.90 mm-19.60 mm - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $135.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0113.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-Z800 14.1 Megapixel Compact Camera - 4.90 mm-19.60 mm - Yellow"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $135.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0114.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S1100pj 14.1 Megapixel Compact Camera - 5 mm-25 mm - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $324.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0115.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S1100pj 14.1 Megapixel Compact Camera - 5 mm-25 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $324.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0116.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S1100pj 14.1 Megapixel Compact Camera - 5 mm-25 mm - Green"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $324.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0117.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S1100pj 14.1 Megapixel Compact Camera - 5 mm-25 mm - Violet"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $324.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0118.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-TS10 14.1 Megapixel Compact Camera - 6.30 mm-25.20 mm - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $265.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0119.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam T328 12.1 Megapixel Compact Camera - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $60.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0120.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam T328 12.1 Megapixel Compact Camera - Purple"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $60.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0121.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam X327 10.1 Megapixel Compact Camera - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $51.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0122.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam X327 10.1 Megapixel Compact Camera - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $51.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0123.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam X327 10 Megapixel Compact Camera - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $51.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0124.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam X327 10 Megapixel Compact Camera - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $51.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0125.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam 7022 7.1 Megapixel Compact Camera-7.45 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $44.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0126.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam 7022 7.1 Megapixel Compact Camera-7.45 mm - Graphite"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $44.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0127.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam 7022 7.1 Megapixel Compact Camera-7.45 mm - Strawberry"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $44.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0128.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam 7024 7.1 Megapixel Compact Camera-7.45 mm"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $46.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0129.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam 7024 7.1 Megapixel Compact Camera-7.45 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $46.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0130.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam 7024 7.1 Megapixel Compact Camera-7.45 mm - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $46.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0131.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam 7028 7 Megapixel Compact Camera-7.45 mm"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $46.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0132.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam 7028 7 Megapixel Compact Camera-7.45 mm - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $46.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0133.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam T324N 12.1 Megapixel Compact Camera - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $71.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0134.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam T324N 12.1 Megapixel Compact Camera - Strawberry"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $71.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0135.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam X014 10.1 Megapixel Compact Camera-7.23 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $54.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0136.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam X014 10.1 Megapixel Compact Camera-7.23 mm - Strawberry"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $54.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0137.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam X018 10.1 Megapixel Compact Camera-7.23 mm - Graphite"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $54.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0138.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam X024 10.1 Megapixel Compact Camera - Burgundy"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $54.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0139.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam X024 10.1 Megapixel Compact Camera - Turquoise"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $54.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0140.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam X029 10.1 Megapixel Compact Camera-7 mm - Graphite"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $57.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0141.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam F536 14 Megapixel Compact Camera - 6 mm-18 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $93.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0142.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot A495 10 Megapixel Compact Camera - 6.60 mm-21.60 mm - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $124.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0143.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD1300 IS 12.1 Megapixel Compact Camera - 5 mm-20 mm - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $199.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0144.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD1400 IS 14.1 Megapixel Compact Camera - 5 mm-20 mm - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $271.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0145.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD3500 IS 14.1 Megapixel Compact Camera - 4.30 mm-21.50 mm - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $357.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0146.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SX120 IS 10 Megapixel Compact Camera - 6 mm-60 mm - Black, Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $434.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0147.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S8100 12.1 Megapixel Compact Camera - 5.40 mm-54 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $288.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0148.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S80 14.1 Megapixel Compact Camera - 6.30 mm-31.50 mm - Silver, Brown"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $316.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0149.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S80 14.1 Megapixel Compact Camera - 6.30 mm-31.50 mm - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $316.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0150.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S80 14.1 Megapixel Compact Camera - 6.30 mm-31.50 mm - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $316.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0151.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S80 14.1 Megapixel Compact Camera - 6.30 mm-31.50 mm - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $316.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0152.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S80 14.1 Megapixel Compact Camera - 6.30 mm-31.50 mm - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $316.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0153.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S80 14.1 Megapixel Compact Camera - 6.30 mm-31.50 mm - Gold"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $305.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0154.html": {
+    "35": {
+      "label": "model",
+      "text": "VistaQuest VQ-1224 Point & Shoot Digital Camera"
+    },
+    "60": {
+      "label": "price",
+      "text": "Price: $61.99"
+    },
+    "56": {
+      "label": "manufacturer",
+      "text": "VISTAQUEST"
+    }
+  },
+  "thenerds-0155.html": {
+    "35": {
+      "label": "model",
+      "text": "VistaQuest VQ-2014 Point & Shoot Digital Camera"
+    },
+    "60": {
+      "label": "price",
+      "text": "Price: $30.99"
+    },
+    "56": {
+      "label": "manufacturer",
+      "text": "VISTAQUEST"
+    }
+  },
+  "thenerds-0156.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam VX018 Point & Shoot Digital Camera - 10.1 Megapixel - 1.8\" Active Matrix TFT Color LCD - Black"
+    },
+    "60": {
+      "label": "price",
+      "text": "Price: $60.99"
+    },
+    "56": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0157.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam VX029 10.1 Megapixel Compact Camera - Strawberry"
+    },
+    "60": {
+      "label": "price",
+      "text": "Price: $57.99"
+    },
+    "56": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0158.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam VX029 Point & Shoot Digital Camera - 10.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Grape"
+    },
+    "60": {
+      "label": "price",
+      "text": "Price: $65.99"
+    },
+    "56": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0159.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam VX029 Point & Shoot Digital Camera - 10.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Graphite"
+    },
+    "60": {
+      "label": "price",
+      "text": "Price: $65.99"
+    },
+    "56": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0160.html": {
+    "35": {
+      "label": "model",
+      "text": "Vivitar ViviCam V7024 Point & Shoot Digital Camera - 7.1 Megapixel - 2.4\" Active Matrix TFT Color LCD - Strawberry"
+    },
+    "60": {
+      "label": "price",
+      "text": "Price: $46.99"
+    },
+    "56": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0161.html": {
+    "35": {
+      "label": "model",
+      "text": "Sakar 95085 Point & Shoot Digital Camera"
+    },
+    "60": {
+      "label": "price",
+      "text": "Price: $19.99"
+    },
+    "56": {
+      "label": "manufacturer",
+      "text": "SAKAR INTERNATIONAL, INC."
+    }
+  },
+  "thenerds-0162.html": {
+    "35": {
+      "label": "model",
+      "text": "GE J1250 Point & Shoot Digital Camera - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $132.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0163.html": {
+    "35": {
+      "label": "model",
+      "text": "t1235 Point & Shoot Digital Camera - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $128.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "POLAROID CORPORATION"
+    }
+  },
+  "thenerds-0164.html": {
+    "35": {
+      "label": "model",
+      "text": "Polaroid i1237 Point & Shoot Digital Camera - 12 Megapixel - 2.7\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $71.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "POLAROID CORPORATION"
+    }
+  },
+  "thenerds-0165.html": {
+    "35": {
+      "label": "model",
+      "text": "Polaroid t1232 Point & Shoot Digital Camera - 12 Megapixel - 3\" Color LCD - Midnight Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $117.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "POLAROID CORPORATION"
+    }
+  },
+  "thenerds-0166.html": {
+    "35": {
+      "label": "model",
+      "text": "Casio Exilim EX-G1 Point & Shoot Digital Camera - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $190.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "thenerds-0167.html": {
+    "35": {
+      "label": "model",
+      "text": "Sony Cyber-shot DSC-W330 Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Color LCD"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $148.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SONY"
+    }
+  },
+  "thenerds-0168.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot A3000 IS Point & Shoot Digital Camera - 10 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $148.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0169.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot A3100 IS Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $157.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0170.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot A3100 IS Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $157.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0171.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot A3100 IS Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $157.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0172.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot A495 Point & Shoot Digital Camera - 10 Megapixel - 2.50\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $108.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0173.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot A495 Point & Shoot Digital Camera - 10 Megapixel - 2.50\" LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $108.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0174.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot A495 Point & Shoot Digital Camera - 10 Megapixel - 2.50\" LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $108.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0175.html": {
+    "35": {
+      "label": "model",
+      "text": "Sony Cyber-shot DSC-W350 14.1 Megapixel Compact Camera - 4.70 mm-18.80 mm - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $185.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SONY"
+    }
+  },
+  "thenerds-0176.html": {
+    "35": {
+      "label": "model",
+      "text": "Sony Cyber-shot DSC-S2100 Point & Shoot Digital Camera - 12.1 Megapixel - 3\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $100.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SONY"
+    }
+  },
+  "thenerds-0177.html": {
+    "35": {
+      "label": "model",
+      "text": "Sony Cyber-shot DSC-W310 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $126.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SONY"
+    }
+  },
+  "thenerds-0178.html": {
+    "35": {
+      "label": "model",
+      "text": "Sony Cyber-shot DSC-W370 14.1 Megapixel Compact Camera - 6 mm-42 mm - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $213.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SONY"
+    }
+  },
+  "thenerds-0179.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M580 Point & Shoot Digital Camera - 14 Megapixel - 3\" Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $154.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0180.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M575 Point & Shoot Digital Camera - 14 Megapixel - 3\" Color LCD - Green"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $142.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0181.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare Z981 Point & Shoot Digital Camera - 14 Megapixel - 3\" Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $269.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0182.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M575 Point & Shoot Digital Camera - 14 Megapixel - 3\" Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $136.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0183.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M550 Point & Shoot Digital Camera - 12 Megapixel - 2.7\" Color LCD - Tan"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $113.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0184.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M530 Point & Shoot Digital Camera - 12 Megapixel - 2.70\" Color LCD - Green"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $92.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0185.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M580 Point & Shoot Digital Camera - 14 Megapixel - 3\" Color LCD - Purple"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $182.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0186.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M580 Point & Shoot Digital Camera - 14 Megapixel - 3\" Color LCD - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $154.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0187.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M530 Point & Shoot Digital Camera - 12 Megapixel - 2.70\" Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $92.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0188.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M550 Point & Shoot Digital Camera - 12 Megapixel - 2.70\" Color LCD - Dark Gray"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $109.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0189.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M575 Point & Shoot Digital Camera - 14 Megapixel - 3\" Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $136.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0190.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare C142 Point & Shoot Digital Camera - 10 Megapixel - 2.50\" Color LCD - Green"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $70.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0191.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M550 Point & Shoot Digital Camera - 12 Megapixel - 2.7\" Color LCD - Purple"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $113.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0192.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M530 Point & Shoot Digital Camera - 12 Megapixel - 2.70\" Color LCD - Carbon"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $88.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0193.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M550 Point & Shoot Digital Camera - 12 Megapixel - 2.70\" Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $109.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0194.html": {
+    "35": {
+      "label": "model",
+      "text": "Olympus Stylus Tough 3000 Point & Shoot Digital Camera - 12 Megapixel - 2.70\" LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $188.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "OLYMPUS"
+    }
+  },
+  "thenerds-0195.html": {
+    "35": {
+      "label": "model",
+      "text": "Olympus Stylus Tough 3000 Point & Shoot Digital Camera - 12 Megapixel - 2.70\" LCD - Green"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $188.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "OLYMPUS"
+    }
+  },
+  "thenerds-0196.html": {
+    "35": {
+      "label": "model",
+      "text": "Olympus Stylus Tough 3000 Point & Shoot Digital Camera - 12 Megapixel - 2.70\" LCD - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $187.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "OLYMPUS"
+    }
+  },
+  "thenerds-0197.html": {
+    "35": {
+      "label": "model",
+      "text": "Pentax Optio I-10 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Pearl White"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $123.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PENTAX U.S.A"
+    }
+  },
+  "thenerds-0198.html": {
+    "35": {
+      "label": "model",
+      "text": "Pentax Optio H90 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Matte Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $122.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PENTAX U.S.A"
+    }
+  },
+  "thenerds-0199.html": {
+    "35": {
+      "label": "model",
+      "text": "Pentax Optio H90 12.1 Megapixel Compact Camera - 5.10 mm-25.50 mm - Matte Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $141.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PENTAX U.S.A"
+    }
+  },
+  "thenerds-0200.html": {
+    "35": {
+      "label": "model",
+      "text": "Pentax Optio H90 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - White"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $122.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PENTAX U.S.A"
+    }
+  },
+  "thenerds-0201.html": {
+    "35": {
+      "label": "model",
+      "text": "Pentax Optio I-10 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $123.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PENTAX U.S.A"
+    }
+  },
+  "thenerds-0202.html": {
+    "35": {
+      "label": "model",
+      "text": "Pentax Optio H90 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver, Orange"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $122.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PENTAX U.S.A"
+    }
+  },
+  "thenerds-0203.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak EasyShare M530 Point & Shoot Digital Camera - 12.2 Megapixel - 2.70\" Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $88.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0204.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FH1 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $137.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0205.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FH1 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $137.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0206.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FH1 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $137.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0207.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FH1 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $137.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0208.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FH20 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $176.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0209.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FH20 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $176.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0210.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FH20 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $176.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0211.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FH20 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $176.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0212.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FH20 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Violet"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $176.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0213.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FH3 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $146.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0214.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FH3 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $146.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0215.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FP1 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $141.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0216.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FP1 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Orange"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $141.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0217.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FP1 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Green"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $141.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0218.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FP1 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $141.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0219.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FP1 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $141.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0220.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FP1 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $141.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0221.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FP3 Point & Shoot Digital Camera - 14.1 Megapixel - 3\" LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $214.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0222.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FP3 Point & Shoot Digital Camera - 14.1 Megapixel - 3\" LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $182.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0223.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FP3 Point & Shoot Digital Camera - 14.1 Megapixel - 3\" LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $182.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0224.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FP3 Point & Shoot Digital Camera - 14.1 Megapixel - 3\" LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $182.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0225.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-TS2 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $360.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0226.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-TS2 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Orange"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $360.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0227.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-TS2 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $360.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0228.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-TS2 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Yellow"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $360.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0229.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-ZR3 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $297.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0230.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-ZR3 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $297.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0231.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-ZR3 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $297.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0232.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-ZR3 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $297.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0233.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-ZS5 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $273.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0234.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-ZS5 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $273.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0235.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-ZS7 Point & Shoot Digital Camera - 12.1 Megapixel - 3\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $335.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0236.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-ZS7 Point & Shoot Digital Camera - 12.1 Megapixel - 3\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $335.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0237.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-ZS7 Point & Shoot Digital Camera - 12.1 Megapixel - 3\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $335.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0238.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-F2 Point & Shoot Digital Camera - 10.1 Megapixel - 2.50\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $107.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0239.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-F3 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $143.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0240.html": {
+    "35": {
+      "label": "model",
+      "text": "Pentax Optio W90 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Green"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $252.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PENTAX U.S.A"
+    }
+  },
+  "thenerds-0241.html": {
+    "35": {
+      "label": "model",
+      "text": "Pentax Optio W90 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $252.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PENTAX U.S.A"
+    }
+  },
+  "thenerds-0242.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix F80EXR Point & Shoot Digital Camera - 12 Megapixel - 3\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $241.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0243.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix Z700EXR Point & Shoot Digital Camera - 12 Megapixel - 3.50\" Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $216.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0244.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix Z700EXR Point & Shoot Digital Camera - 12 Megapixel - 3.50\" Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $216.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0245.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix Z700EXR Point & Shoot Digital Camera - 12 Megapixel - 3.50\" Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $200.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0246.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix JZ300 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $156.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0247.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix JV100 Point & Shoot Digital Camera - 12.2 Megapixel - 2.70\" Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $90.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0248.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix AV100 Point & Shoot Digital Camera - 12.2 Megapixel - 2.70\" Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $82.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0249.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix AX200 Point & Shoot Digital Camera - 12.2 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $83.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0250.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix Z70 Point & Shoot Digital Camera - 12.2 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $109.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0251.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix Z70 Point & Shoot Digital Camera - 12.2 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $109.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0252.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix Z70 Point & Shoot Digital Camera - 12.2 Megapixel - 2.70\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $109.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0253.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix Z70 Point & Shoot Digital Camera - 12.2 Megapixel - 2.70\" Active Matrix TFT Color LCD - Raspberry Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $109.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0254.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix XP10 Point & Shoot Digital Camera - 12.2 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $156.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0255.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix XP10 Point & Shoot Digital Camera - 12.2 Megapixel - 2.7\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $156.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0256.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix P100 Point & Shoot Digital Camera - 10.3 Megapixel - 3\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $370.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0257.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S6000 Point & Shoot Digital Camera - 14.2 Megapixel - 2.70\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $194.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0258.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S4000 Point & Shoot Digital Camera - 12 Megapixel - 3\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $168.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0259.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S4000 Point & Shoot Digital Camera - 12 Megapixel - 3\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $167.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0260.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S4000 Point & Shoot Digital Camera - 12 Megapixel - 3\" Active Matrix TFT Color LCD - Touchscreen: Yes - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $168.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0261.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S4000 Point & Shoot Digital Camera - 12 Megapixel - 3\" Active Matrix TFT Color LCD - Plum"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $168.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0262.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S3000 Point & Shoot Digital Camera - 12 Megapixel - 2.70\" Active Matrix TFT Color LCD - Plum"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $146.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0263.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S3000 Point & Shoot Digital Camera - 12 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $143.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0264.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S3000 Point & Shoot Digital Camera - 12 Megapixel - 2.70\" Active Matrix TFT Color LCD - Green"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $146.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0265.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S3000 Point & Shoot Digital Camera - 12 Megapixel - 2.70\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $140.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0266.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S3000 Point & Shoot Digital Camera - 12 Megapixel - 2.70\" Active Matrix TFT Color LCD - Orange"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $140.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0267.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix S3000 Point & Shoot Digital Camera - 12 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $140.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0268.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix L22 Point & Shoot Digital Camera - 12 Megapixel - 3\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $112.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0269.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix L22 Point & Shoot Digital Camera - 12 Megapixel - 3\" Active Matrix TFT Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $112.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0270.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix L22 Point & Shoot Digital Camera - 12 Megapixel - 3\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $112.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0271.html": {
+    "35": {
+      "label": "model",
+      "text": "Nikon Coolpix L22 Point & Shoot Digital Camera - 12 Megapixel - 3\" Active Matrix TFT Color LCD - Champagne Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $112.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "NIKON INC."
+    }
+  },
+  "thenerds-0272.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix AX200 Point & Shoot Digital Camera - 12.2 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $83.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0273.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix JV100 Point & Shoot Digital Camera - 12.2 Megapixel - 2.70\" Color LCD - Blue"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $90.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0274.html": {
+    "35": {
+      "label": "model",
+      "text": "Fujifilm FinePix JZ300 Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $156.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "FUJI"
+    }
+  },
+  "thenerds-0275.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD1400 IS Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $224.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0276.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD1300 IS Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $177.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0277.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD1400 IS Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $224.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0278.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD1400 IS Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $224.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0279.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD1400 IS Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Orange"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $224.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0280.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SX210 IS Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Active Matrix TFT Color LCD - Purple"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $293.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0281.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD1300 IS Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $177.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0282.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD1300 IS Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Green"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $177.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0283.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD1300 IS Point & Shoot Digital Camera - 12.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Brown"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $177.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0284.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SX210 IS Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $293.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0285.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD3500 IS Point & Shoot Digital Camera - 14.1 Megapixel - 3.50\" Color LCD - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $273.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0286.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD3500 IS Point & Shoot Digital Camera - 14.1 Megapixel - 3.50\" Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $273.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0287.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SD3500 IS Point & Shoot Digital Camera - 14.1 Megapixel - 3.50\" Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $273.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0288.html": {
+    "35": {
+      "label": "model",
+      "text": "Canon PowerShot SX210 IS Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Active Matrix TFT Color LCD - Gold"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $293.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "CANON"
+    }
+  },
+  "thenerds-0289.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FH3 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $146.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0290.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FH3 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Pink"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $146.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0291.html": {
+    "35": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FH3 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $146.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "PANASONIC"
+    }
+  },
+  "thenerds-0292.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak SLICE Point & Shoot Digital Camera - 14 Megapixel - 3.5\" Color LCD - Touchscreen: Yes - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $249.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0293.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak SLICE Point & Shoot Digital Camera - 14 Megapixel - 3.5\" Color LCD - Touchscreen: Yes - Nickel"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $249.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0294.html": {
+    "35": {
+      "label": "model",
+      "text": "Kodak SLICE Point & Shoot Digital Camera - 14 Megapixel - 3.5\" Color LCD - Touchscreen: Yes - Radish"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $249.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "KODAK"
+    }
+  },
+  "thenerds-0295.html": {
+    "35": {
+      "label": "model",
+      "text": "Sony Cyber-shot DSC-H55 14.1 Megapixel Compact Camera - 4.25 mm-42.50 mm - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $242.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "SONY"
+    }
+  },
+  "thenerds-0296.html": {
+    "35": {
+      "label": "model",
+      "text": "Polaroid i1237 Point & Shoot Digital Camera - 12 Megapixel - 2.7\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $71.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "POLAROID CORPORATION"
+    }
+  },
+  "thenerds-0297.html": {
+    "35": {
+      "label": "model",
+      "text": "GE A1455 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $96.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0298.html": {
+    "35": {
+      "label": "model",
+      "text": "GE A1455 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $96.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0299.html": {
+    "35": {
+      "label": "model",
+      "text": "GE A1455 Point & Shoot Digital Camera - 14.1 Megapixel - 2.70\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $96.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0300.html": {
+    "35": {
+      "label": "model",
+      "text": "GE E1480W Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $133.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0301.html": {
+    "35": {
+      "label": "model",
+      "text": "GE E1480W Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $133.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0302.html": {
+    "35": {
+      "label": "model",
+      "text": "GE E1480W Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $133.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0303.html": {
+    "35": {
+      "label": "model",
+      "text": "GE J1455 Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $123.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0304.html": {
+    "35": {
+      "label": "model",
+      "text": "GE J1455 Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $123.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0305.html": {
+    "35": {
+      "label": "model",
+      "text": "GE J1455 Point & Shoot Digital Camera - 14.1 Megapixel - 3\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $123.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0306.html": {
+    "35": {
+      "label": "model",
+      "text": "GE C1033 Point & Shoot Digital Camera - 10.1 Megapixel - 2.40\" Active Matrix TFT Color LCD - Black"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $77.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0307.html": {
+    "35": {
+      "label": "model",
+      "text": "GE C1033 Point & Shoot Digital Camera - 10.1 Megapixel - 2.40\" Active Matrix TFT Color LCD - Red"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $77.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  },
+  "thenerds-0308.html": {
+    "35": {
+      "label": "model",
+      "text": "GE C1033 Point & Shoot Digital Camera - 10.1 Megapixel - 2.40\" Active Matrix TFT Color LCD - Silver"
+    },
+    "64": {
+      "label": "price",
+      "text": "Price: $77.99"
+    },
+    "60": {
+      "label": "manufacturer",
+      "text": "GENERAL ELECTRIC"
+    }
+  }
+}

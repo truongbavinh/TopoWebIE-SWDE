@@ -1,0 +1,2 @@
+domain,pages,extracted,tp,fp,fn,precision,recall,f1
+restaurant,3000,3000,1472,1528,0,49.07,100.0,65.83

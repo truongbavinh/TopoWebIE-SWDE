@@ -1,0 +1,2 @@
+domain,pages,extracted,tp,fp,fn,precision,recall,f1
+camera,789,789,513,276,0,65.02,100.0,78.8

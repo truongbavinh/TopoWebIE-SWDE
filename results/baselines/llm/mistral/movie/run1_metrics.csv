@@ -1,0 +1,2 @@
+domain,pages,extracted,tp,fp,fn,precision,recall,f1
+movie,3000,3000,2508,492,0,83.6,100.0,91.07

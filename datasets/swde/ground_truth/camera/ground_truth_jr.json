@@ -1,0 +1,5140 @@
+{
+  "jr-0000.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-W330 14.1 Megapixel Cyber-shot® Digital Camera W330 - Black"
+    },
+    "203": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0001.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung TL225 12.2 Megapixel Dual LCD Digital Camera - Orange"
+    },
+    "212": {
+      "label": "price",
+      "text": "$249.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0002.html": {
+    "179": {
+      "label": "model",
+      "text": "Nikon Coolpix P100 - 10 Megapixel Digital Camera - Black"
+    },
+    "208": {
+      "label": "price",
+      "text": "$399.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0003.html": {
+    "182": {
+      "label": "model",
+      "text": "Leica D-LUX 5 10 Megapixel Digital Camera - Black"
+    },
+    "206": {
+      "label": "price",
+      "text": "$799.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Leica Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0004.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon PowerShot G12 10 Megapixel Digital Camera"
+    },
+    "206": {
+      "label": "price",
+      "text": "$499.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0005.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon Coolpix L22BLUE 12 Megapixel Digital Camera - Blue"
+    },
+    "208": {
+      "label": "price",
+      "text": "$119.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0006.html": {
+    "179": {
+      "label": "model",
+      "text": "Panasonic DMC-FH20 14 Megapixel Lumix Digital Camera - Black"
+    },
+    "215": {
+      "label": "price",
+      "text": "$139.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0007.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio Rugged EXILIM G EX-G1 12 Megapixel Digital Camera - Black"
+    },
+    "211": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0008.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon Coolpix L22RED 12 Megapixel Digital Camera - Red"
+    },
+    "208": {
+      "label": "price",
+      "text": "$119.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0009.html": {
+    "185": {
+      "label": "model",
+      "text": "Canon PowerShot S95 10 Megapixels Digital Camera"
+    },
+    "215": {
+      "label": "price",
+      "text": "$369.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0010.html": {
+    "188": {
+      "label": "model",
+      "text": "Leica X1 12 Megapixels Digital Camera - Steel Grey"
+    },
+    "212": {
+      "label": "price",
+      "text": "$1,995.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Leica Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0011.html": {
+    "185": {
+      "label": "model",
+      "text": "Panasonic DMC-FP1 12-Megapixel Lumix Digital Camera - Black"
+    },
+    "215": {
+      "label": "price",
+      "text": "$124.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0012.html": {
+    "174": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-LX5 10.1 Megapixel Digital Camera - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$420.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0013.html": {
+    "185": {
+      "label": "model",
+      "text": "Nikon 26214 14 Megapixels Coolpix S6000 Digital Camera - Black"
+    },
+    "211": {
+      "label": "price",
+      "text": "$199.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0014.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon COOLPIX S8100 12.1 Megapixel Digital Camera - Gold"
+    },
+    "207": {
+      "label": "price",
+      "text": "$299.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0015.html": {
+    "185": {
+      "label": "model",
+      "text": "Nikon Coolpix S3000 12 Megapixel Digital Camera - Black"
+    },
+    "211": {
+      "label": "price",
+      "text": "$149.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0016.html": {
+    "185": {
+      "label": "model",
+      "text": "Nikon 26215 14 Megapixels Coolpix S6000 Digital Camera - Red"
+    },
+    "211": {
+      "label": "price",
+      "text": "$199.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0017.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon COOLPIX P7000 10.1 Megapixel Digital Camera - Black"
+    },
+    "212": {
+      "label": "price",
+      "text": "$439.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0018.html": {
+    "182": {
+      "label": "model",
+      "text": "Sony DSC-S2100 12.1 Megapixel Cyber-shot® Digital Camera S2100 - Silver"
+    },
+    "212": {
+      "label": "price",
+      "text": "$89.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0019.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio EX-S7 Exilim 12.1 Megapixels Digital Camera - Black"
+    },
+    "211": {
+      "label": "price",
+      "text": "$79.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0020.html": {
+    "182": {
+      "label": "model",
+      "text": "Panasonic DMC-FP1 12-Megapixel Lumix Digital Camera - Orange"
+    },
+    "213": {
+      "label": "price",
+      "text": "$124.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0021.html": {
+    "185": {
+      "label": "model",
+      "text": "Sony DSCHX5VB Cyber-shot® 10.2 Megapixel Digital Camera - Black"
+    },
+    "216": {
+      "label": "price",
+      "text": "$299.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0022.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4246B001 PowerShot SX210 IS 14-Megapixel Digital Camera - Black"
+    },
+    "213": {
+      "label": "price",
+      "text": "$249.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0023.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix JV100 12 Megapixel Digital Camera - Black"
+    },
+    "209": {
+      "label": "price",
+      "text": "$96.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0024.html": {
+    "185": {
+      "label": "model",
+      "text": "Nikon 26213 14 Megapixels Coolpix S6000 Digital Camera - Silver"
+    },
+    "211": {
+      "label": "price",
+      "text": "$199.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0025.html": {
+    "185": {
+      "label": "model",
+      "text": "Panasonic DMC-FZ35K LUMIX 12.1 Megapixel Camera - Black"
+    },
+    "215": {
+      "label": "price",
+      "text": "$259.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0026.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4181B001 PowerShot SD1400 IS 14-Megapixel Digital Camera - Black"
+    },
+    "213": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0027.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4180B001 PowerShot SD1400 IS 14 Megapixel Digital Camera - Silver"
+    },
+    "213": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0028.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon Coolpix S4000 12 Megapixel Digital Camera - Plum"
+    },
+    "206": {
+      "label": "price",
+      "text": "$179.36"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0029.html": {
+    "188": {
+      "label": "model",
+      "text": "Leica V-LUX 2 14 Megapixel Digital Camera"
+    },
+    "212": {
+      "label": "price",
+      "text": "$849.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Leica Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0030.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon PowerShot SX30 IS 14-Megapixel Digital Camera"
+    },
+    "212": {
+      "label": "price",
+      "text": "$369.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0031.html": {
+    "185": {
+      "label": "model",
+      "text": "Nikon Coolpix S4000 12 Megapixel Digital Camera - Silver"
+    },
+    "209": {
+      "label": "price",
+      "text": "$179.36"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0032.html": {
+    "185": {
+      "label": "model",
+      "text": "Samsung NX10 14 Megapixel Digital Camera"
+    },
+    "209": {
+      "label": "price",
+      "text": "$699.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0033.html": {
+    "185": {
+      "label": "model",
+      "text": "Nikon Coolpix S3000/PLUM 12 Megapixel Digital Camera - Plum"
+    },
+    "215": {
+      "label": "price",
+      "text": "$149.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0034.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon PowerShot SX130 IS 12 Megapixels Digital Camera"
+    },
+    "213": {
+      "label": "price",
+      "text": "$179.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0035.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam X018 10.1 Megapixel Digital Camera - Strawberry"
+    },
+    "204": {
+      "label": "price",
+      "text": "$49.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0036.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus Stylus-5010 14 Megapixel Digital Camera - Pink"
+    },
+    "204": {
+      "label": "price",
+      "text": "$166.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0037.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam T026 12.1 Megapixel Digital Camera - Black"
+    },
+    "198": {
+      "label": "price",
+      "text": "$109.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0038.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus FE-47 14 Megapixel Digital Camera - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$96.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0039.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam T026 12.1 Megapixel Digital Camera - Strawberry"
+    },
+    "198": {
+      "label": "price",
+      "text": "$109.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0040.html": {
+    "179": {
+      "label": "model",
+      "text": "Canon PowerShot SD4000 IS 10 Megapixel ELPH Digital Camera - Silver"
+    },
+    "209": {
+      "label": "price",
+      "text": "$269.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0041.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus STY7040 Stylus-7040 14 Megapixel Digital Camera - Pink"
+    },
+    "204": {
+      "label": "price",
+      "text": "$199.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0042.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam X018 10.1 Megapixel Digital Camera - Graphite"
+    },
+    "204": {
+      "label": "price",
+      "text": "$49.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0043.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon Coolpix S1100pj 14.1-Megapixel Digital Camera - Black"
+    },
+    "212": {
+      "label": "price",
+      "text": "$309.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0044.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4254B001 PowerShot A3000 IS 10-Megapixel Digital Camera"
+    },
+    "218": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0045.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix JZ500 14 Megapixel Digital Camera - Black"
+    },
+    "209": {
+      "label": "price",
+      "text": "$192.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0046.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak 8526055 EasyShare M550 12 Megapixel Digital Camera - Purple"
+    },
+    "205": {
+      "label": "price",
+      "text": "$109.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0047.html": {
+    "179": {
+      "label": "model",
+      "text": "Samsung PL90 12-Megapixel Digital Camera - Red"
+    },
+    "203": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0048.html": {
+    "174": {
+      "label": "model",
+      "text": "Fuji Film Finepix JX280 14 Megapixel Digital Camera"
+    },
+    "205": {
+      "label": "price",
+      "text": "$124.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0049.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix AV100 12 Megapixel Digital Camera - Silver"
+    },
+    "210": {
+      "label": "price",
+      "text": "$74.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0050.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam 7022 7MP Digital Camera / GREEN"
+    },
+    "204": {
+      "label": "price",
+      "text": "$41.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0051.html": {
+    "174": {
+      "label": "model",
+      "text": "Casio EXLIM EX-S200 14 Megapixel Digital Camera - Blue"
+    },
+    "205": {
+      "label": "price",
+      "text": "$149.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0052.html": {
+    "179": {
+      "label": "model",
+      "text": "Canon PowerShot SD4000 IS 10-Megapixel ELPH Digital Camera - Black"
+    },
+    "209": {
+      "label": "price",
+      "text": "$269.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0053.html": {
+    "179": {
+      "label": "model",
+      "text": "Olympus FE-47 14 Megapixel Digital Camera - Blue"
+    },
+    "209": {
+      "label": "price",
+      "text": "$96.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0054.html": {
+    "174": {
+      "label": "model",
+      "text": "Fuji Film FinePix Z800EXR 12-Megapixel Digital Camera - Red"
+    },
+    "204": {
+      "label": "price",
+      "text": "$188.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0055.html": {
+    "179": {
+      "label": "model",
+      "text": "Samsung ST100 14.2-Megapixel DualView Digital Camera - Black"
+    },
+    "211": {
+      "label": "price",
+      "text": "$249.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0056.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix XP10 12 Megapixel Digital Camera - Silver"
+    },
+    "209": {
+      "label": "price",
+      "text": "$145.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0057.html": {
+    "182": {
+      "label": "model",
+      "text": "Fuji Film Finepix Z700EXR 12 Megapixel Digital Camera - Red"
+    },
+    "212": {
+      "label": "price",
+      "text": "$189.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0058.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon Coolpix S1100pj 14.1-Megapixel Digital Camera - Violet"
+    },
+    "212": {
+      "label": "price",
+      "text": "$309.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0059.html": {
+    "174": {
+      "label": "model",
+      "text": "Panasonic DMC-FX700S 14.1 Megapixel Digital Camera - Silver"
+    },
+    "204": {
+      "label": "price",
+      "text": "$319.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0060.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar V25 Freelance 2.1 Megapixel Digital Camera - Cranberry"
+    },
+    "198": {
+      "label": "price",
+      "text": "$24.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0061.html": {
+    "182": {
+      "label": "model",
+      "text": "Panasonic DMC-FP3 14 Megapixel Lumix Digital Camera - Red"
+    },
+    "212": {
+      "label": "price",
+      "text": "$171.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0062.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus Stylus 7040 14 Megapixel Digital Camera - Blue"
+    },
+    "204": {
+      "label": "price",
+      "text": "$199.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0063.html": {
+    "174": {
+      "label": "model",
+      "text": "Fuji Film FinePix Z800EXR 12-Megapixel Digital Camera - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$188.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0064.html": {
+    "185": {
+      "label": "model",
+      "text": "Panasonic DMC-FP3 14 Megapixel Lumix Digital Camera - Silver"
+    },
+    "215": {
+      "label": "price",
+      "text": "$171.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0065.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam V15 1.3 Megapixel Digital Camera - Grape"
+    },
+    "198": {
+      "label": "price",
+      "text": "$19.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0066.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar ViviCam V7024 7.1MP Digital Camera KIWI"
+    },
+    "198": {
+      "label": "price",
+      "text": "$49.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0067.html": {
+    "185": {
+      "label": "model",
+      "text": "Panasonic DMC-FP3 14 Megapixel Lumix Digital Camera - Black"
+    },
+    "215": {
+      "label": "price",
+      "text": "$171.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0068.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung PL200 14.2-Megapixel Digital Camera - Black"
+    },
+    "214": {
+      "label": "price",
+      "text": "$119.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0069.html": {
+    "182": {
+      "label": "model",
+      "text": "Sony DSC-TX7 Cyber-shot® 10.2 Megapixel Digital Camera - Red"
+    },
+    "212": {
+      "label": "price",
+      "text": "$339.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0070.html": {
+    "174": {
+      "label": "model",
+      "text": "Casio EXLIM EX-S200 14 Megapixel Digital Camera - Black"
+    },
+    "205": {
+      "label": "price",
+      "text": "$149.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0071.html": {
+    "174": {
+      "label": "model",
+      "text": "Fuji Film FinePix Z800EXR 12-Megapixel Digital Camera - Gold"
+    },
+    "204": {
+      "label": "price",
+      "text": "$188.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0072.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-WX1 Cyber-shot® 10.2 Megapixel Digital Camera - Black"
+    },
+    "209": {
+      "label": "price",
+      "text": "$249.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0073.html": {
+    "182": {
+      "label": "model",
+      "text": "Panasonic DMC-LX3 10-Megapixel Digital Camera - Silver"
+    },
+    "212": {
+      "label": "price",
+      "text": "$377.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0074.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam V15 1.3 Megapixel Digital Camera - Silver"
+    },
+    "198": {
+      "label": "price",
+      "text": "$19.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0075.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam X029 10.1 Megapixel Digital Camera - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$59.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0076.html": {
+    "182": {
+      "label": "model",
+      "text": "Fuji Film Finepix Z700EXR 12 Megapixel Digital Camera - Silver"
+    },
+    "212": {
+      "label": "price",
+      "text": "$189.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0077.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-TX1 Cyber-Shot TX1 10.2 MP Digital Camera - Blue"
+    },
+    "209": {
+      "label": "price",
+      "text": "$259.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0078.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar VT324N Vivicam 12 Megapixel Digital Camera"
+    },
+    "204": {
+      "label": "price",
+      "text": "$79.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0079.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-W310 12.1 Megapixel Cyber-shot® Digital Camera W310 - Pink"
+    },
+    "211": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0080.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix XP10 12 Megapixel Digital Camera - Green"
+    },
+    "209": {
+      "label": "price",
+      "text": "$145.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0081.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam T324N 12.1-Megapixel Digital Camera - Strawberry"
+    },
+    "204": {
+      "label": "price",
+      "text": "$79.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0082.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix Z70 12 Megapixel Digital Camera - Pink Bundle"
+    },
+    "210": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0083.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus FE-4020 14 Megapixel Digital Camera - White"
+    },
+    "204": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0084.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix XP10 12 Megapixel Digital Camera - Black"
+    },
+    "209": {
+      "label": "price",
+      "text": "$145.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0085.html": {
+    "179": {
+      "label": "model",
+      "text": "Canon PowerShot SD4000 IS 10-Megapixel ELPH Digital Camera - Red"
+    },
+    "209": {
+      "label": "price",
+      "text": "$269.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0086.html": {
+    "182": {
+      "label": "model",
+      "text": "Kodak EasyShare C190 12MP Digital Camera - Silver"
+    },
+    "213": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0087.html": {
+    "174": {
+      "label": "model",
+      "text": "Casio EXLIM EX-S200 14 Megapixel Digital Camera - Silver"
+    },
+    "199": {
+      "label": "price",
+      "text": "$149.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0088.html": {
+    "174": {
+      "label": "model",
+      "text": "Casio EXLIM EX-S200 14 Megapixel Digital Camera - Pink"
+    },
+    "205": {
+      "label": "price",
+      "text": "$149.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0089.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam X018 10.1 Megapixel Digital Camera - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$49.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0090.html": {
+    "174": {
+      "label": "model",
+      "text": "Panasonic DMC-TS10 14 Megapixel Lumix Digital Camera - Red"
+    },
+    "198": {
+      "label": "price",
+      "text": "$199.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0091.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam X018 10.1 Megapixel Digital Camera - Cranberry"
+    },
+    "204": {
+      "label": "price",
+      "text": "$49.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0092.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung PL200 14.2-Megapixel Digital Camera - Silver"
+    },
+    "214": {
+      "label": "price",
+      "text": "$119.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0093.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam 7022 7MP Digital Camera / Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$41.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0094.html": {
+    "174": {
+      "label": "model",
+      "text": "Fuji Film Finepix S2800 14 Megapixel Digital Camera - Silver"
+    },
+    "205": {
+      "label": "price",
+      "text": "$212.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0095.html": {
+    "188": {
+      "label": "model",
+      "text": "Nikon COOLPIX S1000pj 12 Megapixel Digital Camera with Built-in Projector -Black"
+    },
+    "222": {
+      "label": "price",
+      "text": "$279.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0096.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio Exilim HI-Zoom EX-H20G 14 Megapixel Digital Camera - Black"
+    },
+    "203": {
+      "label": "price",
+      "text": "$349.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0097.html": {
+    "174": {
+      "label": "model",
+      "text": "Casio EXLIM EX-S200 14 Megapixel Digital Camera - Orange"
+    },
+    "205": {
+      "label": "price",
+      "text": "$149.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0098.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon PowerShot A3100 IS 12-Megapixel Digital Camera - Silver"
+    },
+    "213": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0099.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam X029 10.1 Megapixel Digital Camera - Graphite"
+    },
+    "204": {
+      "label": "price",
+      "text": "$59.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0100.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam X029 10.1 Megapixel Digital Camera - Strawberry"
+    },
+    "204": {
+      "label": "price",
+      "text": "$59.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0101.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus FE-4020 14 Megapixel Digital Camera - Pink"
+    },
+    "204": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0102.html": {
+    "182": {
+      "label": "model",
+      "text": "Panasonic DMC-FH20 14 Megapixel Lumix Digital Camera - Violet"
+    },
+    "214": {
+      "label": "price",
+      "text": "$139.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0103.html": {
+    "182": {
+      "label": "model",
+      "text": "Fuji Film Finepix Z700EXR 12 Megapixel Digital Camera - Black"
+    },
+    "212": {
+      "label": "price",
+      "text": "$189.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0104.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4259B001 PowerShot A495 10-Megapixel Digital Camera - Red"
+    },
+    "213": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0105.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon Powershot D10 12-Megapixel Digital Camera - Waterproof"
+    },
+    "212": {
+      "label": "price",
+      "text": "$257.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0106.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam X018 10.1 Megapixel Digital Camera - Blueberry"
+    },
+    "204": {
+      "label": "price",
+      "text": "$49.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0107.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon PowerShot SD1300 IS 12 Megapixel Digital Camera - Silver 4214B001"
+    },
+    "214": {
+      "label": "price",
+      "text": "$129.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0108.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon PowerShot A3100 IS 12-Megapixel Digital Camera - Red"
+    },
+    "213": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0109.html": {
+    "182": {
+      "label": "model",
+      "text": "Kodak EasyShare C190 12MP Digital Camera - Red"
+    },
+    "214": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0110.html": {
+    "179": {
+      "label": "model",
+      "text": "Olympus FE-5020 12 Megapixel Digital Camera - Gray"
+    },
+    "209": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0111.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon COOLPIX S8100 12.1 Megapixel Digital Camera - Black"
+    },
+    "213": {
+      "label": "price",
+      "text": "$279.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0112.html": {
+    "179": {
+      "label": "model",
+      "text": "Samsung SL30 10 Megapixels Digital Camera - Silver"
+    },
+    "210": {
+      "label": "price",
+      "text": "$79.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0113.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung TL225 12.2 Megapixel Dual LCD Digital Camera"
+    },
+    "213": {
+      "label": "price",
+      "text": "$249.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0114.html": {
+    "182": {
+      "label": "model",
+      "text": "Panasonic DMC-FP1 12-Megapixel Lumix Digital Camera - Blue"
+    },
+    "213": {
+      "label": "price",
+      "text": "$124.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0115.html": {
+    "182": {
+      "label": "model",
+      "text": "Sony 12.1 Megapixel Cyber-shot® Digital Camera S2100 - Orange"
+    },
+    "212": {
+      "label": "price",
+      "text": "$89.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0116.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio EXILIM EX-H5 12 Megapixel Digital Camera - Black"
+    },
+    "210": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0117.html": {
+    "182": {
+      "label": "model",
+      "text": "Sony DSC-W370 Cyber-shot® 14.1 Megapixel Digital Camera - Silver"
+    },
+    "206": {
+      "label": "price",
+      "text": "$199.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0118.html": {
+    "185": {
+      "label": "model",
+      "text": "Nikon 26216 14 Megapixels Coolpix S6000 Digital Camera - Bronze"
+    },
+    "211": {
+      "label": "price",
+      "text": "$199.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0119.html": {
+    "185": {
+      "label": "model",
+      "text": "Panasonic DMC-FP1 12-Megapixel Lumix Digital Camera - Silver"
+    },
+    "216": {
+      "label": "price",
+      "text": "$124.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0120.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung NX100 Interchangeable Lens Digital Camera with 20-50mm Lens - Brown"
+    },
+    "206": {
+      "label": "price",
+      "text": "$599.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0121.html": {
+    "174": {
+      "label": "model",
+      "text": "VistaQuest 8 MP Digital Camera Black"
+    },
+    "196": {
+      "label": "price",
+      "text": "$168.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all VistaQuest Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0122.html": {
+    "185": {
+      "label": "model",
+      "text": "Panasonic DMC-FP8K Lumix 12.1 Megapixel Digital Camera - Black"
+    },
+    "216": {
+      "label": "price",
+      "text": "$199.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0123.html": {
+    "173": {
+      "label": "model",
+      "text": "General Electric 14 Megapixel 3 Inch Touch Panel LCD - Black"
+    },
+    "197": {
+      "label": "price",
+      "text": "$179.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0124.html": {
+    "173": {
+      "label": "model",
+      "text": "General Electric 14 Megapixel 3 Inch Touch Panel LCD - Red"
+    },
+    "197": {
+      "label": "price",
+      "text": "$179.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0125.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 12 Megapixel Waterproof , 2.7 Inch LCD - Grey"
+    },
+    "198": {
+      "label": "price",
+      "text": "$179.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0126.html": {
+    "185": {
+      "label": "model",
+      "text": "Panasonic DMC-FP1 12-Megapixel Lumix Digital Camera - Red"
+    },
+    "216": {
+      "label": "price",
+      "text": "$124.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0127.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio EXILIM EX-Z800 14-Megapixel Digital Camera - Blue"
+    },
+    "203": {
+      "label": "price",
+      "text": "$149.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0128.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 14 Megapixel Digital Camera 3 inch LCD - Silver"
+    },
+    "198": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0129.html": {
+    "179": {
+      "label": "model",
+      "text": "Samsung PL90 12 Megapixel Digital Camera - Gray"
+    },
+    "203": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0130.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 14 Megapixel Digital Camera 3 inch LCD - Red"
+    },
+    "198": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0131.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 14 Megapixel 3 inch LCD - Black"
+    },
+    "198": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0132.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam T026 12.1 Megapixel Digital Camera - Blueberry"
+    },
+    "198": {
+      "label": "price",
+      "text": "$109.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0133.html": {
+    "174": {
+      "label": "model",
+      "text": "Samsung 12MP Digital Camera Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$109.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0134.html": {
+    "174": {
+      "label": "model",
+      "text": "Samsung 12MP Digital Camera Red"
+    },
+    "204": {
+      "label": "price",
+      "text": "$109.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0135.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 14 Megapixel Digital Camera 3 inch LCD - Red"
+    },
+    "204": {
+      "label": "price",
+      "text": "$129.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0136.html": {
+    "173": {
+      "label": "model",
+      "text": "General Electric 14 Megapixel Digital Camera 2.7\" LCD - Silver"
+    },
+    "203": {
+      "label": "price",
+      "text": "$129.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0137.html": {
+    "173": {
+      "label": "model",
+      "text": "Polaroid 14.0 MP Dig Camera, 3x Opt-Red"
+    },
+    "197": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Polaroid Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0138.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 14 Megapixel Digital Camera 3 inch LCD - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$129.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0139.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak 1888056 EasyShare M550 12 Megapixel Digital Camera - Tan"
+    },
+    "205": {
+      "label": "price",
+      "text": "$109.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0140.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 12 Megapixel Digital Camera 2.7\" LCD - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0141.html": {
+    "179": {
+      "label": "model",
+      "text": "Samsung EC-HZ10WBBP HZ10W 10.2 Megapixels Digital Camera - Black"
+    },
+    "210": {
+      "label": "price",
+      "text": "$179.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0142.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 12 Megapixel Digital Camera 2.7\" LCD - Red"
+    },
+    "204": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0143.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak M590 14 Megapixel Digital Camera 5X Optical Zoom - Blue"
+    },
+    "206": {
+      "label": "price",
+      "text": "$139.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0144.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 12 Megapixel Digital Camera 2.7\" LCD - Red"
+    },
+    "204": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0145.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 12 Megapixel Digital Camera 2.7\" LCD - Silver"
+    },
+    "204": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0146.html": {
+    "174": {
+      "label": "model",
+      "text": "VistaQuest VGA Digital Camera Blue"
+    },
+    "196": {
+      "label": "price",
+      "text": "$49.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all VistaQuest Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0147.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 14 Megapixel Digital Camera 2.7\" LCD - Silver"
+    },
+    "204": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0148.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 12 Megapixel Digital Camera 2.7\" LCD - Silver"
+    },
+    "204": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0149.html": {
+    "179": {
+      "label": "model",
+      "text": "Sigma Photo DP1 14 Megapixel Compact Camera - Black"
+    },
+    "213": {
+      "label": "price",
+      "text": "$526.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sigma Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0150.html": {
+    "174": {
+      "label": "model",
+      "text": "VistaQuest 2 MP Digital Camera Blue"
+    },
+    "196": {
+      "label": "price",
+      "text": "$34.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all VistaQuest Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0151.html": {
+    "179": {
+      "label": "model",
+      "text": "Olympus FE45 10 Megapixel Digital Camera - Titanium"
+    },
+    "210": {
+      "label": "price",
+      "text": "$111.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0152.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 10 Megapixel Digital Camera 2.4\" LCD - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$79.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0153.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 10 Megapixel Digital Camera 2.4 inch LCD - Silver"
+    },
+    "204": {
+      "label": "price",
+      "text": "$79.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0154.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 10 Megapixel Digital Camera 2.4 inch LCD - Red"
+    },
+    "204": {
+      "label": "price",
+      "text": "$79.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0155.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-W370 Cyber-shot® 14.1 Megapixel Digital Camera - Green"
+    },
+    "203": {
+      "label": "price",
+      "text": "$199.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0156.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon Coolpix S5100 12 Megapixel Digital Camera - Black"
+    },
+    "206": {
+      "label": "price",
+      "text": "$179.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0157.html": {
+    "174": {
+      "label": "model",
+      "text": "Intova SP880K 8 Megapixel Digital Camera and Housing"
+    },
+    "198": {
+      "label": "price",
+      "text": "$239.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Intova Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0158.html": {
+    "174": {
+      "label": "model",
+      "text": "Panasonic Open Box DMC-FP3 14 Megapixel Lumix Digital Camera - Silver"
+    },
+    "205": {
+      "label": "price",
+      "text": "$143.50"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0159.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix F80-EXR 12 Megapixel Digital Camera - Black"
+    },
+    "210": {
+      "label": "price",
+      "text": "$228.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0160.html": {
+    "174": {
+      "label": "model",
+      "text": "Polaroid 12.0 MP Dig Cam 2.7 LCD-Red"
+    },
+    "204": {
+      "label": "price",
+      "text": "$68.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Polaroid Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0161.html": {
+    "174": {
+      "label": "model",
+      "text": "Panasonic Open Box DMC-FH20V 14 Megapixel Lumix Digital Camera - Violet"
+    },
+    "205": {
+      "label": "price",
+      "text": "$124.50"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0162.html": {
+    "174": {
+      "label": "model",
+      "text": "Samsung 14.2 MP Digital Camera Orange"
+    },
+    "198": {
+      "label": "price",
+      "text": "$199.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0163.html": {
+    "179": {
+      "label": "model",
+      "text": "Panasonic Open Box DMC-FS15 Lumix FS15 12.0 Megapixel Digital Camera - Silver"
+    },
+    "210": {
+      "label": "price",
+      "text": "$129.50"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0164.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-W330 Cyber-shot® 14.1 Megapixel Digital Camera - Red"
+    },
+    "203": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0165.html": {
+    "174": {
+      "label": "model",
+      "text": "Panasonic Open Box DMC-FP3 14 Megapixel Lumix Digital Camera - Blue"
+    },
+    "205": {
+      "label": "price",
+      "text": "$130.50"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0166.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio EXILIM EX-H5 12 Megapixel Digital Camera - Red"
+    },
+    "210": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0167.html": {
+    "174": {
+      "label": "model",
+      "text": "VistaQuest 5 MP w/ 1.8\" LCD--Blue"
+    },
+    "196": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all VistaQuest Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0168.html": {
+    "179": {
+      "label": "model",
+      "text": "Olympus E-P2 12.3MP PEN Digital Camera w/ M.Zuiko Digital ED 14-42mm Lens -Black"
+    },
+    "209": {
+      "label": "price",
+      "text": "$678.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0169.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar ViviCam V7024 7.1MP Digital Camera BLUEBERRY"
+    },
+    "198": {
+      "label": "price",
+      "text": "$49.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0170.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar ViviCam V7024 7.1MP Digital Camera GRAPHITE"
+    },
+    "198": {
+      "label": "price",
+      "text": "$49.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0171.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam V15 1.3 Megapixel Digital Camera - Black"
+    },
+    "198": {
+      "label": "price",
+      "text": "$19.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0172.html": {
+    "179": {
+      "label": "model",
+      "text": "Kodak C143 12 Megapixel Digital Camera 3x Optical Zoom - Silver"
+    },
+    "211": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0173.html": {
+    "182": {
+      "label": "model",
+      "text": "Sony DSC-TX1 Cyber-Shot TX1 10.2 MP Digital Camera - Silver"
+    },
+    "213": {
+      "label": "price",
+      "text": "$229.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0174.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon Coolpix S5100 12 Megapixel Digital Camera - Blue"
+    },
+    "206": {
+      "label": "price",
+      "text": "$179.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0175.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus E-P2 12.3MP PEN Digital Camera w/ M.Zuiko Digital 17mm Lens - Silver"
+    },
+    "204": {
+      "label": "price",
+      "text": "$678.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0176.html": {
+    "179": {
+      "label": "model",
+      "text": "Olympus E-P2 12.3MP PEN Digital Camera w/ M.Zuiko Digital 17mm f/2.8 Lens -Black"
+    },
+    "209": {
+      "label": "price",
+      "text": "$678.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0177.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus FE-4020 14 Megapixel Digital Camera - Blue"
+    },
+    "204": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0178.html": {
+    "185": {
+      "label": "model",
+      "text": "Sony DSC-TX7 Cyber-shot® 10.2 Megapixel Digital Camera - Silver"
+    },
+    "216": {
+      "label": "price",
+      "text": "$339.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0179.html": {
+    "174": {
+      "label": "model",
+      "text": "Wildgame Innovations IR 4.0 4MP Infrared Scouting Camera"
+    },
+    "196": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Wildgame Innovations Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0180.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon Coolpix S1100pj 14.1-Megapixel Digital Camera - Silver"
+    },
+    "212": {
+      "label": "price",
+      "text": "$309.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0181.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam V15 1.3 Megapixel Digital Camera - Red"
+    },
+    "198": {
+      "label": "price",
+      "text": "$19.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0182.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam 7022 7MP Digital Camera / Blueberry"
+    },
+    "198": {
+      "label": "price",
+      "text": "$45.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0183.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus Stylus 5010 14 Megapixel Digital Camera - Titanium"
+    },
+    "204": {
+      "label": "price",
+      "text": "$166.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0184.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar ViviCam V7024 7.1MP Digital Camera BLACK"
+    },
+    "198": {
+      "label": "price",
+      "text": "$49.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0185.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak 8832560 EasyShare M550 12 Megapixel Digital Camera - Blue"
+    },
+    "205": {
+      "label": "price",
+      "text": "$109.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0186.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon Coolpix S1100pj 14.1-Megapixel Digital Camera - Green"
+    },
+    "212": {
+      "label": "price",
+      "text": "$309.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0187.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 12 Megapixel Digital Camera 2.7\" LCD - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0188.html": {
+    "174": {
+      "label": "model",
+      "text": "Wildgame Innovations S2 2MP Digital Gaming Camera-Strobe Flash"
+    },
+    "196": {
+      "label": "price",
+      "text": "$69.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Wildgame Innovations Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0189.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak C195 14 Megapixel Digital Camera 5x Optical - Silver"
+    },
+    "206": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0190.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak M590 14 Megapixel Digital Camera - Purple"
+    },
+    "206": {
+      "label": "price",
+      "text": "$139.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0191.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak 8491367 EasyShare M575 14 Megapixel Digital Camera - Green"
+    },
+    "204": {
+      "label": "price",
+      "text": "$128.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0192.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 14 Megapixel Digital Camera 2.7\" LCD - Red"
+    },
+    "204": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0193.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak 8561326 EasyShare C142 10 Megapixel Digital Camera- Green"
+    },
+    "205": {
+      "label": "price",
+      "text": "$86.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0194.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus Stylus 7030 14 Megapixel Digital Camera - Blue"
+    },
+    "204": {
+      "label": "price",
+      "text": "$148.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0195.html": {
+    "185": {
+      "label": "model",
+      "text": "Canon PowerShot SX120 IS 10 Megapixel Digital Camera"
+    },
+    "216": {
+      "label": "price",
+      "text": "$206.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0196.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak C143 12 Megapixel Digital Camera 3x Optical Zoom - Red"
+    },
+    "206": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0197.html": {
+    "174": {
+      "label": "model",
+      "text": "VistaQuest 7 MP Digital Camera VQ-7228"
+    },
+    "196": {
+      "label": "price",
+      "text": "$51.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all VistaQuest Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0198.html": {
+    "174": {
+      "label": "model",
+      "text": "Panasonic Open Box DMC-FX700 14.1 Megapixel Digital Camera - Silver"
+    },
+    "199": {
+      "label": "price",
+      "text": "$319.50"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0199.html": {
+    "179": {
+      "label": "model",
+      "text": "Kodak EasyShare C180 10 Megapixel Digital Camera - Teal"
+    },
+    "210": {
+      "label": "price",
+      "text": "$91.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0200.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar ViviCam V7024 7.1MP Digital Camera GRAPE"
+    },
+    "198": {
+      "label": "price",
+      "text": "$49.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0201.html": {
+    "182": {
+      "label": "model",
+      "text": "Casio EX-FH20 EXILIM 9-Megapixel Digital Camera - Black"
+    },
+    "213": {
+      "label": "price",
+      "text": "$307.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0202.html": {
+    "174": {
+      "label": "model",
+      "text": "Fuji Film Finepix F300EXR 12 Megapixel Digital Camera Bundle"
+    },
+    "198": {
+      "label": "price",
+      "text": "$329.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0203.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix JV100 12 Megapixel Digital Camera - Blue"
+    },
+    "209": {
+      "label": "price",
+      "text": "$96.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0204.html": {
+    "179": {
+      "label": "model",
+      "text": "Panasonic DMC-FH20 14 Megapixel Lumix Digital Camera - Red"
+    },
+    "211": {
+      "label": "price",
+      "text": "$139.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0205.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-W350 Cyber-shot® 14.1 Megapixel Digital Camera - Black"
+    },
+    "209": {
+      "label": "price",
+      "text": "$154.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0206.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung TL105 12.2 Megapixel Digital Camera - Black"
+    },
+    "214": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0207.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung TL105 12 Megapixel Digital Camera - Silver"
+    },
+    "214": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0208.html": {
+    "185": {
+      "label": "model",
+      "text": "Nikon Coolpix S3000/BLUE 12 Megapixel Digital Camera - Blue"
+    },
+    "211": {
+      "label": "price",
+      "text": "$149.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0209.html": {
+    "174": {
+      "label": "model",
+      "text": "Sony DSC-HX1 Cyber-shot® 9.1 Megapixel Digital Camera - Black"
+    },
+    "198": {
+      "label": "price",
+      "text": "$399.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0210.html": {
+    "185": {
+      "label": "model",
+      "text": "Nikon Coolpix S3000 12 Megapixel Digital Camera - Silver"
+    },
+    "211": {
+      "label": "price",
+      "text": "$149.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0211.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus PEN E-PL1 12 MP Four Thirds Camera Body with 14-42mm Lens Kit - Blue"
+    },
+    "198": {
+      "label": "price",
+      "text": "$508.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0212.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio EXILIM EX-Z16 12 Megapixel Digital Camera - Pink"
+    },
+    "203": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0213.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon Coolpix L22SILVER 12 Megapixel Digital Camera - Silver"
+    },
+    "208": {
+      "label": "price",
+      "text": "$119.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0214.html": {
+    "185": {
+      "label": "model",
+      "text": "Nikon Coolpix S3000 12 Megapixel Digital Camera - Green"
+    },
+    "211": {
+      "label": "price",
+      "text": "$149.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0215.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-TX5 Cyber-shot® 10 Megapixel Digital Camera - Black"
+    },
+    "203": {
+      "label": "price",
+      "text": "$329.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0216.html": {
+    "179": {
+      "label": "model",
+      "text": "Olympus PEN E-PL1 12 MP Four Thirds Camera Body with 14-42mm Lens Kit - Black"
+    },
+    "203": {
+      "label": "price",
+      "text": "$508.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0217.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-TX5 Cyber-shot® 10 Megapixel Digital Camera - Silver"
+    },
+    "203": {
+      "label": "price",
+      "text": "$329.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0218.html": {
+    "182": {
+      "label": "model",
+      "text": "Sony DSC-WX5 12.2MP Digital Camera - Silver"
+    },
+    "213": {
+      "label": "price",
+      "text": "$269.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0219.html": {
+    "179": {
+      "label": "model",
+      "text": "Sigma DP2 14 Megapixel High Definition Digital Compact Camera - Black"
+    },
+    "210": {
+      "label": "price",
+      "text": "$574.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sigma Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0220.html": {
+    "174": {
+      "label": "model",
+      "text": "Fuji Film FinePix Z800EXR 12-Megapixel Digital Camera - Pink"
+    },
+    "204": {
+      "label": "price",
+      "text": "$188.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0221.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar Vivicam 7022 7MP Digital Camera / Grape"
+    },
+    "204": {
+      "label": "price",
+      "text": "$41.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0222.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak 8408486 EasyShare M575 14 Megapixel Digital Camera - Red"
+    },
+    "204": {
+      "label": "price",
+      "text": "$128.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0223.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak 8196164 EasyShare M575 14 Megapixel Digital Camera - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$128.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0224.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak 8128894 EasyShare M575 14 Megapixel Digital Camera - Blue"
+    },
+    "204": {
+      "label": "price",
+      "text": "$128.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0225.html": {
+    "179": {
+      "label": "model",
+      "text": "Kodak C195 14 Megapixel Digital Camera 5x Optical - Purple"
+    },
+    "211": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0226.html": {
+    "174": {
+      "label": "model",
+      "text": "Sony Open Box DSC-TX7/L Cyber-shot® 10.2 Megapixel Digital Camera - Dark Blue"
+    },
+    "205": {
+      "label": "price",
+      "text": "$329.50"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0227.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak C143 12 Megapixel Digital Camera 3x Optical Zoom - Green"
+    },
+    "206": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0228.html": {
+    "185": {
+      "label": "model",
+      "text": "Samsung TL240 14 Megapixel Digital Camera - Gray"
+    },
+    "216": {
+      "label": "price",
+      "text": "$179.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0229.html": {
+    "174": {
+      "label": "model",
+      "text": "VistaQuest 2.0 MP Digital Camera VQ-2005"
+    },
+    "196": {
+      "label": "price",
+      "text": "$25.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all VistaQuest Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0230.html": {
+    "173": {
+      "label": "model",
+      "text": "VistaQuest 8 MP Underwater Dig Cam-Red"
+    },
+    "201": {
+      "label": "price",
+      "text": "$49.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all VistaQuest Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0231.html": {
+    "173": {
+      "label": "model",
+      "text": "VistaQuest 8 MP Underwater Dig Cam-Blue"
+    },
+    "201": {
+      "label": "price",
+      "text": "$49.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all VistaQuest Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0232.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak C143 12 Megapixel Digital Camera 3x Optical Zoom - Blue"
+    },
+    "206": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0233.html": {
+    "174": {
+      "label": "model",
+      "text": "Panasonic Open Box DMC-LX3K 10-Megapixel Digital Camera - Black"
+    },
+    "205": {
+      "label": "price",
+      "text": "$329.50"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0234.html": {
+    "173": {
+      "label": "model",
+      "text": "VistaQuest 2.4-inch Portable Digital Microscope - DMS-130"
+    },
+    "195": {
+      "label": "price",
+      "text": "$99.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all VistaQuest Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0235.html": {
+    "173": {
+      "label": "model",
+      "text": "SAKAR Vivitar 12.1MP, 3\"LCD, 3x Opti"
+    },
+    "197": {
+      "label": "price",
+      "text": "$79.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all SAKAR Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0236.html": {
+    "173": {
+      "label": "model",
+      "text": "SAKAR Vivitar 10.1MP, 2.7\"LCD, 3X Op"
+    },
+    "197": {
+      "label": "price",
+      "text": "$59.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all SAKAR Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0237.html": {
+    "173": {
+      "label": "model",
+      "text": "SAKAR Vivitar 10.1MP, 2.7\"LCD, 3X Op"
+    },
+    "197": {
+      "label": "price",
+      "text": "$59.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all SAKAR Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0238.html": {
+    "173": {
+      "label": "model",
+      "text": "VistaQuest 7 MP Digital Camera Blue"
+    },
+    "195": {
+      "label": "price",
+      "text": "$59.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all VistaQuest Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0239.html": {
+    "173": {
+      "label": "model",
+      "text": "SAKAR Vivitar 14.1MP 2.4 Flip-Black"
+    },
+    "197": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all SAKAR Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0240.html": {
+    "173": {
+      "label": "model",
+      "text": "SAKAR Vivitar 8.1MP 2.7’ view-Straw"
+    },
+    "197": {
+      "label": "price",
+      "text": "$81.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all SAKAR Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0241.html": {
+    "174": {
+      "label": "model",
+      "text": "General Electric 14 MP Dig Cam 5X 2.7\" LCD-BLK"
+    },
+    "204": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all General Electric Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0242.html": {
+    "173": {
+      "label": "model",
+      "text": "SAKAR Vivitar 12.1MP 2.4 view Graphi"
+    },
+    "197": {
+      "label": "price",
+      "text": "$74.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all SAKAR Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0243.html": {
+    "173": {
+      "label": "model",
+      "text": "SAKAR Vivitar 7.1MP 1.8 Flip-Beau"
+    },
+    "197": {
+      "label": "price",
+      "text": "$44.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all SAKAR Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0244.html": {
+    "173": {
+      "label": "model",
+      "text": "SAKAR Vivitar 7.1MP 2.4 screen-Beau"
+    },
+    "197": {
+      "label": "price",
+      "text": "$44.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all SAKAR Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0245.html": {
+    "173": {
+      "label": "model",
+      "text": "SAKAR Vivitar 7.1MP 1.8 Flip-Silver"
+    },
+    "197": {
+      "label": "price",
+      "text": "$44.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all SAKAR Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0246.html": {
+    "182": {
+      "label": "model",
+      "text": "Panasonic DMC-FH20A 14 Megapixel Lumix Digital Camera - Blue"
+    },
+    "214": {
+      "label": "price",
+      "text": "$139.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0247.html": {
+    "182": {
+      "label": "model",
+      "text": "Sony DSC-W330 14.1 Megapixel Cyber-shot® Digital Camera W330 - Silver"
+    },
+    "206": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0248.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-TX9 12.2MP Digital Camera - Red"
+    },
+    "203": {
+      "label": "price",
+      "text": "$399.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0249.html": {
+    "185": {
+      "label": "model",
+      "text": "Nikon Coolpix S4000 12 Megapixel Digital Camera - Red"
+    },
+    "209": {
+      "label": "price",
+      "text": "$179.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0250.html": {
+    "174": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FZ40 14.1 Megapixel Digital Camera - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$325.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0251.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio EX-FH25 High Speed Exilim Zoom 10-Megapixel Digital Camera - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$349.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0252.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4216B001 PowerShot SD1300 IS 12 Megapixel Digital Camera - Pink"
+    },
+    "214": {
+      "label": "price",
+      "text": "$129.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0253.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-W350 Cyber-shot® 14.1 Megapixel Digital Camera - Pink"
+    },
+    "209": {
+      "label": "price",
+      "text": "$154.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0254.html": {
+    "185": {
+      "label": "model",
+      "text": "Nikon Coolpix S4000 12 Megapixel Digital Camera - Black"
+    },
+    "210": {
+      "label": "price",
+      "text": "$179.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0255.html": {
+    "174": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-FZ100 14.1 Megapixel Digital Camera - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$399.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0256.html": {
+    "179": {
+      "label": "model",
+      "text": "Canon PowerShot SD4500 IS 10 Megapixels Digital Camera - Brown"
+    },
+    "209": {
+      "label": "price",
+      "text": "$329.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0257.html": {
+    "174": {
+      "label": "model",
+      "text": "Panasonic DMC-TS10A 14 Megapixel Lumix Digital Camera - Azure Blue"
+    },
+    "204": {
+      "label": "price",
+      "text": "$199.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0258.html": {
+    "182": {
+      "label": "model",
+      "text": "Olympus PEN E-PL1 12 MP Four Thirds Camera Body with 14-42mm Lens Kit - Gold"
+    },
+    "206": {
+      "label": "price",
+      "text": "$508.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0259.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon Coolpix L110 12 Megapixel Digital Camera - Black"
+    },
+    "214": {
+      "label": "price",
+      "text": "$199.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0260.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung NX100 Interchangeable Lens Digital Camera with 20-50mm Lens - Black"
+    },
+    "206": {
+      "label": "price",
+      "text": "$599.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0261.html": {
+    "179": {
+      "label": "model",
+      "text": "Samsung ST100 14.2-Megapixel DualView Digital Camera - Pink"
+    },
+    "211": {
+      "label": "price",
+      "text": "$249.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0262.html": {
+    "188": {
+      "label": "model",
+      "text": "Leica V-Lux 20 12 Megapixel Digital Camera"
+    },
+    "212": {
+      "label": "price",
+      "text": "$699.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Leica Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0263.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio EX-FH100 Exilim 10 Megapixel Digital Camera - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$299.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0264.html": {
+    "174": {
+      "label": "model",
+      "text": "Nikon COOLPIX S80 14.1 Megapixel Digital Camera - Black"
+    },
+    "205": {
+      "label": "price",
+      "text": "$299.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0265.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung HZ30W 12 Megapixel Digital Camera - Black"
+    },
+    "218": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0266.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus Stylus Tough 8010 14 Megapixel Digital Camera - Black / Silver"
+    },
+    "205": {
+      "label": "price",
+      "text": "$329.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0267.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus Stylus Tough 6020 14 Megapixel Digital Camera - Blue"
+    },
+    "205": {
+      "label": "price",
+      "text": "$229.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0268.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4183B001 PowerShot SD1400 IS 14 Megapixel Digital Camera - Pink"
+    },
+    "213": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0269.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus SP-800UZ 14 Megapixel Digital Camera - Titanium"
+    },
+    "205": {
+      "label": "price",
+      "text": "$299.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0270.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4215B001 PowerShot SD1300 IS 12 Megapixel Digital Camera - Green"
+    },
+    "214": {
+      "label": "price",
+      "text": "$129.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0271.html": {
+    "182": {
+      "label": "model",
+      "text": "Sony DSC-H55 Cyber-shot® 14 Megapixel Digital Camera - Silver"
+    },
+    "213": {
+      "label": "price",
+      "text": "$198.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0272.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung SL605 12.2 Megapixel Digital Camera - Black"
+    },
+    "213": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0273.html": {
+    "185": {
+      "label": "model",
+      "text": "Nikon Coolpix S3000 12 Megapixel Digital Camera - Orange"
+    },
+    "211": {
+      "label": "price",
+      "text": "$149.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0274.html": {
+    "182": {
+      "label": "model",
+      "text": "Sony DSC-W350 Cyber-shot® 14.1 Megapixel Digital Camera - Silver"
+    },
+    "206": {
+      "label": "price",
+      "text": "$169.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0275.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio EXILIM EX-Z16 12 Megapixel Digital Camera - Silver"
+    },
+    "203": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0276.html": {
+    "174": {
+      "label": "model",
+      "text": "Nikon COOLPIX S80 14.1 Megapixel Digital Camera - Red"
+    },
+    "205": {
+      "label": "price",
+      "text": "$299.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0277.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung HZ30W 12 Megapixel Digital Camera Promotional Kit - Black"
+    },
+    "215": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0278.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4218B001 PowerShot SD1300 IS 12 Megapixel Digital Camera - Blue"
+    },
+    "214": {
+      "label": "price",
+      "text": "$129.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0279.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4214B001 PowerShot SD1300 IS 12 Megapixel Digital Camera - Brown"
+    },
+    "214": {
+      "label": "price",
+      "text": "$129.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0280.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-W350 Cyber-shot® 14.1 Megapixel Digital Camera - Blue"
+    },
+    "209": {
+      "label": "price",
+      "text": "$154.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0281.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak EASYSHARE Z981 14 Megapixel Digital Camera - Black"
+    },
+    "210": {
+      "label": "price",
+      "text": "$199.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0282.html": {
+    "174": {
+      "label": "model",
+      "text": "Fuji Film Finepix F300-EXR 12 Megapixel Digital Camera - Black"
+    },
+    "198": {
+      "label": "price",
+      "text": "$329.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0283.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon Coolpix L22 12 Megapixel Digital Camera - Black"
+    },
+    "208": {
+      "label": "price",
+      "text": "$119.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0284.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus STY6020 Stylus Tough 6020 14 Megapixel Digital Camera - Black"
+    },
+    "205": {
+      "label": "price",
+      "text": "$229.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0285.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus STY6020GRN Stylus Tough 6020 14 Megapixel Digital Camera - Green"
+    },
+    "205": {
+      "label": "price",
+      "text": "$229.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0286.html": {
+    "185": {
+      "label": "model",
+      "text": "Nikon Coolpix L110 12 Megapixel Digital Camera - Red"
+    },
+    "217": {
+      "label": "price",
+      "text": "$199.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0287.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4193B001 PowerShot SD3500 IS 14-Megapixel Digital Camera - Black"
+    },
+    "212": {
+      "label": "price",
+      "text": "$229.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0288.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-H55 Cyber-shot® 14 Megapixel Digital Camera - Black"
+    },
+    "210": {
+      "label": "price",
+      "text": "$199.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0289.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix F80EXR 12 Megapixel Digital Camera Bundle"
+    },
+    "203": {
+      "label": "price",
+      "text": "$249.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0290.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung TL105 12 Megapixel Digital Camera - Red"
+    },
+    "214": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0291.html": {
+    "174": {
+      "label": "model",
+      "text": "Panasonic DMC-TS10 14 Megapixel Lumix Digital Camera - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$199.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0292.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-W310 12.1 Megapixel Cyber-shot® Digital Camera W310 - Black"
+    },
+    "211": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0293.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung HZ35W 14 Megapixel Digital Camera - Gray"
+    },
+    "206": {
+      "label": "price",
+      "text": "$349.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0294.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-TX5 Cyber-shot® 10 Megapixel Digital Camera - Red"
+    },
+    "203": {
+      "label": "price",
+      "text": "$329.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0295.html": {
+    "182": {
+      "label": "model",
+      "text": "Panasonic DMC-FH20 14 Megapixel Lumix Digital Camera - Silver"
+    },
+    "214": {
+      "label": "price",
+      "text": "$139.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0296.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-TX5 Cyber-shot® 10 Megapixel Digital Camera - Pink"
+    },
+    "203": {
+      "label": "price",
+      "text": "$329.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0297.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus PEN E-PL1 12MP Camera Kit with 14-42mm and 40-150mm Lenses - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$599.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0298.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio EXILIM EX-Z16 12 Megapixel Digital Camera - Black"
+    },
+    "203": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0299.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-W330 Cyber-shot® 14.1 Megapixel Digital Camera - Blue"
+    },
+    "203": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0300.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-T99 Cyber-shot® 14.1 MP Digital Camera - Pink"
+    },
+    "211": {
+      "label": "price",
+      "text": "$219.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0301.html": {
+    "174": {
+      "label": "model",
+      "text": "Nikon COOLPIX S80 14.1 Megapixel Digital Camera - Blue"
+    },
+    "205": {
+      "label": "price",
+      "text": "$299.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0302.html": {
+    "174": {
+      "label": "model",
+      "text": "Nikon COOLPIX S80 14.1 Megapixel Digital Camera - Silver & Brown"
+    },
+    "205": {
+      "label": "price",
+      "text": "$299.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0303.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4245B001 PowerShot SX210 IS 14-Megapixel Digital Camera - Gold"
+    },
+    "213": {
+      "label": "price",
+      "text": "$249.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0304.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4192B001 PowerShot SD3500 IS 14-Megapixel Digital Camera - Silver"
+    },
+    "212": {
+      "label": "price",
+      "text": "$229.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0305.html": {
+    "179": {
+      "label": "model",
+      "text": "Intova SS1000 1.3 Megapixel Snap Sights Sport Utility Digital Camera -Waterproof"
+    },
+    "203": {
+      "label": "price",
+      "text": "$34.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Intova Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0306.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix JZ300 12 Megapixel Digital Camera - Silver"
+    },
+    "203": {
+      "label": "price",
+      "text": "$176.80"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0307.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus Stylus Tough 8010 14 Megapixel Digital Camera - Silver"
+    },
+    "205": {
+      "label": "price",
+      "text": "$329.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0308.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4182B001 PowerShot SD1400 IS 14 Megapixel Digital Camera - Orange"
+    },
+    "213": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0309.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4259B001 PowerShot A495 10-Megapixel Digital Camera - Silver"
+    },
+    "213": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0310.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix JZ300 12 Megapixel Digital Camera - Black"
+    },
+    "209": {
+      "label": "price",
+      "text": "$149.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0311.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix AX200 12 Megapixel Digital Camera - Black"
+    },
+    "203": {
+      "label": "price",
+      "text": "$93.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0312.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-TX5 Cyber-shot® 10 Megapixel Digital Camera - Green"
+    },
+    "203": {
+      "label": "price",
+      "text": "$329.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0313.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix JX200 12 Megapixel Digital Camera - Black"
+    },
+    "211": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0314.html": {
+    "182": {
+      "label": "model",
+      "text": "Sony DSC-W310 12.1 Megapixel Cyber-shot® Digital Camera W310 - Silver"
+    },
+    "215": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0315.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix AX200 12 Megapixel Digital Camera - Silver"
+    },
+    "203": {
+      "label": "price",
+      "text": "$93.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0316.html": {
+    "182": {
+      "label": "model",
+      "text": "Nikon Coolpix S5100 12 Megapixel Digital Camera - Purple"
+    },
+    "206": {
+      "label": "price",
+      "text": "$179.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0317.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4247B001 PowerShot SX210 IS 14-Megapixel Digital Camera - Purple"
+    },
+    "213": {
+      "label": "price",
+      "text": "$249.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0318.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus Stylus 7030 14 Megapixel Digital Camera - Purple"
+    },
+    "204": {
+      "label": "price",
+      "text": "$148.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0319.html": {
+    "179": {
+      "label": "model",
+      "text": "Samsung SL605 12.2 Megapixel Digital Camera - Red"
+    },
+    "210": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0320.html": {
+    "179": {
+      "label": "model",
+      "text": "Samsung ST600 14.2-Megapixel DualView Digital Camera - Purple"
+    },
+    "211": {
+      "label": "price",
+      "text": "$249.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0321.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus Stylus Tough 6020 14 Megapixel Digital Camera - Pink"
+    },
+    "205": {
+      "label": "price",
+      "text": "$229.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0322.html": {
+    "179": {
+      "label": "model",
+      "text": "Pentax X90 12 Megapixel Digital Camera"
+    },
+    "209": {
+      "label": "price",
+      "text": "$319.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Pentax Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0323.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix HS10 10 Megapixel CMOS Digital Camera"
+    },
+    "210": {
+      "label": "price",
+      "text": "$367.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0324.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus T100 12.0 Megapixel Digital Camera -Red"
+    },
+    "204": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0325.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-T99 Cyber-shot® 14.1 MP Digital Camera - Purple"
+    },
+    "211": {
+      "label": "price",
+      "text": "$219.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0326.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus FE-47 14 Megapixel Digital Camera - Red"
+    },
+    "204": {
+      "label": "price",
+      "text": "$96.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0327.html": {
+    "185": {
+      "label": "model",
+      "text": "Sony DSC-TX7 Cyber-shot® 10.2 Megapixel Digital Camera - Dark Blue"
+    },
+    "215": {
+      "label": "price",
+      "text": "$339.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0328.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung ST80 14.2-Megapixel Wireless Digital Camera - Black"
+    },
+    "206": {
+      "label": "price",
+      "text": "$249.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0329.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus T100 12.0 Megapixel Digital Camera - Blue"
+    },
+    "204": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0330.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus OLM STY7030TTM Stylus-7030 14 Megapixel Digital Camera - Titanium"
+    },
+    "204": {
+      "label": "price",
+      "text": "$148.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0331.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio Rugged EXILIM EX-G1 12 Megapixel Digital Camera - Red"
+    },
+    "210": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0332.html": {
+    "174": {
+      "label": "model",
+      "text": "Nikon COOLPIX S80 14.1 Megapixel Digital Camera - Pink"
+    },
+    "205": {
+      "label": "price",
+      "text": "$299.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0333.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix W3 3D 10-Megapixel Digital Camera - Black"
+    },
+    "209": {
+      "label": "price",
+      "text": "$418.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0334.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-W370 Cyber-shot® 14.1 Megapixel Digital Camera - Red"
+    },
+    "203": {
+      "label": "price",
+      "text": "$199.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0335.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix Z70 12 Megapixel Digital Camera - Black"
+    },
+    "211": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0336.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4256B001 PowerShot A3100 IS 12-Megapixel Digital Camera - Blue"
+    },
+    "213": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0337.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio EXILIM EX-Z16 12 Megapixel Digital Camera - Red"
+    },
+    "203": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0338.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix S2550 12 Megapixel Digital Camera - Black"
+    },
+    "210": {
+      "label": "price",
+      "text": "$174.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0339.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio EXILIM EX-Z800 14 Megapixel Digital Camera - Vivid Pink"
+    },
+    "203": {
+      "label": "price",
+      "text": "$149.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0340.html": {
+    "174": {
+      "label": "model",
+      "text": "Panasonic DMC-TS10 14 Megapixel Lumix Digital Camera - Silver"
+    },
+    "204": {
+      "label": "price",
+      "text": "$199.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0341.html": {
+    "174": {
+      "label": "model",
+      "text": "Nikon COOLPIX S80 14.1 Megapixel Digital Camera - Golf"
+    },
+    "205": {
+      "label": "price",
+      "text": "$299.95"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Nikon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0342.html": {
+    "179": {
+      "label": "model",
+      "text": "Panasonic DMC-FX700 14.1 Megapixel Digital Camera - Black"
+    },
+    "209": {
+      "label": "price",
+      "text": "$319.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0343.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix Z70 12 Megapixel Digital Camera - Blue"
+    },
+    "211": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0344.html": {
+    "179": {
+      "label": "model",
+      "text": "Panasonic DMC-FP3 14 Megapixel Lumix Digital Camera - Blue"
+    },
+    "209": {
+      "label": "price",
+      "text": "$171.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0345.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus FE-47 14 Megapixel Digital Camera - Silver"
+    },
+    "204": {
+      "label": "price",
+      "text": "$96.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0346.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung SL605 12.2 Megapixel Digital Camera - Silver"
+    },
+    "213": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0347.html": {
+    "174": {
+      "label": "model",
+      "text": "Vivitar V25 Freelance 2.1 Megapixel Digital Camera - Black"
+    },
+    "198": {
+      "label": "price",
+      "text": "$24.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Vivitar Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0348.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-T99 Cyber-shot® 14.1 MP Digital Camera - Green"
+    },
+    "211": {
+      "label": "price",
+      "text": "$219.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0349.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix S1800 12 Megapixel Digital Camera - Black"
+    },
+    "210": {
+      "label": "price",
+      "text": "$159.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0350.html": {
+    "182": {
+      "label": "model",
+      "text": "Casio EX-H10 Exilim 12 Megapixel Digital Camera - Black"
+    },
+    "213": {
+      "label": "price",
+      "text": "$129.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0351.html": {
+    "174": {
+      "label": "model",
+      "text": "Kodak 8610537 EasyShare M550 12 Megapixel Digital Camera - Dark Gray"
+    },
+    "205": {
+      "label": "price",
+      "text": "$109.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Kodak Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0352.html": {
+    "174": {
+      "label": "model",
+      "text": "Panasonic Lumix DMC-LX5 10.1 Megapixel Digital Camera - White"
+    },
+    "204": {
+      "label": "price",
+      "text": "$420.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Panasonic Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0353.html": {
+    "182": {
+      "label": "model",
+      "text": "Canon 4194B001 PowerShot SD3500 IS 14-Megapixel Digital Camera - Pink"
+    },
+    "212": {
+      "label": "price",
+      "text": "$229.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Canon Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0354.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio EXILIM EX-Z800 14 Megapixel Digital Camera - Silver"
+    },
+    "203": {
+      "label": "price",
+      "text": "$149.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0355.html": {
+    "179": {
+      "label": "model",
+      "text": "Sony DSC-S2100 12.1 Megapixel Cyber-shot® Digital Camera S2100 - Black"
+    },
+    "209": {
+      "label": "price",
+      "text": "$89.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0356.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus Stylus-5010 14 Megapixel Digital Camera - Blue"
+    },
+    "204": {
+      "label": "price",
+      "text": "$166.91"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0357.html": {
+    "174": {
+      "label": "model",
+      "text": "Olympus T100 12.0 Megapixel Digital Camera - Black"
+    },
+    "204": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0358.html": {
+    "179": {
+      "label": "model",
+      "text": "Fuji Film Finepix Z70 12 Megapixel Digital Camera - Silver"
+    },
+    "211": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Fuji Film Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0359.html": {
+    "179": {
+      "label": "model",
+      "text": "Olympus STY6000 10 Megapixel Stylus Tough 6000 Digital Camera - Blue"
+    },
+    "209": {
+      "label": "price",
+      "text": "$199.88"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0360.html": {
+    "179": {
+      "label": "model",
+      "text": "Samsung ST600 14.2-Megapixel DualView Digital Camera - Black"
+    },
+    "211": {
+      "label": "price",
+      "text": "$249.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0361.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio EXILIM EX-Z800 14 Megapixel Digital Camera - Black"
+    },
+    "203": {
+      "label": "price",
+      "text": "$149.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0362.html": {
+    "179": {
+      "label": "model",
+      "text": "Casio EXILIM EX-Z800 14-Megapixel Digital Camera - Pink"
+    },
+    "203": {
+      "label": "price",
+      "text": "$149.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Casio Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0363.html": {
+    "182": {
+      "label": "model",
+      "text": "Samsung SL605 12.2 Megapixel Digital Camera - Blue"
+    },
+    "213": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0364.html": {
+    "179": {
+      "label": "model",
+      "text": "Olympus FE-4020 14 Megapixel Digital Camera - Gray"
+    },
+    "209": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Olympus Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0365.html": {
+    "185": {
+      "label": "model",
+      "text": "Sony DSC-T99 Cyber-shot® 14.1 MP Digital Camera - Silver"
+    },
+    "217": {
+      "label": "price",
+      "text": "$219.00"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Sony Point and Shoot Digital Cameras"
+    }
+  },
+  "jr-0366.html": {
+    "179": {
+      "label": "model",
+      "text": "Samsung HZ50W 14 Megapixels Digital Camera - Black"
+    },
+    "211": {
+      "label": "price",
+      "text": "$249.99"
+    },
+    "136": {
+      "label": "manufacturer",
+      "text": "See all Samsung Point and Shoot Digital Cameras"
+    }
+  }
+}

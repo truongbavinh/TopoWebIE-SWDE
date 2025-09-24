@@ -1,0 +1,7652 @@
+{
+  "foxsports-0000.html": {
+    "1204": {
+      "label": "name",
+      "text": "Mike Bibby 10 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "195"
+    }
+  },
+  "foxsports-0001.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jason Collins 34 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "265"
+    }
+  },
+  "foxsports-0002.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jamal Crawford 11 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "200"
+    }
+  },
+  "foxsports-0003.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jordan Crawford 55 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "195"
+    }
+  },
+  "foxsports-0004.html": {
+    "1204": {
+      "label": "name",
+      "text": "Maurice Evans 1 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0005.html": {
+    "1204": {
+      "label": "name",
+      "text": "Al Horford 15 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0006.html": {
+    "1204": {
+      "label": "name",
+      "text": "Joe Johnson 2 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0007.html": {
+    "1204": {
+      "label": "name",
+      "text": "Zaza Pachulia 27 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "275"
+    }
+  },
+  "foxsports-0008.html": {
+    "1204": {
+      "label": "name",
+      "text": "Josh Powell 12 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0009.html": {
+    "1204": {
+      "label": "name",
+      "text": "Josh Smith 5 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0010.html": {
+    "1204": {
+      "label": "name",
+      "text": "Pape Sy 19 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1556_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1556_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0011.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jeff Teague 0 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "180"
+    }
+  },
+  "foxsports-0012.html": {
+    "1204": {
+      "label": "name",
+      "text": "Etan Thomas 36 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1614_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1614_weight": {
+      "label": "weight",
+      "text": "260"
+    }
+  },
+  "foxsports-0013.html": {
+    "1204": {
+      "label": "name",
+      "text": "Damien Wilkins 3 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1606_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1606_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0014.html": {
+    "1204": {
+      "label": "name",
+      "text": "Marvin Williams 24 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0015.html": {
+    "1204": {
+      "label": "name",
+      "text": "D.J. Augustin 14 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 0\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "180"
+    }
+  },
+  "foxsports-0016.html": {
+    "1204": {
+      "label": "name",
+      "text": "Derrick Brown 4 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1604_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1604_weight": {
+      "label": "weight",
+      "text": "233"
+    }
+  },
+  "foxsports-0017.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kwame Brown 54 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "270"
+    }
+  },
+  "foxsports-0018.html": {
+    "1204": {
+      "label": "name",
+      "text": "Matt Carroll 33 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "212"
+    }
+  },
+  "foxsports-0019.html": {
+    "1204": {
+      "label": "name",
+      "text": "Sherron Collins 11 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1603_height": {
+      "label": "height",
+      "text": "5' 11\""
+    },
+    "1603_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0020.html": {
+    "1204": {
+      "label": "name",
+      "text": "Boris Diaw 32 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1606_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1606_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0021.html": {
+    "1204": {
+      "label": "name",
+      "text": "DeSagana Diop 7 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1606_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1606_weight": {
+      "label": "weight",
+      "text": "280"
+    }
+  },
+  "foxsports-0022.html": {
+    "1204": {
+      "label": "name",
+      "text": "Gerald Henderson 15 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1609_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1609_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0023.html": {
+    "1204": {
+      "label": "name",
+      "text": "Stephen Jackson 1 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0024.html": {
+    "1204": {
+      "label": "name",
+      "text": "Shaun Livingston 2 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "190"
+    }
+  },
+  "foxsports-0025.html": {
+    "1204": {
+      "label": "name",
+      "text": "Dominic McGuire 5 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0026.html": {
+    "1204": {
+      "label": "name",
+      "text": "Nazr Mohammed 13 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0027.html": {
+    "1204": {
+      "label": "name",
+      "text": "Eduardo Najera 21 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0028.html": {
+    "1204": {
+      "label": "name",
+      "text": "Tyrus Thomas 12 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0029.html": {
+    "1204": {
+      "label": "name",
+      "text": "Gerald Wallace 3 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0030.html": {
+    "1204": {
+      "label": "name",
+      "text": "Joel Anthony 50 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0031.html": {
+    "1204": {
+      "label": "name",
+      "text": "Carlos Arroyo 8 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "200"
+    }
+  },
+  "foxsports-0032.html": {
+    "1204": {
+      "label": "name",
+      "text": "Chris Bosh 1 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0033.html": {
+    "1204": {
+      "label": "name",
+      "text": "Mario Chalmers 15 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 1\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "190"
+    }
+  },
+  "foxsports-0034.html": {
+    "1204": {
+      "label": "name",
+      "text": "Erick Dampier 25 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1606_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1606_weight": {
+      "label": "weight",
+      "text": "265"
+    }
+  },
+  "foxsports-0035.html": {
+    "1204": {
+      "label": "name",
+      "text": "Udonis Haslem 40 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0036.html": {
+    "1204": {
+      "label": "name",
+      "text": "Eddie House 55 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 1\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "190"
+    }
+  },
+  "foxsports-0037.html": {
+    "1204": {
+      "label": "name",
+      "text": "Juwan Howard 5 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0038.html": {
+    "1204": {
+      "label": "name",
+      "text": "Zydrunas Ilgauskas 11 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "7' 3\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "260"
+    }
+  },
+  "foxsports-0039.html": {
+    "1204": {
+      "label": "name",
+      "text": "LeBron James 6 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0040.html": {
+    "1204": {
+      "label": "name",
+      "text": "James Jones 22 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0041.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jamaal Magloire 21 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "255"
+    }
+  },
+  "foxsports-0042.html": {
+    "1204": {
+      "label": "name",
+      "text": "Mike Miller 13 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1577_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1577_weight": {
+      "label": "weight",
+      "text": "218"
+    }
+  },
+  "foxsports-0043.html": {
+    "1204": {
+      "label": "name",
+      "text": "Dexter Pittman 45 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1560_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1560_weight": {
+      "label": "weight",
+      "text": "308"
+    }
+  },
+  "foxsports-0044.html": {
+    "1204": {
+      "label": "name",
+      "text": "Dwyane Wade 3 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0045.html": {
+    "1204": {
+      "label": "name",
+      "text": "Malik Allen 35 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "1597_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1597_weight": {
+      "label": "weight",
+      "text": "255"
+    }
+  },
+  "foxsports-0046.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ryan Anderson 33 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0047.html": {
+    "1204": {
+      "label": "name",
+      "text": "Brandon Bass 30 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0048.html": {
+    "1204": {
+      "label": "name",
+      "text": "Vince Carter 15 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0049.html": {
+    "1204": {
+      "label": "name",
+      "text": "Chris Duhon 25 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "6' 1\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "190"
+    }
+  },
+  "foxsports-0050.html": {
+    "1204": {
+      "label": "name",
+      "text": "Marcin Gortat 13 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0051.html": {
+    "1204": {
+      "label": "name",
+      "text": "Dwight Howard 12 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "265"
+    }
+  },
+  "foxsports-0052.html": {
+    "1204": {
+      "label": "name",
+      "text": "Rashard Lewis 9 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0053.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jameer Nelson 14 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "1605_height": {
+      "label": "height",
+      "text": "6' 0\""
+    },
+    "1605_weight": {
+      "label": "weight",
+      "text": "190"
+    }
+  },
+  "foxsports-0054.html": {
+    "1204": {
+      "label": "name",
+      "text": "Daniel Orton 21 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "1552_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1552_weight": {
+      "label": "weight",
+      "text": "255"
+    }
+  },
+  "foxsports-0055.html": {
+    "1204": {
+      "label": "name",
+      "text": "Mickael Pietrus 20 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "1608_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1608_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0056.html": {
+    "1204": {
+      "label": "name",
+      "text": "J.J. Redick 7 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "190"
+    }
+  },
+  "foxsports-0057.html": {
+    "1204": {
+      "label": "name",
+      "text": "Quentin Richardson 5 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "228"
+    }
+  },
+  "foxsports-0058.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jason Williams 44 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 1\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "190"
+    }
+  },
+  "foxsports-0059.html": {
+    "1204": {
+      "label": "name",
+      "text": "Gilbert Arenas 9 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "1605_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1605_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0060.html": {
+    "1204": {
+      "label": "name",
+      "text": "Hilton Armstrong 24 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0061.html": {
+    "1204": {
+      "label": "name",
+      "text": "Andray Blatche 7 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "1609_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1609_weight": {
+      "label": "weight",
+      "text": "260"
+    }
+  },
+  "foxsports-0062.html": {
+    "1204": {
+      "label": "name",
+      "text": "Trevor Booker 35 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0063.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kirk Hinrich 12 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "1602_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1602_weight": {
+      "label": "weight",
+      "text": "190"
+    }
+  },
+  "foxsports-0064.html": {
+    "1204": {
+      "label": "name",
+      "text": "Josh Howard 5 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "1568_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1568_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0065.html": {
+    "1204": {
+      "label": "name",
+      "text": "Yi Jianlian 31 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0066.html": {
+    "1204": {
+      "label": "name",
+      "text": "JaVale McGee 34 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "1609_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1609_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0067.html": {
+    "1204": {
+      "label": "name",
+      "text": "Hamady N'diaye 55 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "1601_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1601_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0068.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kevin Seraphin 13 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "1609_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1609_weight": {
+      "label": "weight",
+      "text": "275"
+    }
+  },
+  "foxsports-0069.html": {
+    "1204": {
+      "label": "name",
+      "text": "Al Thornton 14 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "1609_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1609_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0070.html": {
+    "1204": {
+      "label": "name",
+      "text": "John Wall 2 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "1609_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1609_weight": {
+      "label": "weight",
+      "text": "195"
+    }
+  },
+  "foxsports-0071.html": {
+    "1204": {
+      "label": "name",
+      "text": "Nick Young 1 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0072.html": {
+    "1204": {
+      "label": "name",
+      "text": "Omer Asik 3 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "255"
+    }
+  },
+  "foxsports-0073.html": {
+    "1204": {
+      "label": "name",
+      "text": "Keith Bogans 6 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0074.html": {
+    "1204": {
+      "label": "name",
+      "text": "Carlos Boozer 5 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "266"
+    }
+  },
+  "foxsports-0075.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ronnie Brewer 11 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "227"
+    }
+  },
+  "foxsports-0076.html": {
+    "1204": {
+      "label": "name",
+      "text": "Luol Deng 9 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0077.html": {
+    "1204": {
+      "label": "name",
+      "text": "Taj Gibson 22 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "1587_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1587_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0078.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kyle Korver 26 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "1605_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1605_weight": {
+      "label": "weight",
+      "text": "212"
+    }
+  },
+  "foxsports-0079.html": {
+    "1204": {
+      "label": "name",
+      "text": "John Lucas 15 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "5' 11\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "165"
+    }
+  },
+  "foxsports-0080.html": {
+    "1204": {
+      "label": "name",
+      "text": "Joakim Noah 13 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "232"
+    }
+  },
+  "foxsports-0081.html": {
+    "1204": {
+      "label": "name",
+      "text": "Derrick Rose 1 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "190"
+    }
+  },
+  "foxsports-0082.html": {
+    "1204": {
+      "label": "name",
+      "text": "Brian Scalabrine 24 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0083.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kurt Thomas 40 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0084.html": {
+    "1204": {
+      "label": "name",
+      "text": "C.J. Watson 32 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "175"
+    }
+  },
+  "foxsports-0085.html": {
+    "1204": {
+      "label": "name",
+      "text": "Christian Eyenga 8 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1550_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1550_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0086.html": {
+    "1204": {
+      "label": "name",
+      "text": "Daniel Gibson 1 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "200"
+    }
+  },
+  "foxsports-0087.html": {
+    "1204": {
+      "label": "name",
+      "text": "Joey Graham 12 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0088.html": {
+    "1204": {
+      "label": "name",
+      "text": "Manny Harris 6 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1605_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1605_weight": {
+      "label": "weight",
+      "text": "192"
+    }
+  },
+  "foxsports-0089.html": {
+    "1204": {
+      "label": "name",
+      "text": "J.J. Hickson 21 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "242"
+    }
+  },
+  "foxsports-0090.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ryan Hollins 5 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0091.html": {
+    "1204": {
+      "label": "name",
+      "text": "Antawn Jamison 4 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0092.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jamario Moon 15 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0093.html": {
+    "1204": {
+      "label": "name",
+      "text": "Anthony Parker 18 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0094.html": {
+    "1204": {
+      "label": "name",
+      "text": "Leon Powe 44 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1609_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1609_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0095.html": {
+    "1204": {
+      "label": "name",
+      "text": "Samardo Samuels 24 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1609_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1609_weight": {
+      "label": "weight",
+      "text": "260"
+    }
+  },
+  "foxsports-0096.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ramon Sessions 3 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "190"
+    }
+  },
+  "foxsports-0097.html": {
+    "1204": {
+      "label": "name",
+      "text": "Anderson Varejao 17 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "260"
+    }
+  },
+  "foxsports-0098.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jawad Williams 31 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0099.html": {
+    "1204": {
+      "label": "name",
+      "text": "Mo Williams 2 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 1\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "195"
+    }
+  },
+  "foxsports-0100.html": {
+    "1204": {
+      "label": "name",
+      "text": "Will Bynum 12 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 0\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "185"
+    }
+  },
+  "foxsports-0101.html": {
+    "1204": {
+      "label": "name",
+      "text": "Austin Daye 5 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0102.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ben Gordon 7 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "200"
+    }
+  },
+  "foxsports-0103.html": {
+    "1204": {
+      "label": "name",
+      "text": "Richard Hamilton 32 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "193"
+    }
+  },
+  "foxsports-0104.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jonas Jerebko 33 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1571_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1571_weight": {
+      "label": "weight",
+      "text": "231"
+    }
+  },
+  "foxsports-0105.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jason Maxiell 54 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "260"
+    }
+  },
+  "foxsports-0106.html": {
+    "1204": {
+      "label": "name",
+      "text": "Tracy McGrady 1 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "223"
+    }
+  },
+  "foxsports-0107.html": {
+    "1204": {
+      "label": "name",
+      "text": "Greg Monroe 10 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "253"
+    }
+  },
+  "foxsports-0108.html": {
+    "1204": {
+      "label": "name",
+      "text": "Tayshaun Prince 22 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0109.html": {
+    "1204": {
+      "label": "name",
+      "text": "Rodney Stuckey 3 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0110.html": {
+    "1204": {
+      "label": "name",
+      "text": "DaJuan Summers 35 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1603_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1603_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0111.html": {
+    "1204": {
+      "label": "name",
+      "text": "Charlie Villanueva 31 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "232"
+    }
+  },
+  "foxsports-0112.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ben Wallace 6 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0113.html": {
+    "1204": {
+      "label": "name",
+      "text": "Terrico White 23 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1553_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1553_weight": {
+      "label": "weight",
+      "text": "213"
+    }
+  },
+  "foxsports-0114.html": {
+    "1204": {
+      "label": "name",
+      "text": "Chris Wilcox 9 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0115.html": {
+    "1204": {
+      "label": "name",
+      "text": "Darren Collison 2 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 0\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "160"
+    }
+  },
+  "foxsports-0116.html": {
+    "1204": {
+      "label": "name",
+      "text": "Mike Dunleavy 17 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0117.html": {
+    "1204": {
+      "label": "name",
+      "text": "T.J. Ford 5 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 0\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "165"
+    }
+  },
+  "foxsports-0118.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jeff Foster 10 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0119.html": {
+    "1204": {
+      "label": "name",
+      "text": "Paul George 24 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0120.html": {
+    "1204": {
+      "label": "name",
+      "text": "Danny Granger 33 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "228"
+    }
+  },
+  "foxsports-0121.html": {
+    "1204": {
+      "label": "name",
+      "text": "Tyler Hansbrough 50 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0122.html": {
+    "1204": {
+      "label": "name",
+      "text": "Roy Hibbert 55 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "7' 2\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "278"
+    }
+  },
+  "foxsports-0123.html": {
+    "1204": {
+      "label": "name",
+      "text": "Dahntay Jones 1 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1603_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1603_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0124.html": {
+    "1204": {
+      "label": "name",
+      "text": "Solomon Jones 44 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0125.html": {
+    "1204": {
+      "label": "name",
+      "text": "Josh McRoberts 32 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0126.html": {
+    "1204": {
+      "label": "name",
+      "text": "James Posey 41 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "217"
+    }
+  },
+  "foxsports-0127.html": {
+    "1204": {
+      "label": "name",
+      "text": "A.J. Price 12 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "181"
+    }
+  },
+  "foxsports-0128.html": {
+    "1204": {
+      "label": "name",
+      "text": "Brandon Rush 25 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0129.html": {
+    "1204": {
+      "label": "name",
+      "text": "Lance Stephenson 6 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "1553_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1553_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0130.html": {
+    "1204": {
+      "label": "name",
+      "text": "Andrew Bogut 6 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "260"
+    }
+  },
+  "foxsports-0131.html": {
+    "1204": {
+      "label": "name",
+      "text": "Earl Boykins 11 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "5' 5\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "135"
+    }
+  },
+  "foxsports-0132.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jon Brockman 40 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "255"
+    }
+  },
+  "foxsports-0133.html": {
+    "1204": {
+      "label": "name",
+      "text": "Carlos Delfino 10 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0134.html": {
+    "1204": {
+      "label": "name",
+      "text": "Keyon Dooling 55 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "195"
+    }
+  },
+  "foxsports-0135.html": {
+    "1204": {
+      "label": "name",
+      "text": "Chris Douglas-Roberts 17 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0136.html": {
+    "1204": {
+      "label": "name",
+      "text": "Drew Gooden 0 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0137.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ersan Ilyasova 7 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0138.html": {
+    "1204": {
+      "label": "name",
+      "text": "Brandon Jennings 3 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 1\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "169"
+    }
+  },
+  "foxsports-0139.html": {
+    "1204": {
+      "label": "name",
+      "text": "Corey Maggette 5 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0140.html": {
+    "1204": {
+      "label": "name",
+      "text": "Luc Richard Mbah a Moute 12 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0141.html": {
+    "1204": {
+      "label": "name",
+      "text": "Michael Redd 22 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1576_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1576_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0142.html": {
+    "1204": {
+      "label": "name",
+      "text": "John Salmons 15 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "207"
+    }
+  },
+  "foxsports-0143.html": {
+    "1204": {
+      "label": "name",
+      "text": "Larry Sanders 8 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0144.html": {
+    "1204": {
+      "label": "name",
+      "text": "Brian Skinner 54 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "1576_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1576_weight": {
+      "label": "weight",
+      "text": "265"
+    }
+  },
+  "foxsports-0145.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ray Allen 20 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1606_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1606_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0146.html": {
+    "1204": {
+      "label": "name",
+      "text": "Avery Bradley 0 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1606_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1606_weight": {
+      "label": "weight",
+      "text": "195"
+    }
+  },
+  "foxsports-0147.html": {
+    "1204": {
+      "label": "name",
+      "text": "Marquis Daniels 8 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "200"
+    }
+  },
+  "foxsports-0148.html": {
+    "1204": {
+      "label": "name",
+      "text": "Glen Davis 11 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1606_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1606_weight": {
+      "label": "weight",
+      "text": "295"
+    }
+  },
+  "foxsports-0149.html": {
+    "1204": {
+      "label": "name",
+      "text": "Semih Erden 86 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1605_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1605_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0150.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kevin Garnett 5 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "253"
+    }
+  },
+  "foxsports-0151.html": {
+    "1204": {
+      "label": "name",
+      "text": "Luke Harangody 55 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1614_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1614_weight": {
+      "label": "weight",
+      "text": "246"
+    }
+  },
+  "foxsports-0152.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jermaine O'Neal 7 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "268"
+    }
+  },
+  "foxsports-0153.html": {
+    "1204": {
+      "label": "name",
+      "text": "Shaquille O'Neal 36 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1614_height": {
+      "label": "height",
+      "text": "7' 1\""
+    },
+    "1614_weight": {
+      "label": "weight",
+      "text": "325"
+    }
+  },
+  "foxsports-0154.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kendrick Perkins 43 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1573_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1573_weight": {
+      "label": "weight",
+      "text": "275"
+    }
+  },
+  "foxsports-0155.html": {
+    "1204": {
+      "label": "name",
+      "text": "Paul Pierce 34 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0156.html": {
+    "1204": {
+      "label": "name",
+      "text": "Nate Robinson 4 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "5' 9\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "180"
+    }
+  },
+  "foxsports-0157.html": {
+    "1204": {
+      "label": "name",
+      "text": "Rajon Rondo 9 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 1\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "186"
+    }
+  },
+  "foxsports-0158.html": {
+    "1204": {
+      "label": "name",
+      "text": "Von Wafer 12 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0159.html": {
+    "1204": {
+      "label": "name",
+      "text": "Delonte West 13 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "195"
+    }
+  },
+  "foxsports-0160.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jordan Farmar 2 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "180"
+    }
+  },
+  "foxsports-0161.html": {
+    "1204": {
+      "label": "name",
+      "text": "Derrick Favors 14 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "246"
+    }
+  },
+  "foxsports-0162.html": {
+    "1204": {
+      "label": "name",
+      "text": "Stephen Graham 26 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0163.html": {
+    "1204": {
+      "label": "name",
+      "text": "Devin Harris 34 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "190"
+    }
+  },
+  "foxsports-0164.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kris Humphries 43 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0165.html": {
+    "1204": {
+      "label": "name",
+      "text": "Damion James 10 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0166.html": {
+    "1204": {
+      "label": "name",
+      "text": "Brook Lopez 11 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "265"
+    }
+  },
+  "foxsports-0167.html": {
+    "1204": {
+      "label": "name",
+      "text": "Anthony Morrow 22 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0168.html": {
+    "1204": {
+      "label": "name",
+      "text": "Troy Murphy 7 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0169.html": {
+    "1204": {
+      "label": "name",
+      "text": "Travis Outlaw 21 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "207"
+    }
+  },
+  "foxsports-0170.html": {
+    "1204": {
+      "label": "name",
+      "text": "Johan Petro 27 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "247"
+    }
+  },
+  "foxsports-0171.html": {
+    "1204": {
+      "label": "name",
+      "text": "Quinton Ross 13 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "193"
+    }
+  },
+  "foxsports-0172.html": {
+    "1204": {
+      "label": "name",
+      "text": "Joe Smith 8 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0173.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ben Uzoh 18 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0174.html": {
+    "1204": {
+      "label": "name",
+      "text": "Terrence Williams 1 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "1606_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1606_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0175.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kelenna Azubuike 7 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1565_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1565_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0176.html": {
+    "1204": {
+      "label": "name",
+      "text": "Wilson Chandler 21 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0177.html": {
+    "1204": {
+      "label": "name",
+      "text": "Eddy Curry 34 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1574_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1574_weight": {
+      "label": "weight",
+      "text": "295"
+    }
+  },
+  "foxsports-0178.html": {
+    "1204": {
+      "label": "name",
+      "text": "Toney Douglas 23 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "185"
+    }
+  },
+  "foxsports-0179.html": {
+    "1204": {
+      "label": "name",
+      "text": "Raymond Felton 2 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 1\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0180.html": {
+    "1204": {
+      "label": "name",
+      "text": "Landry Fields 6 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0181.html": {
+    "1204": {
+      "label": "name",
+      "text": "Danilo Gallinari 8 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0182.html": {
+    "1204": {
+      "label": "name",
+      "text": "Roger Mason 18 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0183.html": {
+    "1204": {
+      "label": "name",
+      "text": "Timofey Mozgov 25 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "7' 1\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0184.html": {
+    "1204": {
+      "label": "name",
+      "text": "Anthony Randolph 4 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1606_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1606_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0185.html": {
+    "1204": {
+      "label": "name",
+      "text": "Andy Rautins 11 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1614_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1614_weight": {
+      "label": "weight",
+      "text": "195"
+    }
+  },
+  "foxsports-0186.html": {
+    "1204": {
+      "label": "name",
+      "text": "Amar'e Stoudemire 1 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0187.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ronny Turiaf 14 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "247"
+    }
+  },
+  "foxsports-0188.html": {
+    "1204": {
+      "label": "name",
+      "text": "Bill Walker 5 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0189.html": {
+    "1204": {
+      "label": "name",
+      "text": "Shawne Williams 3 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0190.html": {
+    "1204": {
+      "label": "name",
+      "text": "Tony Battie 4 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0191.html": {
+    "1204": {
+      "label": "name",
+      "text": "Craig Brackins 33 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "1614_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1614_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0192.html": {
+    "1204": {
+      "label": "name",
+      "text": "Elton Brand 42 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "254"
+    }
+  },
+  "foxsports-0193.html": {
+    "1204": {
+      "label": "name",
+      "text": "Spencer Hawes 00 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "7' 1\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0194.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jrue Holiday 11 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "180"
+    }
+  },
+  "foxsports-0195.html": {
+    "1204": {
+      "label": "name",
+      "text": "Andre Iguodala 9 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "207"
+    }
+  },
+  "foxsports-0196.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jason Kapono 72 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0197.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jodie Meeks 20 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "208"
+    }
+  },
+  "foxsports-0198.html": {
+    "1204": {
+      "label": "name",
+      "text": "Andres Nocioni 5 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0199.html": {
+    "1204": {
+      "label": "name",
+      "text": "Darius Songaila 25 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "248"
+    }
+  },
+  "foxsports-0200.html": {
+    "1204": {
+      "label": "name",
+      "text": "Marreese Speights 16 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0201.html": {
+    "1204": {
+      "label": "name",
+      "text": "Evan Turner 12 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0202.html": {
+    "1204": {
+      "label": "name",
+      "text": "Louis Williams 23 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 1\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "175"
+    }
+  },
+  "foxsports-0203.html": {
+    "1204": {
+      "label": "name",
+      "text": "Thaddeus Young 21 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0204.html": {
+    "1204": {
+      "label": "name",
+      "text": "Solomon Alabi 50 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "1605_height": {
+      "label": "height",
+      "text": "7' 1\""
+    },
+    "1605_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0205.html": {
+    "1204": {
+      "label": "name",
+      "text": "Leandro Barbosa 20 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "202"
+    }
+  },
+  "foxsports-0206.html": {
+    "1204": {
+      "label": "name",
+      "text": "Andrea Bargnani 7 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0207.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jerryd Bayless 5 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "1632_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1632_weight": {
+      "label": "weight",
+      "text": "200"
+    }
+  },
+  "foxsports-0208.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jose Calderon 8 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0209.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ed Davis 32 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0210.html": {
+    "1204": {
+      "label": "name",
+      "text": "DeMar DeRozan 10 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0211.html": {
+    "1204": {
+      "label": "name",
+      "text": "Joey Dorsey 9 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "268"
+    }
+  },
+  "foxsports-0212.html": {
+    "1204": {
+      "label": "name",
+      "text": "Reggie Evans 30 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0213.html": {
+    "1204": {
+      "label": "name",
+      "text": "Amir Johnson 15 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0214.html": {
+    "1204": {
+      "label": "name",
+      "text": "Linas Kleiza 11 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "1604_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1604_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0215.html": {
+    "1204": {
+      "label": "name",
+      "text": "Peja Stojakovic 16 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "229"
+    }
+  },
+  "foxsports-0216.html": {
+    "1204": {
+      "label": "name",
+      "text": "Sonny Weems 24 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0217.html": {
+    "1204": {
+      "label": "name",
+      "text": "Julian Wright 14 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0218.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jeff Adrien 4 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "243"
+    }
+  },
+  "foxsports-0219.html": {
+    "1204": {
+      "label": "name",
+      "text": "Louis Amundson 19 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "1574_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1574_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0220.html": {
+    "1204": {
+      "label": "name",
+      "text": "Charlie Bell 34 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "200"
+    }
+  },
+  "foxsports-0221.html": {
+    "1204": {
+      "label": "name",
+      "text": "Andris Biedrins 15 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0222.html": {
+    "1204": {
+      "label": "name",
+      "text": "Rodney Carney 25 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0223.html": {
+    "1204": {
+      "label": "name",
+      "text": "Stephen Curry 30 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "1576_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1576_weight": {
+      "label": "weight",
+      "text": "185"
+    }
+  },
+  "foxsports-0224.html": {
+    "1204": {
+      "label": "name",
+      "text": "Monta Ellis 8 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "180"
+    }
+  },
+  "foxsports-0225.html": {
+    "1204": {
+      "label": "name",
+      "text": "Dan Gadzuric 50 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0226.html": {
+    "1204": {
+      "label": "name",
+      "text": "David Lee 10 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0227.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jeremy Lin 7 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "200"
+    }
+  },
+  "foxsports-0228.html": {
+    "1204": {
+      "label": "name",
+      "text": "Vladimir Radmanovic 77 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0229.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ekpe Udoh 20 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "1557_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1557_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0230.html": {
+    "1204": {
+      "label": "name",
+      "text": "Brandan Wright 32 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0231.html": {
+    "1204": {
+      "label": "name",
+      "text": "Dorell Wright 1 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0232.html": {
+    "1204": {
+      "label": "name",
+      "text": "Al-Farouq Aminu 3 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0233.html": {
+    "1204": {
+      "label": "name",
+      "text": "Eric Bledsoe 12 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 1\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "195"
+    }
+  },
+  "foxsports-0234.html": {
+    "1204": {
+      "label": "name",
+      "text": "Rasual Butler 45 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0235.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jarron Collins 31 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "249"
+    }
+  },
+  "foxsports-0236.html": {
+    "1204": {
+      "label": "name",
+      "text": "Brian Cook 34 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "1609_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1609_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0237.html": {
+    "1204": {
+      "label": "name",
+      "text": "Baron Davis 5 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0238.html": {
+    "1204": {
+      "label": "name",
+      "text": "Randy Foye 4 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "213"
+    }
+  },
+  "foxsports-0239.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ryan Gomes 15 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0240.html": {
+    "1204": {
+      "label": "name",
+      "text": "Eric Gordon 10 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0241.html": {
+    "1204": {
+      "label": "name",
+      "text": "Blake Griffin 32 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "1587_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1587_weight": {
+      "label": "weight",
+      "text": "251"
+    }
+  },
+  "foxsports-0242.html": {
+    "1204": {
+      "label": "name",
+      "text": "DeAndre Jordan 9 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "265"
+    }
+  },
+  "foxsports-0243.html": {
+    "1204": {
+      "label": "name",
+      "text": "Chris Kaman 35 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "256"
+    }
+  },
+  "foxsports-0244.html": {
+    "1204": {
+      "label": "name",
+      "text": "Craig Smith 1 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "1606_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1606_weight": {
+      "label": "weight",
+      "text": "265"
+    }
+  },
+  "foxsports-0245.html": {
+    "1204": {
+      "label": "name",
+      "text": "Willie Warren 13 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0246.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ron Artest 15 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "260"
+    }
+  },
+  "foxsports-0247.html": {
+    "1204": {
+      "label": "name",
+      "text": "Matt Barnes 9 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "226"
+    }
+  },
+  "foxsports-0248.html": {
+    "1204": {
+      "label": "name",
+      "text": "Steve Blake 5 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "172"
+    }
+  },
+  "foxsports-0249.html": {
+    "1204": {
+      "label": "name",
+      "text": "Shannon Brown 12 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "1605_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1605_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0250.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kobe Bryant 24 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "1605_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1605_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0251.html": {
+    "1204": {
+      "label": "name",
+      "text": "Andrew Bynum 17 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "1576_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1576_weight": {
+      "label": "weight",
+      "text": "285"
+    }
+  },
+  "foxsports-0252.html": {
+    "1204": {
+      "label": "name",
+      "text": "Derrick Caracter 45 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "275"
+    }
+  },
+  "foxsports-0253.html": {
+    "1204": {
+      "label": "name",
+      "text": "Devin Ebanks 3 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0254.html": {
+    "1204": {
+      "label": "name",
+      "text": "Derek Fisher 2 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 1\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0255.html": {
+    "1204": {
+      "label": "name",
+      "text": "Pau Gasol 16 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0256.html": {
+    "1204": {
+      "label": "name",
+      "text": "Lamar Odom 7 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0257.html": {
+    "1204": {
+      "label": "name",
+      "text": "Theo Ratliff 50 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0258.html": {
+    "1204": {
+      "label": "name",
+      "text": "Sasha Vujacic 18 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0259.html": {
+    "1204": {
+      "label": "name",
+      "text": "Luke Walton 4 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0260.html": {
+    "1204": {
+      "label": "name",
+      "text": "Earl Barron 30 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "1606_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1606_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0261.html": {
+    "1204": {
+      "label": "name",
+      "text": "Earl Clark 55 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "1589_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1589_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0262.html": {
+    "1204": {
+      "label": "name",
+      "text": "Goran Dragic 2 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "1627_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1627_weight": {
+      "label": "weight",
+      "text": "190"
+    }
+  },
+  "foxsports-0263.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jared Dudley 3 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "1627_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1627_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0264.html": {
+    "1204": {
+      "label": "name",
+      "text": "Channing Frye 8 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "1626_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1626_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0265.html": {
+    "1204": {
+      "label": "name",
+      "text": "Grant Hill 33 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "1626_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1626_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0266.html": {
+    "1204": {
+      "label": "name",
+      "text": "Gani Lawal 31 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "1560_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1560_weight": {
+      "label": "weight",
+      "text": "234"
+    }
+  },
+  "foxsports-0267.html": {
+    "1204": {
+      "label": "name",
+      "text": "Robin Lopez 15 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "1626_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1626_weight": {
+      "label": "weight",
+      "text": "255"
+    }
+  },
+  "foxsports-0268.html": {
+    "1204": {
+      "label": "name",
+      "text": "Steve Nash 13 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "1627_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1627_weight": {
+      "label": "weight",
+      "text": "178"
+    }
+  },
+  "foxsports-0269.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jason Richardson 23 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "1627_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1627_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0270.html": {
+    "1204": {
+      "label": "name",
+      "text": "Hedo Turkoglu 19 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "1626_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1626_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0271.html": {
+    "1204": {
+      "label": "name",
+      "text": "Hakim Warrick 21 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "1627_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1627_weight": {
+      "label": "weight",
+      "text": "219"
+    }
+  },
+  "foxsports-0272.html": {
+    "1204": {
+      "label": "name",
+      "text": "Omri Casspi 18 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "1592_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1592_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0273.html": {
+    "1204": {
+      "label": "name",
+      "text": "DeMarcus Cousins 15 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "270"
+    }
+  },
+  "foxsports-0274.html": {
+    "1204": {
+      "label": "name",
+      "text": "Samuel Dalembert 10 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0275.html": {
+    "1204": {
+      "label": "name",
+      "text": "Tyreke Evans 13 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "1591_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1591_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0276.html": {
+    "1204": {
+      "label": "name",
+      "text": "Francisco Garcia 32 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "195"
+    }
+  },
+  "foxsports-0277.html": {
+    "1204": {
+      "label": "name",
+      "text": "Donte Greene 20 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "226"
+    }
+  },
+  "foxsports-0278.html": {
+    "1204": {
+      "label": "name",
+      "text": "Luther Head 9 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "185"
+    }
+  },
+  "foxsports-0279.html": {
+    "1204": {
+      "label": "name",
+      "text": "Darnell Jackson 41 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "253"
+    }
+  },
+  "foxsports-0280.html": {
+    "1204": {
+      "label": "name",
+      "text": "Pooh Jeter 5 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "1606_height": {
+      "label": "height",
+      "text": "5' 11\""
+    },
+    "1606_weight": {
+      "label": "weight",
+      "text": "175"
+    }
+  },
+  "foxsports-0281.html": {
+    "1204": {
+      "label": "name",
+      "text": "Carl Landry 24 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "248"
+    }
+  },
+  "foxsports-0282.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jason Thompson 34 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "1617_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1617_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0283.html": {
+    "1204": {
+      "label": "name",
+      "text": "Beno Udrih 19 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0284.html": {
+    "1204": {
+      "label": "name",
+      "text": "Hassan Whiteside 33 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0285.html": {
+    "1204": {
+      "label": "name",
+      "text": "Arron Afflalo 6 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "1614_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1614_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0286.html": {
+    "1204": {
+      "label": "name",
+      "text": "Chris Andersen 11 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "1614_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1614_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0287.html": {
+    "1204": {
+      "label": "name",
+      "text": "Carmelo Anthony 15 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "238"
+    }
+  },
+  "foxsports-0288.html": {
+    "1204": {
+      "label": "name",
+      "text": "Renaldo Balkman 32 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "1605_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1605_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0289.html": {
+    "1204": {
+      "label": "name",
+      "text": "Chauncey Billups 1 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "202"
+    }
+  },
+  "foxsports-0290.html": {
+    "1204": {
+      "label": "name",
+      "text": "Anthony Carter 25 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "1614_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1614_weight": {
+      "label": "weight",
+      "text": "195"
+    }
+  },
+  "foxsports-0291.html": {
+    "1204": {
+      "label": "name",
+      "text": "Melvin Ely 34 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "1606_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1606_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0292.html": {
+    "1204": {
+      "label": "name",
+      "text": "Gary Forbes 0 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "1614_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1614_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0293.html": {
+    "1204": {
+      "label": "name",
+      "text": "Al Harrington 7 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0294.html": {
+    "1204": {
+      "label": "name",
+      "text": "Nene Hilario 31 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0295.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ty Lawson 3 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "1614_height": {
+      "label": "height",
+      "text": "5' 11\""
+    },
+    "1614_weight": {
+      "label": "weight",
+      "text": "195"
+    }
+  },
+  "foxsports-0296.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kenyon Martin 4 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "1573_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1573_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0297.html": {
+    "1204": {
+      "label": "name",
+      "text": "J.R. Smith 5 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0298.html": {
+    "1204": {
+      "label": "name",
+      "text": "Shelden Williams 23 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0299.html": {
+    "1204": {
+      "label": "name",
+      "text": "Michael Beasley 8 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "1612_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1612_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0300.html": {
+    "1204": {
+      "label": "name",
+      "text": "Corey Brewer 22 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "188"
+    }
+  },
+  "foxsports-0301.html": {
+    "1204": {
+      "label": "name",
+      "text": "Wayne Ellington 19 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "200"
+    }
+  },
+  "foxsports-0302.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jonny Flynn 10 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "1576_height": {
+      "label": "height",
+      "text": "6' 0\""
+    },
+    "1576_weight": {
+      "label": "weight",
+      "text": "195"
+    }
+  },
+  "foxsports-0303.html": {
+    "1204": {
+      "label": "name",
+      "text": "Lazar Hayward 32 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0304.html": {
+    "1204": {
+      "label": "name",
+      "text": "Wes Johnson 4 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0305.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kosta Koufos 41 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "275"
+    }
+  },
+  "foxsports-0306.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kevin Love 42 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "260"
+    }
+  },
+  "foxsports-0307.html": {
+    "1204": {
+      "label": "name",
+      "text": "Darko Milicic 31 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "275"
+    }
+  },
+  "foxsports-0308.html": {
+    "1204": {
+      "label": "name",
+      "text": "Nikola Pekovic 14 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "290"
+    }
+  },
+  "foxsports-0309.html": {
+    "1204": {
+      "label": "name",
+      "text": "Luke Ridnour 13 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "175"
+    }
+  },
+  "foxsports-0310.html": {
+    "1204": {
+      "label": "name",
+      "text": "Sebastian Telfair 3 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "6' 0\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "170"
+    }
+  },
+  "foxsports-0311.html": {
+    "1204": {
+      "label": "name",
+      "text": "Anthony Tolliver 44 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0312.html": {
+    "1204": {
+      "label": "name",
+      "text": "Martell Webster 5 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "1576_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1576_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0313.html": {
+    "1204": {
+      "label": "name",
+      "text": "LaMarcus Aldridge 12 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "246"
+    }
+  },
+  "foxsports-0314.html": {
+    "1204": {
+      "label": "name",
+      "text": "Luke Babbitt 11 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "217"
+    }
+  },
+  "foxsports-0315.html": {
+    "1204": {
+      "label": "name",
+      "text": "Nicolas Batum 88 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0316.html": {
+    "1204": {
+      "label": "name",
+      "text": "Marcus Camby 23 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0317.html": {
+    "1204": {
+      "label": "name",
+      "text": "Dante Cunningham 33 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "227"
+    }
+  },
+  "foxsports-0318.html": {
+    "1204": {
+      "label": "name",
+      "text": "Rudy Fernandez 5 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "179"
+    }
+  },
+  "foxsports-0319.html": {
+    "1204": {
+      "label": "name",
+      "text": "Armon Johnson 1 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1626_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1626_weight": {
+      "label": "weight",
+      "text": "195"
+    }
+  },
+  "foxsports-0320.html": {
+    "1204": {
+      "label": "name",
+      "text": "Sean Marks 4 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0321.html": {
+    "1204": {
+      "label": "name",
+      "text": "Wesley Matthews 2 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1625_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1625_weight": {
+      "label": "weight",
+      "text": "200"
+    }
+  },
+  "foxsports-0322.html": {
+    "1204": {
+      "label": "name",
+      "text": "Andre Miller 24 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1626_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1626_weight": {
+      "label": "weight",
+      "text": "200"
+    }
+  },
+  "foxsports-0323.html": {
+    "1204": {
+      "label": "name",
+      "text": "Patrick Mills 8 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 0\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "185"
+    }
+  },
+  "foxsports-0324.html": {
+    "1204": {
+      "label": "name",
+      "text": "Greg Oden 52 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1565_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1565_weight": {
+      "label": "weight",
+      "text": "285"
+    }
+  },
+  "foxsports-0325.html": {
+    "1204": {
+      "label": "name",
+      "text": "Joel Przybilla 10 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "7' 1\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "259"
+    }
+  },
+  "foxsports-0326.html": {
+    "1204": {
+      "label": "name",
+      "text": "Brandon Roy 7 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "211"
+    }
+  },
+  "foxsports-0327.html": {
+    "1204": {
+      "label": "name",
+      "text": "Elliot Williams 9 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "1559_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1559_weight": {
+      "label": "weight",
+      "text": "183"
+    }
+  },
+  "foxsports-0328.html": {
+    "1204": {
+      "label": "name",
+      "text": "Cole Aldrich 45 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1606_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1606_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0329.html": {
+    "1204": {
+      "label": "name",
+      "text": "Nick Collison 4 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "255"
+    }
+  },
+  "foxsports-0330.html": {
+    "1204": {
+      "label": "name",
+      "text": "Daequan Cook 14 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0331.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kevin Durant 35 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1626_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1626_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0332.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jeff Green 22 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1626_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1626_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0333.html": {
+    "1204": {
+      "label": "name",
+      "text": "James Harden 13 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1626_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1626_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0334.html": {
+    "1204": {
+      "label": "name",
+      "text": "Serge Ibaka 9 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0335.html": {
+    "1204": {
+      "label": "name",
+      "text": "Royal Ivey 7 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0336.html": {
+    "1204": {
+      "label": "name",
+      "text": "Nenad Krstic 12 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1626_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1626_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0337.html": {
+    "1204": {
+      "label": "name",
+      "text": "Eric Maynor 6 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1627_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1627_weight": {
+      "label": "weight",
+      "text": "170"
+    }
+  },
+  "foxsports-0338.html": {
+    "1204": {
+      "label": "name",
+      "text": "Byron Mullens 23 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "275"
+    }
+  },
+  "foxsports-0339.html": {
+    "1204": {
+      "label": "name",
+      "text": "Morris Peterson 42 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0340.html": {
+    "1204": {
+      "label": "name",
+      "text": "Thabo Sefolosha 2 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1626_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1626_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0341.html": {
+    "1204": {
+      "label": "name",
+      "text": "Russell Westbrook 0 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1627_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1627_weight": {
+      "label": "weight",
+      "text": "190"
+    }
+  },
+  "foxsports-0342.html": {
+    "1204": {
+      "label": "name",
+      "text": "D.J. White 3 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "251"
+    }
+  },
+  "foxsports-0343.html": {
+    "1204": {
+      "label": "name",
+      "text": "Raja Bell 19 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0344.html": {
+    "1204": {
+      "label": "name",
+      "text": "Francisco Elson 16 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0345.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jeremy Evans 40 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "1604_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1604_weight": {
+      "label": "weight",
+      "text": "196"
+    }
+  },
+  "foxsports-0346.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kyrylo Fesenko 44 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "7' 1\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "280"
+    }
+  },
+  "foxsports-0347.html": {
+    "1204": {
+      "label": "name",
+      "text": "Gordon Hayward 20 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "207"
+    }
+  },
+  "foxsports-0348.html": {
+    "1204": {
+      "label": "name",
+      "text": "Al Jefferson 25 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "280"
+    }
+  },
+  "foxsports-0349.html": {
+    "1204": {
+      "label": "name",
+      "text": "Andrei Kirilenko 47 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0350.html": {
+    "1204": {
+      "label": "name",
+      "text": "C.J. Miles 34 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "232"
+    }
+  },
+  "foxsports-0351.html": {
+    "1204": {
+      "label": "name",
+      "text": "Paul Millsap 24 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "1611_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1611_weight": {
+      "label": "weight",
+      "text": "250"
+    }
+  },
+  "foxsports-0352.html": {
+    "1204": {
+      "label": "name",
+      "text": "Mehmet Okur 13 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "1563_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1563_weight": {
+      "label": "weight",
+      "text": "265"
+    }
+  },
+  "foxsports-0353.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ronnie Price 17 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "187"
+    }
+  },
+  "foxsports-0354.html": {
+    "1204": {
+      "label": "name",
+      "text": "Earl Watson 11 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 1\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "185"
+    }
+  },
+  "foxsports-0355.html": {
+    "1204": {
+      "label": "name",
+      "text": "Deron Williams 8 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "1620_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1620_weight": {
+      "label": "weight",
+      "text": "207"
+    }
+  },
+  "foxsports-0356.html": {
+    "1204": {
+      "label": "name",
+      "text": "Alexis Ajinca 8 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "262"
+    }
+  },
+  "foxsports-0357.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jose Juan Barea 11 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 0\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "175"
+    }
+  },
+  "foxsports-0358.html": {
+    "1204": {
+      "label": "name",
+      "text": "Rodrigue Beaubois 3 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1566_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1566_weight": {
+      "label": "weight",
+      "text": "182"
+    }
+  },
+  "foxsports-0359.html": {
+    "1204": {
+      "label": "name",
+      "text": "Caron Butler 4 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "228"
+    }
+  },
+  "foxsports-0360.html": {
+    "1204": {
+      "label": "name",
+      "text": "Brian Cardinal 35 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "241"
+    }
+  },
+  "foxsports-0361.html": {
+    "1204": {
+      "label": "name",
+      "text": "Tyson Chandler 6 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "7' 1\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0362.html": {
+    "1204": {
+      "label": "name",
+      "text": "Brendan Haywood 33 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "263"
+    }
+  },
+  "foxsports-0363.html": {
+    "1204": {
+      "label": "name",
+      "text": "Dominique Jones 20 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0364.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jason Kidd 2 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0365.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ian Mahinmi 28 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0366.html": {
+    "1204": {
+      "label": "name",
+      "text": "Shawn Marion 0 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "228"
+    }
+  },
+  "foxsports-0367.html": {
+    "1204": {
+      "label": "name",
+      "text": "Steve Novak 21 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0368.html": {
+    "1204": {
+      "label": "name",
+      "text": "Dirk Nowitzki 41 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1618_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1618_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0369.html": {
+    "1204": {
+      "label": "name",
+      "text": "DeShawn Stevenson 92 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "218"
+    }
+  },
+  "foxsports-0370.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jason Terry 31 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "180"
+    }
+  },
+  "foxsports-0371.html": {
+    "1204": {
+      "label": "name",
+      "text": "Shane Battier 31 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0372.html": {
+    "1204": {
+      "label": "name",
+      "text": "Aaron Brooks 0 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1619_height": {
+      "label": "height",
+      "text": "6' 0\""
+    },
+    "1619_weight": {
+      "label": "weight",
+      "text": "161"
+    }
+  },
+  "foxsports-0373.html": {
+    "1204": {
+      "label": "name",
+      "text": "Chase Budinger 10 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1593_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1593_weight": {
+      "label": "weight",
+      "text": "218"
+    }
+  },
+  "foxsports-0374.html": {
+    "1204": {
+      "label": "name",
+      "text": "Chuck Hayes 44 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1608_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1608_weight": {
+      "label": "weight",
+      "text": "238"
+    }
+  },
+  "foxsports-0375.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jordan Hill 27 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1608_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1608_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0376.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jared Jeffries 20 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0377.html": {
+    "1204": {
+      "label": "name",
+      "text": "Courtney Lee 5 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "200"
+    }
+  },
+  "foxsports-0378.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kyle Lowry 7 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 0\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0379.html": {
+    "1204": {
+      "label": "name",
+      "text": "Kevin Martin 12 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "185"
+    }
+  },
+  "foxsports-0380.html": {
+    "1204": {
+      "label": "name",
+      "text": "Brad Miller 52 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "261"
+    }
+  },
+  "foxsports-0381.html": {
+    "1204": {
+      "label": "name",
+      "text": "Yao Ming 11 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "7' 6\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "310"
+    }
+  },
+  "foxsports-0382.html": {
+    "1204": {
+      "label": "name",
+      "text": "Patrick Patterson 54 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1549_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1549_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0383.html": {
+    "1204": {
+      "label": "name",
+      "text": "Luis Scola 4 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0384.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ishmael Smith 13 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1622_height": {
+      "label": "height",
+      "text": "6' 0\""
+    },
+    "1622_weight": {
+      "label": "weight",
+      "text": "175"
+    }
+  },
+  "foxsports-0385.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jermaine Taylor 8 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "1593_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1593_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0386.html": {
+    "1204": {
+      "label": "name",
+      "text": "Tony Allen 9 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "1628_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1628_weight": {
+      "label": "weight",
+      "text": "213"
+    }
+  },
+  "foxsports-0387.html": {
+    "1204": {
+      "label": "name",
+      "text": "Darrell Arthur 00 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "1628_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1628_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0388.html": {
+    "1204": {
+      "label": "name",
+      "text": "DeMarre Carroll 1 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "1585_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1585_weight": {
+      "label": "weight",
+      "text": "212"
+    }
+  },
+  "foxsports-0389.html": {
+    "1204": {
+      "label": "name",
+      "text": "Mike Conley 11 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "1628_height": {
+      "label": "height",
+      "text": "6' 1\""
+    },
+    "1628_weight": {
+      "label": "weight",
+      "text": "185"
+    }
+  },
+  "foxsports-0390.html": {
+    "1204": {
+      "label": "name",
+      "text": "Marc Gasol 33 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "1627_height": {
+      "label": "height",
+      "text": "7' 1\""
+    },
+    "1627_weight": {
+      "label": "weight",
+      "text": "265"
+    }
+  },
+  "foxsports-0391.html": {
+    "1204": {
+      "label": "name",
+      "text": "Rudy Gay 22 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "1628_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1628_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0392.html": {
+    "1204": {
+      "label": "name",
+      "text": "Hamed Haddadi 15 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "1621_height": {
+      "label": "height",
+      "text": "7' 2\""
+    },
+    "1621_weight": {
+      "label": "weight",
+      "text": "265"
+    }
+  },
+  "foxsports-0393.html": {
+    "1204": {
+      "label": "name",
+      "text": "Xavier Henry 13 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "1628_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1628_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0394.html": {
+    "1204": {
+      "label": "name",
+      "text": "O.J. Mayo 32 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "1628_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1628_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0395.html": {
+    "1204": {
+      "label": "name",
+      "text": "Zach Randolph 50 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "1599_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1599_weight": {
+      "label": "weight",
+      "text": "260"
+    }
+  },
+  "foxsports-0396.html": {
+    "1204": {
+      "label": "name",
+      "text": "Hasheem Thabeet 34 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "1590_height": {
+      "label": "height",
+      "text": "7' 3\""
+    },
+    "1590_weight": {
+      "label": "weight",
+      "text": "267"
+    }
+  },
+  "foxsports-0397.html": {
+    "1204": {
+      "label": "name",
+      "text": "Sam Young 4 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "1578_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1578_weight": {
+      "label": "weight",
+      "text": "220"
+    }
+  },
+  "foxsports-0398.html": {
+    "1204": {
+      "label": "name",
+      "text": "David Andersen 11 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1627_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1627_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0399.html": {
+    "1204": {
+      "label": "name",
+      "text": "Trevor Ariza 1 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0400.html": {
+    "1204": {
+      "label": "name",
+      "text": "Marcus Banks 15 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1607_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1607_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0401.html": {
+    "1204": {
+      "label": "name",
+      "text": "Marco Belinelli 8 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 5\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "200"
+    }
+  },
+  "foxsports-0402.html": {
+    "1204": {
+      "label": "name",
+      "text": "Aaron Gray 34 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1608_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1608_weight": {
+      "label": "weight",
+      "text": "270"
+    }
+  },
+  "foxsports-0403.html": {
+    "1204": {
+      "label": "name",
+      "text": "Willie Green 33 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1607_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1607_weight": {
+      "label": "weight",
+      "text": "201"
+    }
+  },
+  "foxsports-0404.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jarrett Jack 2 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1627_height": {
+      "label": "height",
+      "text": "6' 3\""
+    },
+    "1627_weight": {
+      "label": "weight",
+      "text": "200"
+    }
+  },
+  "foxsports-0405.html": {
+    "1204": {
+      "label": "name",
+      "text": "DJ Mbenga 28 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "255"
+    }
+  },
+  "foxsports-0406.html": {
+    "1204": {
+      "label": "name",
+      "text": "Pops Mensah-Bonsu 44 | Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1607_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1607_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0407.html": {
+    "1204": {
+      "label": "name",
+      "text": "Emeka Okafor 50 | Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "255"
+    }
+  },
+  "foxsports-0408.html": {
+    "1204": {
+      "label": "name",
+      "text": "Chris Paul 3 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1615_height": {
+      "label": "height",
+      "text": "6' 0\""
+    },
+    "1615_weight": {
+      "label": "weight",
+      "text": "175"
+    }
+  },
+  "foxsports-0409.html": {
+    "1204": {
+      "label": "name",
+      "text": "Quincy Pondexter 20 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1607_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1607_weight": {
+      "label": "weight",
+      "text": "225"
+    }
+  },
+  "foxsports-0410.html": {
+    "1204": {
+      "label": "name",
+      "text": "Jason Smith 14 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1607_height": {
+      "label": "height",
+      "text": "7' 0\""
+    },
+    "1607_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0411.html": {
+    "1204": {
+      "label": "name",
+      "text": "Marcus Thornton 5 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1585_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1585_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0412.html": {
+    "1204": {
+      "label": "name",
+      "text": "David West 30 | Power Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "1610_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1610_weight": {
+      "label": "weight",
+      "text": "240"
+    }
+  },
+  "foxsports-0413.html": {
+    "1204": {
+      "label": "name",
+      "text": "James Anderson 25 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "1616_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1616_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  },
+  "foxsports-0414.html": {
+    "1204": {
+      "label": "name",
+      "text": "DeJuan Blair 45 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "1587_height": {
+      "label": "height",
+      "text": "6' 8\""
+    },
+    "1587_weight": {
+      "label": "weight",
+      "text": "270"
+    }
+  },
+  "foxsports-0415.html": {
+    "1204": {
+      "label": "name",
+      "text": "Matt Bonner 15 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "6' 10\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "235"
+    }
+  },
+  "foxsports-0416.html": {
+    "1204": {
+      "label": "name",
+      "text": "Tim Duncan 21 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "6' 11\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "255"
+    }
+  },
+  "foxsports-0417.html": {
+    "1204": {
+      "label": "name",
+      "text": "Manu Ginobili 20 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "205"
+    }
+  },
+  "foxsports-0418.html": {
+    "1204": {
+      "label": "name",
+      "text": "George Hill 3 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "180"
+    }
+  },
+  "foxsports-0419.html": {
+    "1204": {
+      "label": "name",
+      "text": "Richard Jefferson 24 | Small Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "6' 7\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "230"
+    }
+  },
+  "foxsports-0420.html": {
+    "1204": {
+      "label": "name",
+      "text": "Antonio McDyess 34 | Forward-Center"
+    },
+    "1207": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "6' 9\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "245"
+    }
+  },
+  "foxsports-0421.html": {
+    "1204": {
+      "label": "name",
+      "text": "Gary Neal 14 | Shooting Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "1624_height": {
+      "label": "height",
+      "text": "6' 4\""
+    },
+    "1624_weight": {
+      "label": "weight",
+      "text": "210"
+    }
+  },
+  "foxsports-0422.html": {
+    "1204": {
+      "label": "name",
+      "text": "Tony Parker 9 | Point Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "185"
+    }
+  },
+  "foxsports-0423.html": {
+    "1204": {
+      "label": "name",
+      "text": "Chris Quinn 11 | Guard"
+    },
+    "1207": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "1623_height": {
+      "label": "height",
+      "text": "6' 2\""
+    },
+    "1623_weight": {
+      "label": "weight",
+      "text": "175"
+    }
+  },
+  "foxsports-0424.html": {
+    "1204": {
+      "label": "name",
+      "text": "Ime Udoka 5 | Guard-Forward"
+    },
+    "1207": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "1613_height": {
+      "label": "height",
+      "text": "6' 6\""
+    },
+    "1613_weight": {
+      "label": "weight",
+      "text": "215"
+    }
+  }
+}

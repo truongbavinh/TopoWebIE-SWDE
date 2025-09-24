@@ -1,0 +1,2 @@
+domain,pages,extracted,tp,fp,fn,precision,recall,f1
+university,2507,2506,2458,48,0,98.08,100.0,99.03

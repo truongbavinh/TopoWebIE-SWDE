@@ -1,0 +1,3082 @@
+{
+  "newegg-0000.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot S90 Black 10.0 MP 3.0\" 461K LCD 3.8X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "716": {
+      "label": "price",
+      "text": "$349.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0001.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon  PowerShot D10  Blue  12.1 MP  2.5\" 230K  LCD 3X  Optical Zoom Waterproof Shockproof Freezeproof Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$268.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0002.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot G11 Black 10.0 MP 2.8\" 461K Vari-angle LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$449.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0003.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-W330 Black 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 26mm Wide Angle Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0004.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SX210 IS Black 14.1 MP 3.0\" 230K LCD 14X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "709": {
+      "label": "price",
+      "text": "$329.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0005.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD940 IS Blue 12.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$199.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0006.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX HS10 Black 10.0 MP 3.0\" 230K Tilting LCD 30X Optical Zoom 24mm Wide Angle Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$429.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0007.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-TX7 Blue 10.2 MP 3.5\" 921K Touch LCD 4X Optical Zoom 25mm Wide Angle Digital Camera"
+    },
+    "716": {
+      "label": "price",
+      "text": "$399.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0008.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX F80EXR Black 12.0 MP 3.0\" 230K LCD 10X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$239.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0009.html": {
+    "672": {
+      "label": "model",
+      "text": "OLYMPUS SP-800UZ 14 MP 3.0\" LCD 30X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "711": {
+      "label": "price",
+      "text": "$349.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Olympus America Inc."
+    }
+  },
+  "newegg-0010.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD1400 IS Black 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "709": {
+      "label": "price",
+      "text": "$229.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0011.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD940 IS Silver 12.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$199.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0012.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-TX7 Silver 10.2 MP 3.5\" 921K Touch LCD 4X Optical Zoom 25mm Wide Angle Digital Camera"
+    },
+    "716": {
+      "label": "price",
+      "text": "$399.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0013.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD1300 IS Silver 12.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$179.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0014.html": {
+    "672": {
+      "label": "model",
+      "text": "Panasonic DMC-TS2D Orange 14.1 MP 2.7\" TFT(230K) LCD 4.6X Optical Zoom Waterproof Shockproof 28mm Wide Angle Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$299.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0015.html": {
+    "672": {
+      "label": "model",
+      "text": "CASIO EXILIM EX-FH25 Black 10 MP 3.0\" LCD 20X Optical Zoom 26mm Wide Angle Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$329.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0016.html": {
+    "672": {
+      "label": "model",
+      "text": "Sony Cyber-shot DSC-TX5 10.2MP CMOS Digital Camera with 4x Wide Angle Zoom(Black)"
+    },
+    "711": {
+      "label": "price",
+      "text": "$349.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0017.html": {
+    "672": {
+      "label": "model",
+      "text": "Sony Cyber-shot DSC-TX5 10.2MP CMOS Digital Camera with 4x Wide Angle Zoom(Red)"
+    },
+    "708": {
+      "label": "price",
+      "text": "$349.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0018.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX XP10 Silver 12.0 MP 2.7\" 230K LCD 5X Optical Zoom Waterproof Shockproof Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$159.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0019.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-W350 Blue 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 26mm Wide Angle Digital Camera"
+    },
+    "718": {
+      "label": "price",
+      "text": "$179.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0020.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-W330 Red 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 26mm Wide Angle Digital Camera"
+    },
+    "718": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0021.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-W330 Silver 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 26mm Wide Angle Digital Camera"
+    },
+    "718": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0022.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG TL105 Black 3X Optical Zoom 27.5mm Wide Angle Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$149.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0023.html": {
+    "672": {
+      "label": "model",
+      "text": "Panasonic DMC-TS2S Silver 14.1 MP 2.7\" TFT(230K) LCD 4.6X Optical Zoom Waterproof Shockproof 28mm Wide Angle Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$299.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0024.html": {
+    "672": {
+      "label": "model",
+      "text": "Kodak EasyShare M575 Blue 14 MP 3.0\" LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Kodak"
+    }
+  },
+  "newegg-0025.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX JZ500 Black 14 MP 2.7\" 230K LCD 10X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$199.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0026.html": {
+    "672": {
+      "label": "model",
+      "text": "Nikon COOLPIX S6000 Black 14.2 MP 2.7\" 231K Anti-reflection Coating LCD 7X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$209.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Nikon Inc"
+    }
+  },
+  "newegg-0027.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot A495 Red 10.0 MP 2.5\" 115K LCD 3.3X Optical Zoom Digital Camera"
+    },
+    "717": {
+      "label": "price",
+      "text": "$99.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0028.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX Z70 Black 12.0 MP 2.7\" 230K LCD 5X Optical Zoom Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$115.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0029.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM JZ300 Black 12.1 MP 230 K LCD 10X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$159.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0030.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD1300 IS Green 12.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "709": {
+      "label": "price",
+      "text": "$179.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0031.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD1400 IS Pink 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$229.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0032.html": {
+    "672": {
+      "label": "model",
+      "text": "Panasonic LUMIX DMC-FH20 Blue 14 MP 2.7\" 230K LCD 8X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$199.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0033.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD1400 IS Silver 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "709": {
+      "label": "price",
+      "text": "$229.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0034.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-W370 Red 14.1 MP 3.0\" 230K LCD 7X Optical Zoom Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$199.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0035.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG TL110 Tomato Orange 14.2 MP 2.7\" LCD 5X Optical Zoom 27mm Wide Angle Digital Camera HDTV Output"
+    },
+    "704": {
+      "label": "price",
+      "text": "$199.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0036.html": {
+    "672": {
+      "label": "model",
+      "text": "Kodak EasyShare C142 Red 10 MP 2.5\" LCD 3X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$59.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Kodak"
+    }
+  },
+  "newegg-0037.html": {
+    "672": {
+      "label": "model",
+      "text": "CASIO EXILIM EX-G1 Red 12.1 MP 2.5\" 230K LCD 3X Optical Zoom Waterproof Shockproof Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$189.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0038.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SX20 IS Black 12.1 MP 2.5\" 230K Vari-Angle LCD 20X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$369.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0039.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX S1800 Black 12.0 MP 3.0\" 230K LCD 18X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$178.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0040.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG DualView TL225 Black/Purple 12.2 MP 3.5\" 1152K Full Touch + 1.5\" 61K LCD 4.6X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "719": {
+      "label": "price",
+      "text": "$299.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0041.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG DualView TL220 Black/Red 12.2 MP 3.0\" 230K Full Touch + 1.5\" 61K LCD 4.6X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "719": {
+      "label": "price",
+      "text": "$249.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0042.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FinePix Z33WP Green 10.0 MP 2.7\" 230K LCD 3X Optical Zoom 3m Waterproof Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$114.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0043.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG DualView TL225 Black/Orange 12.2 MP 3.5\" 1152K Full Touch + 1.5\" 61K LCD 4.6X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "711": {
+      "label": "price",
+      "text": "$299.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0044.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG DualView TL220 Black/Blue 12.2 MP 3.0\" 230K Full Touch + 1.5\" 61K LCD 4.6X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "709": {
+      "label": "price",
+      "text": "$249.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0045.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX XP10 Green 12.0 MP 2.7\" 230K LCD 5X Optical Zoom Waterproof Shockproof Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$172.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0046.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG TL105 Silver 12.2 MP 2.7\" 230K LCD 4X Optical Zoom 27.5mm Wide Angle Digital Camera"
+    },
+    "711": {
+      "label": "price",
+      "text": "$149.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0047.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX AX200 Black 12 MP 2.7\" 230K LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$89.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0048.html": {
+    "672": {
+      "label": "model",
+      "text": "GE A1250 Black 12.2 MP 2.5\" 234K LCD 5X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "GE"
+    }
+  },
+  "newegg-0049.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG SL50 Black 10.2 MP 2.5\" 230K LCD 5X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$99.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0050.html": {
+    "672": {
+      "label": "model",
+      "text": "CASIO EXILIM EX-G1 Black 12.1 MP 2.5\" 230K LCD 3X Optical Zoom Waterproof Shockproof Digital Camera"
+    },
+    "721": {
+      "label": "price",
+      "text": "$189.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0051.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD3500 IS Black 14.1 MP 3.5\" 461K Touch LCD 5X Optical Zoom 24mm Wide Angle Digital Camera"
+    },
+    "709": {
+      "label": "price",
+      "text": "$299.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0052.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG TL320 Black 12.2 MP 3.0\" 518K AMOLED LCD 5X Optical Zoom 24mm Wide Angle Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$299.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0053.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG DualView TL205 12.2 MP 2.7\" 230K + 1.5\" 61K LCD 3X Optical Zoom Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$149.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0054.html": {
+    "672": {
+      "label": "model",
+      "text": "Nikon COOLPIX L22 Champagne Silver 12.0 MP 3.0\" 230K LCD 3.6X Optical Zoom Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$109.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Nikon Inc"
+    }
+  },
+  "newegg-0055.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG AQ100 Red 12.2 MP 230 K LCD 5X Optical Zoom Waterproof Digital Camera"
+    },
+    "707": {
+      "label": "price",
+      "text": "$199.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0056.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG CL65 Silver 12.2 MP 3.5\" 1152K Wide Touch LCD 5X Optical Zoom Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$329.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0057.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX AX200 Silver 12 MP 2.7\" 230K LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$89.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0058.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-H55 Black 14.1 MP 3\" LCD(230K) 10X Optical Zoom  25-250mm  Wide Angle Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$229.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0059.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-W350 Black 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 26mm Wide Angle Digital Camera"
+    },
+    "718": {
+      "label": "price",
+      "text": "$179.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0060.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD980 IS Silver 12.1 MP 3.0\" 230K Wide Touch LCD 5X Optical Zoom 24mm Wide Angle Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$249.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0061.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SX210 IS Gold 14.1 MP 3.0\" 230K LCD 14X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "709": {
+      "label": "price",
+      "text": "$329.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0062.html": {
+    "672": {
+      "label": "model",
+      "text": "Kodak EasyShare C142 Green 10 MP 2.5\" LCD 3X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$59.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Kodak"
+    }
+  },
+  "newegg-0063.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG CL65 Red 12.2 MP 3.5\" 1152K Wide Touch LCD 5X Optical Zoom Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$329.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0064.html": {
+    "672": {
+      "label": "model",
+      "text": "Kodak EasyShare Z950 Black 12.0 MP 3.0\" 230K LCD 10X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$219.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Kodak"
+    }
+  },
+  "newegg-0065.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SX210 IS Purple 14.1 MP 3.0\" 230K LCD 14X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "703": {
+      "label": "price",
+      "text": "$329.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0066.html": {
+    "672": {
+      "label": "model",
+      "text": "Panasonic LUMIX DMC-FH20 Red 14 MP 2.7\" 230K LCD 8X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$199.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0067.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-W310 Black 12.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$129.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0068.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX AV100 Silver 12 MP 2.7\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$84.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0069.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG SL600 Black 12.2 MP 2.7\" LCD 5X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$129.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0070.html": {
+    "672": {
+      "label": "model",
+      "text": "CASIO EXILIM EX-S8 Blue 12 MP 2.7\" 110K LCD 4X Optical Zoom Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$119.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0071.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD980 IS Gold 12.1 MP 3.0\" 230K Wide Touch LCD 5X Optical Zoom 24mm Wide Angle Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$249.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0072.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-W350 Pink 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 26mm Wide Angle Digital Camera"
+    },
+    "718": {
+      "label": "price",
+      "text": "$179.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0073.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-W350 Silver 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 26mm Wide Angle Digital Camera"
+    },
+    "718": {
+      "label": "price",
+      "text": "$179.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0074.html": {
+    "672": {
+      "label": "model",
+      "text": "Panasonic LUMIX DMC-FH1 Silver 12 MP 2.7\" 230K LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$139.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0075.html": {
+    "672": {
+      "label": "model",
+      "text": "Vivitar ViviCam 8025 Black 8.1 MP 2.4\" LCD Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$72.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Vivitar"
+    }
+  },
+  "newegg-0076.html": {
+    "672": {
+      "label": "model",
+      "text": "OLYMPUS FE-4000 Pearl White 12.0 MP 2.7\" 230K LCD 4X Optical Zoom Wide Angle Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$84.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Olympus America Inc."
+    }
+  },
+  "newegg-0077.html": {
+    "672": {
+      "label": "model",
+      "text": "CASIO EXILIM EX-Z35 Silver 12.1 MP 2.5\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$89.90"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0078.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG DualView TL210 Black/Blue 12.2 MP 3.0\" 230K + 1.5\" 61K LCD 5X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$229.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0079.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX Z70 Silver 12.0 MP 2.7\" 230K LCD 5X Optical Zoom Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$127.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0080.html": {
+    "672": {
+      "label": "model",
+      "text": "Polaroid t1235 Midnight blue 12.0 MP 3.0\" Touch LCD 3X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$124.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "POLAROID PRODUCTS"
+    }
+  },
+  "newegg-0081.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG TL105 Purple 3X Optical Zoom 27.5mm Wide Angle Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$149.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0082.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-W330 Red 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 26mm Wide Angle Digital Camera Kit with Red Case and 2GB Memory Stick"
+    },
+    "706": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0083.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot S2100 Silver 12.1 MP 3.0\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "716": {
+      "label": "price",
+      "text": "$114.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0084.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-H55 Silver 14.1 MP 3\" LCD(230K) 10X Optical Zoom  25-250mm  Wide Angle Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$229.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0085.html": {
+    "672": {
+      "label": "model",
+      "text": "OLYMPUS Stylus 1040 Black 10.0 MP 2.7\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$139.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Olympus America Inc."
+    }
+  },
+  "newegg-0086.html": {
+    "672": {
+      "label": "model",
+      "text": "CASIO EXILIM EX-S8 Pink 12 MP 2.7\" 110K LCD 4X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$119.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0087.html": {
+    "672": {
+      "label": "model",
+      "text": "GE A1455 Black 14.1 MP 2.7\" 234K LCD 5X Optical Zoom Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "GE"
+    }
+  },
+  "newegg-0088.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD1300 IS Blue 12.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "709": {
+      "label": "price",
+      "text": "$179.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0089.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD1300 IS Pink 12.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$179.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0090.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG SL600 Silver 12.2 MP 2.7\" LCD 5X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$129.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0091.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD1400 IS Orange 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$229.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0092.html": {
+    "672": {
+      "label": "model",
+      "text": "Vivitar ViviCam 5024 5.0 MP 2.4\" LCD Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$54.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Vivitar"
+    }
+  },
+  "newegg-0093.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX Z700EXR Red 12.0 MP 3.5\" 460K Touch LCD 5X Optical Zoom Digital Camera"
+    },
+    "709": {
+      "label": "price",
+      "text": "$219.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0094.html": {
+    "672": {
+      "label": "model",
+      "text": "Kodak EasyShare M580 Blue 14 MP 3.0\" LCD 8X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$178.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Kodak"
+    }
+  },
+  "newegg-0095.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD4000 IS Red 10 MP 230 K LCD 3.8X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$349.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0096.html": {
+    "672": {
+      "label": "model",
+      "text": "Nikon COOLPIX S8000 Bronze 14.2 MP 3.0\" 921K Anti-reflection Coating LCD 10X Optical Zoom Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$259.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Nikon Inc"
+    }
+  },
+  "newegg-0097.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD3500 IS Silver 14.1 MP 3.5\" 461K Touch LCD 5X Optical Zoom 24mm Wide Angle Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$299.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0098.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY DSCW310BDL/S Silver 12.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera with 2GB Memory Card & Carrying Case"
+    },
+    "706": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0099.html": {
+    "672": {
+      "label": "model",
+      "text": "CASIO EXILIM EX-S8 Silver 12 MP 2.7\" 110K LCD 4X Optical Zoom Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$119.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0100.html": {
+    "672": {
+      "label": "model",
+      "text": "Nikon COOLPIX S70 Champagne & Light Brown 12.1 MP 3.5\" 288K Wide Viewing Angle TOUCH OLED LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$299.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Nikon Inc"
+    }
+  },
+  "newegg-0101.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG AQ100 Blue 12.2 MP 230 K LCD 5X Optical Zoom Waterproof Digital Camera"
+    },
+    "707": {
+      "label": "price",
+      "text": "$199.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0102.html": {
+    "672": {
+      "label": "model",
+      "text": "Nikon COOLPIX S3000 Champagne Silver 12.0 MP 2.7\" 230K Anti-reflection Coating LCD 4X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$129.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Nikon Inc"
+    }
+  },
+  "newegg-0103.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot A3100 IS Silver 12.1 MP 2.7\" 230K LCD 4X Optical Zoom Digital Camera"
+    },
+    "717": {
+      "label": "price",
+      "text": "$149.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0104.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX JV100 Blue 12 MP 2.7\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "707": {
+      "label": "price",
+      "text": "$104.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0105.html": {
+    "672": {
+      "label": "model",
+      "text": "Kodak EasyShare M575 Black 14 MP 3.0\" LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Kodak"
+    }
+  },
+  "newegg-0106.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG TL110 Black 14.2 MP 2.7\" LCD 5X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$199.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0107.html": {
+    "672": {
+      "label": "model",
+      "text": "CASIO EXILIM EX-Z35 Black 12 MP 2.5\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0108.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM Instax mini 7s White Instant Color Film Camera with 5 Double Packs of Film"
+    },
+    "704": {
+      "label": "price",
+      "text": "$159.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0109.html": {
+    "672": {
+      "label": "model",
+      "text": "Panasonic LUMIX DMC-FH20 Violet 14 MP 2.7\" 230K LCD 8X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "702": {
+      "label": "price",
+      "text": "$199.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0110.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX JV100 Black 12 MP 2.7\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$103.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0111.html": {
+    "672": {
+      "label": "model",
+      "text": "Kodak 8082687 White&Gray Zoom One-Time-Use Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$16.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Kodak"
+    }
+  },
+  "newegg-0112.html": {
+    "672": {
+      "label": "model",
+      "text": "PENTAX Optio H90 Matte Black 12.1 MP 2.7\" 230K LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$179.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "PENTAX"
+    }
+  },
+  "newegg-0113.html": {
+    "672": {
+      "label": "model",
+      "text": "CASIO EXILIM EX-Z35 Purple 12 MP 2.5\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0114.html": {
+    "672": {
+      "label": "model",
+      "text": "Sony Cyber-shot DSC-TX5 10.2MP CMOS Digital Camera with 4x Wide Angle Zoom(Green)"
+    },
+    "708": {
+      "label": "price",
+      "text": "$349.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0115.html": {
+    "672": {
+      "label": "model",
+      "text": "Panasonic LUMIX DMC-FS25 Silver 12.1 MP 3.0\" 230K LCD 5X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$209.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0116.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG DualView TL210 Black/Red 12.2 MP 3.0\" 230K + 1.5\" 61K LCD 5X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$229.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0117.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot A495 Blue 10.0 MP 2.5\" 115K LCD 3.3X Optical Zoom Digital Camera"
+    },
+    "717": {
+      "label": "price",
+      "text": "$99.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0118.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-W370 Green 14.1 MP 3.0\" 230K LCD 7X Optical Zoom Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$199.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0119.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG SL600 Red 12.2 MP 2.7\" LCD 5X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$129.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0120.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD1300 IS Brown 12.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "709": {
+      "label": "price",
+      "text": "$179.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0121.html": {
+    "672": {
+      "label": "model",
+      "text": "Kodak EasyShare M580 Pink 14 MP 3.0\" LCD 8X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$178.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Kodak"
+    }
+  },
+  "newegg-0122.html": {
+    "672": {
+      "label": "model",
+      "text": "Kodak EasyShare M550 Purple 12 MP 2.7\" LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$135.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Kodak"
+    }
+  },
+  "newegg-0123.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG SL50 Silver 10.2 MP 2.5\" 230K LCD 5X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$99.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0124.html": {
+    "672": {
+      "label": "model",
+      "text": "CASIO EXILIM EX-Z35 Blue 12 MP 2.5\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0125.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM Instax mini 7s White Instant Color Film Camera with Blue Trim and 5 Double Packs of Film"
+    },
+    "704": {
+      "label": "price",
+      "text": "$159.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0126.html": {
+    "672": {
+      "label": "model",
+      "text": "CASIO EXILIM EX-Z35 Pink 12 MP 2.5\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$89.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0127.html": {
+    "672": {
+      "label": "model",
+      "text": "Sony Cyber-shot DSC-TX5 10.2MP CMOS Digital Camera with 4x Wide Angle Zoom (Pink)"
+    },
+    "708": {
+      "label": "price",
+      "text": "$349.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0128.html": {
+    "672": {
+      "label": "model",
+      "text": "Kodak EasyShare M550 Dark Gray 12 MP 2.7\" LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$129.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Kodak"
+    }
+  },
+  "newegg-0129.html": {
+    "672": {
+      "label": "model",
+      "text": "Vivitar ViviCam T328 Black 12.0 MP 3.0\" LCD 3X Optical Zoom Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Vivitar"
+    }
+  },
+  "newegg-0130.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM Instax 210 Instant Photo Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$64.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0131.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG TL240 Black 14 MP 3.5\" Touch LCD 7X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$299.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0132.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-W310 Silver 12.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$129.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0133.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX XP10 Black 12.0 MP 2.7\" 230K LCD 5X Optical Zoom Waterproof Shockproof Digital Camera"
+    },
+    "713": {
+      "label": "price",
+      "text": "$159.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0134.html": {
+    "672": {
+      "label": "model",
+      "text": "GE A1250 Silver 10.1 MP 2.5\" 234K LCD 5X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "GE"
+    }
+  },
+  "newegg-0135.html": {
+    "672": {
+      "label": "model",
+      "text": "CASIO EXILIM EX-S8 Purple 12 MP 2.7\" 110K LCD 4X Optical Zoom Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$119.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0136.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM Instax mini 7s White Instant Color Film Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$68.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0137.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG SL605 Black Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$99.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0138.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG TL110 Silver 14.2 MP 2.7\" LCD 5X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$199.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0139.html": {
+    "672": {
+      "label": "model",
+      "text": "Kodak EasyShare C142 Blue 10 MP 2.5\" LCD 3X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$59.90"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Kodak"
+    }
+  },
+  "newegg-0140.html": {
+    "672": {
+      "label": "model",
+      "text": "Panasonic LUMIX DMC-FH20 Silver 14 MP 2.7\" 230K LCD 8X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$199.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0141.html": {
+    "672": {
+      "label": "model",
+      "text": "Panasonic DMC-ZR3K Black 14.1 MP 2.7\" TFT(230K) LCD 8X Optical Zoom 25mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$299.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0142.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot A3100 IS Blue 12.1 MP 2.7\" 230K LCD 4X Optical Zoom Digital Camera"
+    },
+    "717": {
+      "label": "price",
+      "text": "$149.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0143.html": {
+    "672": {
+      "label": "model",
+      "text": "Panasonic LUMIX DMC-FP3 Black 14.1 MP 3.0\" 230K Touch LCD 4X Optical Zoom Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$179.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0144.html": {
+    "672": {
+      "label": "model",
+      "text": "Panasonic DMC-ZR3S Silver 14.1 MP 2.7\" TFT(230K) LCD 8X Optical Zoom 25mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$299.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0145.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG SL620 Silver 12.2 MP 3.0\" LCD 5X Optical Zoom Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0146.html": {
+    "672": {
+      "label": "model",
+      "text": "GE A1250 Red 12.2 MP 2.5\" 234K LCD 5X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "GE"
+    }
+  },
+  "newegg-0147.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX Z700EXR Black 12.0 MP 3.5\" 460K Touch LCD 5X Optical Zoom Digital Camera"
+    },
+    "709": {
+      "label": "price",
+      "text": "$222.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0148.html": {
+    "672": {
+      "label": "model",
+      "text": "PENTAX Optio H90 Ceramic White 12.1 MP 2.7\" 230K LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$179.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "PENTAX"
+    }
+  },
+  "newegg-0149.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD940 IS Brown 12.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$199.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0150.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot S2100 Black 12.1 MP 3.0\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "716": {
+      "label": "price",
+      "text": "$114.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0151.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG TL105 Red 12.2 MP 2.7\" 230K LCD 4X Optical Zoom 27.5mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$149.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0152.html": {
+    "672": {
+      "label": "model",
+      "text": "AGFAPHOTO DC8338I Black 8.0 MP Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$139.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "AgfaPhoto"
+    }
+  },
+  "newegg-0153.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-W330 Blue 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 26mm Wide Angle Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0154.html": {
+    "672": {
+      "label": "model",
+      "text": "SONY Cyber-shot DSC-TX7 Red 10.2 MP 3.5\" 921K Touch LCD 4X Optical Zoom 25mm Wide Angle Digital Camera"
+    },
+    "719": {
+      "label": "price",
+      "text": "$399.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0155.html": {
+    "672": {
+      "label": "model",
+      "text": "SAMSUNG TL240 Gray 14 MP 3.5\" Touch LCD 7X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$299.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0156.html": {
+    "672": {
+      "label": "model",
+      "text": "Kodak EasyShare M550 Blue 12 MP 2.7\" LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$129.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Kodak"
+    }
+  },
+  "newegg-0157.html": {
+    "672": {
+      "label": "model",
+      "text": "Panasonic DMC-ZR3R Red 14.1 MP 2.7\" TFT(230K) LCD 8X Optical Zoom 25mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$299.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0158.html": {
+    "672": {
+      "label": "model",
+      "text": "CASIO EXILIM EX-S8 Black 12 MP 2.7\" 110K LCD 4X Optical Zoom Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$119.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0159.html": {
+    "672": {
+      "label": "model",
+      "text": "Vivitar V8324 Black 8.1MP Touch LCD 3X Optical Zoom Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$79.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Vivitar"
+    }
+  },
+  "newegg-0160.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM Instax mini 7s White Instant Color Film Camera with Blue Trim"
+    },
+    "704": {
+      "label": "price",
+      "text": "$68.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0161.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM FINEPIX Z700EXR Silver 12.0 MP 3.5\" 460K Touch LCD 5X Optical Zoom Digital Camera"
+    },
+    "709": {
+      "label": "price",
+      "text": "$217.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0162.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: Polaroid i1037 Plum 10.0 MP 2.7\" LCD 3X Optical Zoom Digital Camera"
+    },
+    "707": {
+      "label": "price",
+      "text": "$49.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "POLAROID PRODUCTS"
+    }
+  },
+  "newegg-0163.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: OLYMPUS FE370 Black 8.0 MP 2.7\" 230K LCD 5X Optical Zoom All-Metal Body Digital Camera"
+    },
+    "718": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Olympus America Inc."
+    }
+  },
+  "newegg-0164.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: OLYMPUS Stylus Tough 6000 Blue 10.0 MP 2.7\" 230K LCD 3.6X Optical Zoom Waterproof Shockproof 28mm Wide Angle Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$119.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Olympus America Inc."
+    }
+  },
+  "newegg-0165.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: FUJIFILM FINEPIX S1800 Black 12.0 MP 3.0\" 230K LCD 18X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$149.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0166.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: FUJIFILM F72EXR Black 10.0 MP 2.7\" 230K LCD 10X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$139.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0167.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: Polaroid i1035 Titanium 10.0 MP 3.0\" LCD 3X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$49.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "POLAROID PRODUCTS"
+    }
+  },
+  "newegg-0168.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: Polaroid i835 Blue 8.0 MP 3.0\" LCD 3X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$39.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "POLAROID PRODUCTS"
+    }
+  },
+  "newegg-0169.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: FUJIFILM FinePix Z33WP Green 10.0 MP 2.7\" 230K LCD 3X Optical Zoom Waterproof Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$79.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0170.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: HP Photosmart R727 Silver 6.2 MP 2.5\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "700": {
+      "label": "price",
+      "text": "$54.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Hewlett-Packard"
+    }
+  },
+  "newegg-0171.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: Nikon COOLPIX S220 Plum 10.0 MP 2.5\" 150K LCD 3X Optical Zoom Digital Camera"
+    },
+    "707": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Nikon Inc"
+    }
+  },
+  "newegg-0172.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: OLYMPUS Stylus 550WP Blue 10.0 MP 2.5\" LCD 3X Optical Zoom Waterproof Digital Camera"
+    },
+    "722": {
+      "label": "price",
+      "text": "$84.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Olympus America Inc."
+    }
+  },
+  "newegg-0173.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: FUJIFILM FinePix Z33WP Blue 10.0 MP 2.7\" 230K LCD 3X Optical Zoom Waterproof Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$79.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0174.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: HP Photosmart Mz60 Black 8.0 MP 2.5\" 153K LCD 6X Optical Zoom Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$79.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Hewlett-Packard"
+    }
+  },
+  "newegg-0175.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: OLYMPUS Stylus 1040 Black 10.0 MP 2.7\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$124.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Olympus America Inc."
+    }
+  },
+  "newegg-0176.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: Canon PowerShot SD780 IS Black 12.1 MP 2.5\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$129.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0177.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: FUJIFILM FinePix J20 Black 10.0 MP 2.7\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0178.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: HP Photosmart M737 7.7 MP 2.5\" 153K LCD 3X Optical Zoom Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$62.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Hewlett-Packard"
+    }
+  },
+  "newegg-0179.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: FUJIFILM FINEPIX J38 Black 12.2 MP 2.7\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$79.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0180.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: Polaroid i835 Silver 8.0 MP 3.0\" LCD 3X Optical Zoom Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$41.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "POLAROID PRODUCTS"
+    }
+  },
+  "newegg-0181.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: CASIO EX-Z1200BK Black 12.1 MP 2.8\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "716": {
+      "label": "price",
+      "text": "$149.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0182.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: OLYMPUS FE360 Silver 8.0 MP 2.5\" 154K LCD 3X Optical Zoom 0.7\" Super-Slim All-Metal Body Digital Camera"
+    },
+    "706": {
+      "label": "price",
+      "text": "$99.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Olympus America Inc."
+    }
+  },
+  "newegg-0183.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: Polaroid t1234 Magenta 12.0 MP 3.0\" LCD 3X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "POLAROID PRODUCTS"
+    }
+  },
+  "newegg-0184.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: FUJIFILM A170 Silver 10.2 MP 2.7\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$64.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0185.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: Canon PowerShot SD1200 IS Blue 10.0 MP 2.5\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$119.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0186.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: HP Photosmart R725 Silver 6.2 MP 2.0\" LCD 3X Optical Zoom Digital Camera"
+    },
+    "700": {
+      "label": "price",
+      "text": "$54.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Hewlett-Packard"
+    }
+  },
+  "newegg-0187.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: Canon PowerShot SD780 IS Red 12.1 MP 2.5\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$129.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0188.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: OLYMPUS Stylus Tough 6000 Yellow 10.0 MP 2.7\" 230K LCD 3.6X Optical Zoom Waterproof Shockproof 28mm Wide Angle Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$134.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Olympus America Inc."
+    }
+  },
+  "newegg-0189.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: Canon PowerShot SD1200 IS Dark Gray 10.0 MP 2.5\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$119.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0190.html": {
+    "672": {
+      "label": "model",
+      "text": "Recertified: Polaroid t1234 Green 12.0 MP 3.0\" LCD 3X Optical Zoom Digital Camera"
+    },
+    "722": {
+      "label": "price",
+      "text": "$69.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "POLAROID PRODUCTS"
+    }
+  },
+  "newegg-0191.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: Nikon CoolPix S70 Red & Red 12.1 MP 3.5\" 288K Wide Viewing Angle TOUCH OLED 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "710": {
+      "label": "price",
+      "text": "$269.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Nikon Inc"
+    }
+  },
+  "newegg-0192.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: Panasonic LUMIX DMC-FH3 Blue 14 MP 2.7\" 230K LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "720": {
+      "label": "price",
+      "text": "$118.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0193.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: Nikon COOLPIX S1000pj Black 12.1 MP 2.7\" 230K LCD 5X Optical Zoom 28mm Wide Angle Digital Camera w/ built-in Projector Feature"
+    },
+    "710": {
+      "label": "price",
+      "text": "$217.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Nikon Inc"
+    }
+  },
+  "newegg-0194.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: SONY Cyber-shot DSC-W350 Silver 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 26mm Wide Angle Digital Camera"
+    },
+    "728": {
+      "label": "price",
+      "text": "$146.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0195.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: Nikon COOLPIX S3000 Black 12.0 MP 2.7\" 230K Anti-reflection Coating LCD 4X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "714": {
+      "label": "price",
+      "text": "$101.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Nikon Inc"
+    }
+  },
+  "newegg-0196.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: FUJIFILM FINEPIX Z37 Green 10.0 MP 2.7\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$103.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0197.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: FUJIFILM FINEPIX F80EXR Black 12.0 MP 3.0\" 230K LCD 10X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "722": {
+      "label": "price",
+      "text": "$205.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0198.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: CASIO EXILIM EX-FS10 Gray 9.1 MP 2.5\" 230K LCD 3X Optical Zoom Digital Camera - HIGH-SPEED"
+    },
+    "726": {
+      "label": "price",
+      "text": "$194.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0199.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: Panasonic LUMIX DMC-ZR1 Blue 12.1 MP 2.7\" 230K LCD 8X Optical Zoom 25mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$190.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0200.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: SONY Cyber-shot DSC-TX7 Blue 10.2 MP 3.5\" 921K Touch LCD 4X Optical Zoom 25mm Wide Angle Digital Camera"
+    },
+    "718": {
+      "label": "price",
+      "text": "$284.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0201.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: SONY Cyber-shot DSC-W350 Black 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 26mm Wide Angle Digital Camera"
+    },
+    "728": {
+      "label": "price",
+      "text": "$153.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0202.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: Nikon COOLPIX S230 Jet Black 10.0 MP 3.0\" 230K Touch LCD 3X Optical Zoom Digital Camera"
+    },
+    "728": {
+      "label": "price",
+      "text": "$138.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Nikon Inc"
+    }
+  },
+  "newegg-0203.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: OLYMPUS Stylus 7030 Silver 14 MP 2.7\" 230K HyperCrystal II LCD 7X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "728": {
+      "label": "price",
+      "text": "$136.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Olympus America Inc."
+    }
+  },
+  "newegg-0204.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: SONY Cyber-shot DSC-H55 Black 14.1 MP 3\" LCD(230K) 10X Optical Zoom  25-250mm  Wide Angle Digital Camera"
+    },
+    "726": {
+      "label": "price",
+      "text": "$182.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0205.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: Nikon COOLPIX S70 Black & Black 12.1 MP 3.5\" 288K Wide Viewing Angle TOUCH OLED LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "712": {
+      "label": "price",
+      "text": "$269.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Nikon Inc"
+    }
+  },
+  "newegg-0206.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: Nikon COOLPIX S640 Precious Pink 12.2 MP 2.7\" 230K LCD 5X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "712": {
+      "label": "price",
+      "text": "$174.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Nikon Inc"
+    }
+  },
+  "newegg-0207.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: SONY Cyber-shot DSC-W370 Green 14.1 MP 3.0\" 230K LCD 7X Optical Zoom Digital Camera"
+    },
+    "712": {
+      "label": "price",
+      "text": "$168.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0208.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: SONY Cyber-shot DSC-W330 Red 14.1 MP 2.7\" 230K LCD 4X Optical Zoom 26mm Wide Angle Digital Camera Kit with Red Case and 2GB Memory Stick"
+    },
+    "720": {
+      "label": "price",
+      "text": "$126.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Sony"
+    }
+  },
+  "newegg-0209.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: CASIO EXILIM EX-S12 Pink 12.1 MP 2.7\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "707": {
+      "label": "price",
+      "text": "$163.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0210.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: CASIO EXILIM EX-S12 Green 12.1 MP 2.7\" 230K LCD 3X Optical Zoom Digital Camera"
+    },
+    "718": {
+      "label": "price",
+      "text": "$171.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  },
+  "newegg-0211.html": {
+    "672": {
+      "label": "model",
+      "text": "Open Box: SAMSUNG DualView TL220 Black/Blue 12.2 MP 3.0\" 230K Full Touch + 1.5\" 61K LCD 4.6X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "708": {
+      "label": "price",
+      "text": "$190.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "SAMSUNG"
+    }
+  },
+  "newegg-0212.html": {
+    "672": {
+      "label": "model",
+      "text": "Nikon COOLPIX S8000 Black 14.2 MP 3.0\" 921K Anti-reflection Coating LCD 10X Optical Zoom Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$299.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Nikon Inc"
+    }
+  },
+  "newegg-0213.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot A3100 IS Red 12.1 MP 2.7\" 230K LCD 4X Optical Zoom Digital Camera"
+    },
+    "717": {
+      "label": "price",
+      "text": "$149.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0214.html": {
+    "672": {
+      "label": "model",
+      "text": "Panasonic LUMIX DMC-FH20 Black 14 MP 2.7\" 230K LCD 8X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$199.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0215.html": {
+    "672": {
+      "label": "model",
+      "text": "Canon PowerShot SD940 IS Black 12.1 MP 2.7\" 230K LCD 4X Optical Zoom 28mm Wide Angle Digital Camera"
+    },
+    "716": {
+      "label": "price",
+      "text": "$199.00"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Canon USA"
+    }
+  },
+  "newegg-0216.html": {
+    "672": {
+      "label": "model",
+      "text": "Panasonic LUMIX DMC-FP1 Orange 12.1 MP 2.7\" 230K LCD 4X Optical Zoom Digital Camera"
+    },
+    "700": {
+      "label": "price",
+      "text": "$119.95"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Panasonic"
+    }
+  },
+  "newegg-0217.html": {
+    "672": {
+      "label": "model",
+      "text": "FUJIFILM 7025227 Green Waterproof Shockproof QuickSnap 35mm Disposable Camera"
+    },
+    "700": {
+      "label": "price",
+      "text": "$14.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "FUJIFILM"
+    }
+  },
+  "newegg-0218.html": {
+    "672": {
+      "label": "model",
+      "text": "Nikon COOLPIX S4000 Red 12.0 MP 3.0\" 460K Anti-reflection Coating Touch LCD 4X Optical Zoom 27mm Wide Angle Digital Camera"
+    },
+    "704": {
+      "label": "price",
+      "text": "$179.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "Nikon Inc"
+    }
+  },
+  "newegg-0219.html": {
+    "672": {
+      "label": "model",
+      "text": "CASIO EXILIM EX-Z550 Red 14 MP 2.7\" 230K LCD 4X Optical Zoom 26mm Wide Angle Digital Camera"
+    },
+    "698": {
+      "label": "price",
+      "text": "$124.99"
+    },
+    "660": {
+      "label": "manufacturer",
+      "text": "CASIO"
+    }
+  }
+}

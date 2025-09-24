@@ -1,0 +1,2 @@
+domain,pages,extracted,tp,fp,fn,precision,recall,f1
+job,3000,3000,2905,95,0,96.83,100.0,98.39

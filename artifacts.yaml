@@ -1,0 +1,32 @@
+# artifacts.yaml — record large external artifacts and checksums
+# Fill URLs and SHA1 hashes after uploading to HF / Zenodo / GitHub Releases.
+
+artifacts:
+  # ====== HTML Zips (hosted on HF Datasets) ======
+  swde_auto_html:
+    target_dir: datasets/swde/raw_html_zips
+    type: file
+    url: https://huggingface.co/datasets/vinhvinhit/web-ie-raw-html/resolve/main/swde/auto.zip
+    sha1: <PUT-SHA1>
+
+  # (repeat for: book, camera, job, movie, nbaplayer, restaurant, university)
+
+  # ====== Results Pack (GitHub Release) ======
+  swde_results_pack:
+    target_dir: results
+    type: file
+    url: https://github.com/truongbavinh/swde-web-ie-tgnn/releases/download/v1.0/results_pack.zip
+    sha1: <PUT-SHA1>
+
+  # ====== Optional model artifacts (external) ======
+  tgnn_checkpoint:
+    target_dir: checkpoints/tgnn
+    type: file
+    url: https://<YOUR_HOST>/tgnn_model.pt
+    sha1: <PUT-SHA1>
+
+  graphs_auto_tar:
+    target_dir: work/auto/graph_pt_output
+    type: tar
+    url: https://<YOUR_HOST>/swde_auto_graph_pt.tar.zst
+    sha1: <PUT-SHA1>

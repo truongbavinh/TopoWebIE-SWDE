@@ -1,0 +1,2 @@
+domain,pages,extracted,tp,fp,fn,precision,recall,f1
+nbaplayer,661,661,633,28,0,95.76,100.0,97.84

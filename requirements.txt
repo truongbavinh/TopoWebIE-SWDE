@@ -1,0 +1,9 @@
+numpy
+pandas
+tqdm
+beautifulsoup4
+lxml
+transformers>=4.36
+seqeval
+huggingface_hub
+pyyaml

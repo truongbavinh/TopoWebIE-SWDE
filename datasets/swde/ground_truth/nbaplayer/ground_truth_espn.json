@@ -1,0 +1,7814 @@
+{
+  "espn-0000.html": {
+    "284": {
+      "label": "name",
+      "text": "Ray Allen  #20  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "318": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0001.html": {
+    "279": {
+      "label": "name",
+      "text": "Avery Bradley  #0  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "313": {
+      "label": "weight",
+      "text": "180 lbs."
+    }
+  },
+  "espn-0002.html": {
+    "279": {
+      "label": "name",
+      "text": "Marquis Daniels  #8  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "313": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0003.html": {
+    "279": {
+      "label": "name",
+      "text": "Glen Davis  #11  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "313": {
+      "label": "weight",
+      "text": "289 lbs."
+    }
+  },
+  "espn-0004.html": {
+    "283": {
+      "label": "name",
+      "text": "Semih Erden  #86  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0005.html": {
+    "283": {
+      "label": "name",
+      "text": "Kevin Garnett  #5  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "253 lbs."
+    }
+  },
+  "espn-0006.html": {
+    "283": {
+      "label": "name",
+      "text": "Luke Harangody  #55  F"
+    },
+    "249": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "317": {
+      "label": "weight",
+      "text": "251 lbs."
+    }
+  },
+  "espn-0007.html": {
+    "283": {
+      "label": "name",
+      "text": "Jermaine O'Neal  #7  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "255 lbs."
+    }
+  },
+  "espn-0008.html": {
+    "283": {
+      "label": "name",
+      "text": "Shaquille O'Neal  #36  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-1"
+    },
+    "317": {
+      "label": "weight",
+      "text": "325 lbs."
+    }
+  },
+  "espn-0009.html": {
+    "283": {
+      "label": "name",
+      "text": "Kendrick Perkins  #43  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "317": {
+      "label": "weight",
+      "text": "280 lbs."
+    }
+  },
+  "espn-0010.html": {
+    "279": {
+      "label": "name",
+      "text": "Paul Pierce  #34  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "313": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0011.html": {
+    "284": {
+      "label": "name",
+      "text": "Nate Robinson  #4  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "314": {
+      "label": "height",
+      "text": "5-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "180 lbs."
+    }
+  },
+  "espn-0012.html": {
+    "279": {
+      "label": "name",
+      "text": "Rajon Rondo  #9  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-1"
+    },
+    "313": {
+      "label": "weight",
+      "text": "171 lbs."
+    }
+  },
+  "espn-0013.html": {
+    "283": {
+      "label": "name",
+      "text": "Von Wafer  #12  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "317": {
+      "label": "weight",
+      "text": "209 lbs."
+    }
+  },
+  "espn-0014.html": {
+    "284": {
+      "label": "name",
+      "text": "Delonte West  #13  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "318": {
+      "label": "weight",
+      "text": "180 lbs."
+    }
+  },
+  "espn-0015.html": {
+    "284": {
+      "label": "name",
+      "text": "Jordan Farmar  #2  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "318": {
+      "label": "weight",
+      "text": "180 lbs."
+    }
+  },
+  "espn-0016.html": {
+    "279": {
+      "label": "name",
+      "text": "Derrick Favors  #14  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "246 lbs."
+    }
+  },
+  "espn-0017.html": {
+    "284": {
+      "label": "name",
+      "text": "Stephen Graham  #26  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "318": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0018.html": {
+    "279": {
+      "label": "name",
+      "text": "Devin Harris  #34  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "313": {
+      "label": "weight",
+      "text": "190 lbs."
+    }
+  },
+  "espn-0019.html": {
+    "284": {
+      "label": "name",
+      "text": "Kris Humphries  #43  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0020.html": {
+    "283": {
+      "label": "name",
+      "text": "Damion James  #10  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "317": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0021.html": {
+    "283": {
+      "label": "name",
+      "text": "Brook Lopez  #11  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "317": {
+      "label": "weight",
+      "text": "265 lbs."
+    }
+  },
+  "espn-0022.html": {
+    "286": {
+      "label": "name",
+      "text": "Anthony Morrow  #22  SG"
+    },
+    "252": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "320": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0023.html": {
+    "284": {
+      "label": "name",
+      "text": "Troy Murphy  #7  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "318": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0024.html": {
+    "286": {
+      "label": "name",
+      "text": "Travis Outlaw  #21  SF"
+    },
+    "252": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "320": {
+      "label": "weight",
+      "text": "207 lbs."
+    }
+  },
+  "espn-0025.html": {
+    "279": {
+      "label": "name",
+      "text": "Johan Petro  #27  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "247 lbs."
+    }
+  },
+  "espn-0026.html": {
+    "283": {
+      "label": "name",
+      "text": "Quinton Ross  #13  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "193 lbs."
+    }
+  },
+  "espn-0027.html": {
+    "284": {
+      "label": "name",
+      "text": "Joe Smith  #8  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "318": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0028.html": {
+    "284": {
+      "label": "name",
+      "text": "Ben Uzoh  #18  G"
+    },
+    "250": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "318": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0029.html": {
+    "283": {
+      "label": "name",
+      "text": "Terrence Williams  #1  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0030.html": {
+    "284": {
+      "label": "name",
+      "text": "Kelenna Azubuike  #7  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "318": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0031.html": {
+    "284": {
+      "label": "name",
+      "text": "Wilson Chandler  #21  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "318": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0032.html": {
+    "283": {
+      "label": "name",
+      "text": "Eddy Curry  #34  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "317": {
+      "label": "weight",
+      "text": "295 lbs."
+    }
+  },
+  "espn-0033.html": {
+    "283": {
+      "label": "name",
+      "text": "Toney Douglas  #23  G"
+    },
+    "249": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "317": {
+      "label": "weight",
+      "text": "185 lbs."
+    }
+  },
+  "espn-0034.html": {
+    "279": {
+      "label": "name",
+      "text": "Raymond Felton  #2  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-1"
+    },
+    "313": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0035.html": {
+    "279": {
+      "label": "name",
+      "text": "Landry Fields  #6  G"
+    },
+    "245": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "313": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0036.html": {
+    "279": {
+      "label": "name",
+      "text": "Danilo Gallinari  #8  F"
+    },
+    "245": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0037.html": {
+    "279": {
+      "label": "name",
+      "text": "Roger Mason  #18  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "313": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0038.html": {
+    "283": {
+      "label": "name",
+      "text": "Timofey Mozgov  #25  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-1"
+    },
+    "317": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0039.html": {
+    "283": {
+      "label": "name",
+      "text": "Anthony Randolph  #4  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0040.html": {
+    "284": {
+      "label": "name",
+      "text": "Andy Rautins  #11  G"
+    },
+    "250": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "318": {
+      "label": "weight",
+      "text": "190 lbs."
+    }
+  },
+  "espn-0041.html": {
+    "283": {
+      "label": "name",
+      "text": "Amare Stoudemire  #1  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "317": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0042.html": {
+    "279": {
+      "label": "name",
+      "text": "Ronny Turiaf  #14  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0043.html": {
+    "283": {
+      "label": "name",
+      "text": "Bill Walker  #5  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0044.html": {
+    "284": {
+      "label": "name",
+      "text": "Shawne Williams  #3  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0045.html": {
+    "284": {
+      "label": "name",
+      "text": "Tony Battie  #4  C"
+    },
+    "250": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "318": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0046.html": {
+    "286": {
+      "label": "name",
+      "text": "Craig Brackins  #33  SF"
+    },
+    "252": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "320": {
+      "label": "weight",
+      "text": "230 lbs."
+    }
+  },
+  "espn-0047.html": {
+    "283": {
+      "label": "name",
+      "text": "Elton Brand  #42  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "254 lbs."
+    }
+  },
+  "espn-0048.html": {
+    "283": {
+      "label": "name",
+      "text": "Spencer Hawes  #0  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-1"
+    },
+    "317": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0049.html": {
+    "279": {
+      "label": "name",
+      "text": "Jrue Holiday  #11  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "313": {
+      "label": "weight",
+      "text": "180 lbs."
+    }
+  },
+  "espn-0050.html": {
+    "279": {
+      "label": "name",
+      "text": "Andre Iguodala  #9  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "313": {
+      "label": "weight",
+      "text": "207 lbs."
+    }
+  },
+  "espn-0051.html": {
+    "286": {
+      "label": "name",
+      "text": "Jason Kapono  #72  SF"
+    },
+    "252": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "320": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0052.html": {
+    "279": {
+      "label": "name",
+      "text": "Jodie Meeks  #20  G"
+    },
+    "245": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "313": {
+      "label": "weight",
+      "text": "208 lbs."
+    }
+  },
+  "espn-0053.html": {
+    "286": {
+      "label": "name",
+      "text": "Andres Nocioni  #5  F"
+    },
+    "252": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "320": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0054.html": {
+    "283": {
+      "label": "name",
+      "text": "Darius Songaila  #25  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "248 lbs."
+    }
+  },
+  "espn-0055.html": {
+    "279": {
+      "label": "name",
+      "text": "Marreese Speights  #16  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "255 lbs."
+    }
+  },
+  "espn-0056.html": {
+    "284": {
+      "label": "name",
+      "text": "Evan Turner  #12  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "318": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0057.html": {
+    "283": {
+      "label": "name",
+      "text": "Lou Williams  #23  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-1"
+    },
+    "317": {
+      "label": "weight",
+      "text": "175 lbs."
+    }
+  },
+  "espn-0058.html": {
+    "283": {
+      "label": "name",
+      "text": "Thaddeus Young  #21  F"
+    },
+    "249": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "317": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0059.html": {
+    "279": {
+      "label": "name",
+      "text": "Solomon Alabi  #50  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-1"
+    },
+    "313": {
+      "label": "weight",
+      "text": "251 lbs."
+    }
+  },
+  "espn-0060.html": {
+    "283": {
+      "label": "name",
+      "text": "Leandro Barbosa  #20  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "317": {
+      "label": "weight",
+      "text": "202 lbs."
+    }
+  },
+  "espn-0061.html": {
+    "284": {
+      "label": "name",
+      "text": "Andrea Bargnani  #7  C"
+    },
+    "250": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "314": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "318": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0062.html": {
+    "283": {
+      "label": "name",
+      "text": "Jerryd Bayless  #5  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "317": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0063.html": {
+    "279": {
+      "label": "name",
+      "text": "Jose Calderon  #8  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "313": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0064.html": {
+    "284": {
+      "label": "name",
+      "text": "Ed Davis  #32  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "318": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0065.html": {
+    "279": {
+      "label": "name",
+      "text": "DeMar DeRozan  #10  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "313": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0066.html": {
+    "279": {
+      "label": "name",
+      "text": "Joey Dorsey  #9  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "313": {
+      "label": "weight",
+      "text": "268 lbs."
+    }
+  },
+  "espn-0067.html": {
+    "284": {
+      "label": "name",
+      "text": "Reggie Evans  #30  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "318": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0068.html": {
+    "279": {
+      "label": "name",
+      "text": "Amir Johnson  #15  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "313": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0069.html": {
+    "279": {
+      "label": "name",
+      "text": "Linas Kleiza  #11  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "313": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0070.html": {
+    "283": {
+      "label": "name",
+      "text": "Peja Stojakovic  #16  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "317": {
+      "label": "weight",
+      "text": "229 lbs."
+    }
+  },
+  "espn-0071.html": {
+    "279": {
+      "label": "name",
+      "text": "Sonny Weems  #24  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "313": {
+      "label": "weight",
+      "text": "203 lbs."
+    }
+  },
+  "espn-0072.html": {
+    "279": {
+      "label": "name",
+      "text": "Julian Wright  #14  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "313": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0073.html": {
+    "283": {
+      "label": "name",
+      "text": "Jeff Adrien  #4  F"
+    },
+    "249": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "317": {
+      "label": "weight",
+      "text": "243 lbs."
+    }
+  },
+  "espn-0074.html": {
+    "286": {
+      "label": "name",
+      "text": "Louis Amundson  #19  C"
+    },
+    "252": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "320": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0075.html": {
+    "284": {
+      "label": "name",
+      "text": "Charlie Bell  #34  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "318": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0076.html": {
+    "284": {
+      "label": "name",
+      "text": "Andris Biedrins  #15  C"
+    },
+    "250": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "314": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "318": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0077.html": {
+    "283": {
+      "label": "name",
+      "text": "Rodney Carney  #25  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "317": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0078.html": {
+    "286": {
+      "label": "name",
+      "text": "Stephen Curry  #30  PG"
+    },
+    "252": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "320": {
+      "label": "weight",
+      "text": "185 lbs."
+    }
+  },
+  "espn-0079.html": {
+    "283": {
+      "label": "name",
+      "text": "Monta Ellis  #8  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "317": {
+      "label": "weight",
+      "text": "185 lbs."
+    }
+  },
+  "espn-0080.html": {
+    "283": {
+      "label": "name",
+      "text": "Dan Gadzuric  #50  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0081.html": {
+    "279": {
+      "label": "name",
+      "text": "David Lee  #10  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "313": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0082.html": {
+    "284": {
+      "label": "name",
+      "text": "Jeremy Lin  #7  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "318": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0083.html": {
+    "284": {
+      "label": "name",
+      "text": "Vladimir Radmanovic  #77  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "318": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0084.html": {
+    "282": {
+      "label": "name",
+      "text": "Ekpe Udoh  #20  PF"
+    },
+    "248": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "301": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "305": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0085.html": {
+    "284": {
+      "label": "name",
+      "text": "Reggie Williams  #55  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "318": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0086.html": {
+    "279": {
+      "label": "name",
+      "text": "Brandan Wright  #32  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0087.html": {
+    "284": {
+      "label": "name",
+      "text": "Dorell Wright  #1  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0088.html": {
+    "286": {
+      "label": "name",
+      "text": "Al-Farouq Aminu  #3  SF"
+    },
+    "252": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "320": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0089.html": {
+    "283": {
+      "label": "name",
+      "text": "Eric Bledsoe  #12  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-1"
+    },
+    "317": {
+      "label": "weight",
+      "text": "195 lbs."
+    }
+  },
+  "espn-0090.html": {
+    "284": {
+      "label": "name",
+      "text": "Rasual Butler  #45  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "318": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0091.html": {
+    "279": {
+      "label": "name",
+      "text": "Jarron Collins  #31  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "249 lbs."
+    }
+  },
+  "espn-0092.html": {
+    "279": {
+      "label": "name",
+      "text": "Brian Cook  #34  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "313": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0093.html": {
+    "283": {
+      "label": "name",
+      "text": "Baron Davis  #5  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "317": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0094.html": {
+    "283": {
+      "label": "name",
+      "text": "Randy Foye  #4  G"
+    },
+    "249": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "317": {
+      "label": "weight",
+      "text": "213 lbs."
+    }
+  },
+  "espn-0095.html": {
+    "283": {
+      "label": "name",
+      "text": "Ryan Gomes  #15  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "317": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0096.html": {
+    "283": {
+      "label": "name",
+      "text": "Eric Gordon  #10  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "317": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0097.html": {
+    "279": {
+      "label": "name",
+      "text": "Blake Griffin  #32  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "251 lbs."
+    }
+  },
+  "espn-0098.html": {
+    "285": {
+      "label": "name",
+      "text": "DeAndre Jordan  #9  C"
+    },
+    "251": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "315": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "319": {
+      "label": "weight",
+      "text": "265 lbs."
+    }
+  },
+  "espn-0099.html": {
+    "284": {
+      "label": "name",
+      "text": "Chris Kaman  #35  C"
+    },
+    "250": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "314": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "318": {
+      "label": "weight",
+      "text": "265 lbs."
+    }
+  },
+  "espn-0100.html": {
+    "279": {
+      "label": "name",
+      "text": "Craig Smith  #1  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "313": {
+      "label": "weight",
+      "text": "265 lbs."
+    }
+  },
+  "espn-0101.html": {
+    "283": {
+      "label": "name",
+      "text": "Willie Warren  #13  G"
+    },
+    "249": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "317": {
+      "label": "weight",
+      "text": "203 lbs."
+    }
+  },
+  "espn-0102.html": {
+    "283": {
+      "label": "name",
+      "text": "Ron Artest  #15  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "317": {
+      "label": "weight",
+      "text": "260 lbs."
+    }
+  },
+  "espn-0103.html": {
+    "279": {
+      "label": "name",
+      "text": "Matt Barnes  #9  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "313": {
+      "label": "weight",
+      "text": "226 lbs."
+    }
+  },
+  "espn-0104.html": {
+    "279": {
+      "label": "name",
+      "text": "Steve Blake  #5  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "313": {
+      "label": "weight",
+      "text": "172 lbs."
+    }
+  },
+  "espn-0105.html": {
+    "279": {
+      "label": "name",
+      "text": "Shannon Brown  #12  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "313": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0106.html": {
+    "286": {
+      "label": "name",
+      "text": "Kobe Bryant  #24  SG"
+    },
+    "252": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "320": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0107.html": {
+    "279": {
+      "label": "name",
+      "text": "Andrew Bynum  #17  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "285 lbs."
+    }
+  },
+  "espn-0108.html": {
+    "284": {
+      "label": "name",
+      "text": "Derrick Caracter  #45  F"
+    },
+    "250": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "275 lbs."
+    }
+  },
+  "espn-0109.html": {
+    "286": {
+      "label": "name",
+      "text": "Devin Ebanks  #3  SF"
+    },
+    "252": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "320": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0110.html": {
+    "282": {
+      "label": "name",
+      "text": "Derek Fisher  #2  PG"
+    },
+    "248": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "312": {
+      "label": "height",
+      "text": "6-1"
+    },
+    "316": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0111.html": {
+    "283": {
+      "label": "name",
+      "text": "Pau Gasol  #16  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "317": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0112.html": {
+    "284": {
+      "label": "name",
+      "text": "Lamar Odom  #7  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "318": {
+      "label": "weight",
+      "text": "230 lbs."
+    }
+  },
+  "espn-0113.html": {
+    "279": {
+      "label": "name",
+      "text": "Theo Ratliff  #50  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0114.html": {
+    "283": {
+      "label": "name",
+      "text": "Sasha Vujacic  #18  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "317": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0115.html": {
+    "283": {
+      "label": "name",
+      "text": "Luke Walton  #4  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "317": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0116.html": {
+    "284": {
+      "label": "name",
+      "text": "Earl Barron  #30  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "314": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "318": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0117.html": {
+    "284": {
+      "label": "name",
+      "text": "Josh Childress  #1  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "318": {
+      "label": "weight",
+      "text": "209 lbs."
+    }
+  },
+  "espn-0118.html": {
+    "286": {
+      "label": "name",
+      "text": "Earl Clark  #55  F"
+    },
+    "252": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "320": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0119.html": {
+    "279": {
+      "label": "name",
+      "text": "Goran Dragic  #2  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "313": {
+      "label": "weight",
+      "text": "190 lbs."
+    }
+  },
+  "espn-0120.html": {
+    "283": {
+      "label": "name",
+      "text": "Jared Dudley  #3  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "317": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0121.html": {
+    "279": {
+      "label": "name",
+      "text": "Channing Frye  #8  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0122.html": {
+    "279": {
+      "label": "name",
+      "text": "Grant Hill  #33  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "313": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0123.html": {
+    "283": {
+      "label": "name",
+      "text": "Gani Lawal  #31  F"
+    },
+    "249": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "302": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "306": {
+      "label": "weight",
+      "text": "234 lbs."
+    }
+  },
+  "espn-0124.html": {
+    "283": {
+      "label": "name",
+      "text": "Robin Lopez  #15  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "317": {
+      "label": "weight",
+      "text": "255 lbs."
+    }
+  },
+  "espn-0125.html": {
+    "283": {
+      "label": "name",
+      "text": "Steve Nash  #13  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "317": {
+      "label": "weight",
+      "text": "178 lbs."
+    }
+  },
+  "espn-0126.html": {
+    "283": {
+      "label": "name",
+      "text": "Jason Richardson  #23  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0127.html": {
+    "284": {
+      "label": "name",
+      "text": "Garret Siler  #20  C"
+    },
+    "250": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "318": {
+      "label": "weight",
+      "text": "305 lbs."
+    }
+  },
+  "espn-0128.html": {
+    "283": {
+      "label": "name",
+      "text": "Hedo Turkoglu  #19  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "317": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0129.html": {
+    "283": {
+      "label": "name",
+      "text": "Hakim Warrick  #21  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "219 lbs."
+    }
+  },
+  "espn-0130.html": {
+    "286": {
+      "label": "name",
+      "text": "Omri Casspi  #18  SF"
+    },
+    "252": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "320": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0131.html": {
+    "279": {
+      "label": "name",
+      "text": "DeMarcus Cousins  #15  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "270 lbs."
+    }
+  },
+  "espn-0132.html": {
+    "279": {
+      "label": "name",
+      "text": "Samuel Dalembert  #10  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0133.html": {
+    "286": {
+      "label": "name",
+      "text": "Tyreke Evans  #13  PG"
+    },
+    "252": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "320": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0134.html": {
+    "283": {
+      "label": "name",
+      "text": "Francisco Garcia  #32  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "317": {
+      "label": "weight",
+      "text": "195 lbs."
+    }
+  },
+  "espn-0135.html": {
+    "279": {
+      "label": "name",
+      "text": "Donte Greene  #20  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "226 lbs."
+    }
+  },
+  "espn-0136.html": {
+    "283": {
+      "label": "name",
+      "text": "Luther Head  #9  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "317": {
+      "label": "weight",
+      "text": "185 lbs."
+    }
+  },
+  "espn-0137.html": {
+    "286": {
+      "label": "name",
+      "text": "Darnell Jackson  #41  PF"
+    },
+    "252": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "320": {
+      "label": "weight",
+      "text": "253 lbs."
+    }
+  },
+  "espn-0138.html": {
+    "284": {
+      "label": "name",
+      "text": "Pooh Jeter  #5  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "314": {
+      "label": "height",
+      "text": "5-11"
+    },
+    "318": {
+      "label": "weight",
+      "text": "175 lbs."
+    }
+  },
+  "espn-0139.html": {
+    "284": {
+      "label": "name",
+      "text": "Carl Landry  #24  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "248 lbs."
+    }
+  },
+  "espn-0140.html": {
+    "284": {
+      "label": "name",
+      "text": "Jason Thompson  #34  C"
+    },
+    "250": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "318": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0141.html": {
+    "284": {
+      "label": "name",
+      "text": "Beno Udrih  #19  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "318": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0142.html": {
+    "279": {
+      "label": "name",
+      "text": "Hassan Whiteside  #33  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0143.html": {
+    "279": {
+      "label": "name",
+      "text": "Omer Asik  #3  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "255 lbs."
+    }
+  },
+  "espn-0144.html": {
+    "284": {
+      "label": "name",
+      "text": "Keith Bogans  #6  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "318": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0145.html": {
+    "283": {
+      "label": "name",
+      "text": "Carlos Boozer  #5  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "266 lbs."
+    }
+  },
+  "espn-0146.html": {
+    "283": {
+      "label": "name",
+      "text": "Ronnie Brewer  #11  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "317": {
+      "label": "weight",
+      "text": "227 lbs."
+    }
+  },
+  "espn-0147.html": {
+    "284": {
+      "label": "name",
+      "text": "Luol Deng  #9  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0148.html": {
+    "284": {
+      "label": "name",
+      "text": "Taj Gibson  #22  F"
+    },
+    "250": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0149.html": {
+    "286": {
+      "label": "name",
+      "text": "James Johnson  #16  SF"
+    },
+    "252": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "320": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0150.html": {
+    "279": {
+      "label": "name",
+      "text": "Kyle Korver  #26  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "313": {
+      "label": "weight",
+      "text": "212 lbs."
+    }
+  },
+  "espn-0151.html": {
+    "279": {
+      "label": "name",
+      "text": "John Lucas  #15  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "309": {
+      "label": "height",
+      "text": "5-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "165 lbs."
+    }
+  },
+  "espn-0152.html": {
+    "283": {
+      "label": "name",
+      "text": "Joakim Noah  #13  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "232 lbs."
+    }
+  },
+  "espn-0153.html": {
+    "284": {
+      "label": "name",
+      "text": "Derrick Rose  #1  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "318": {
+      "label": "weight",
+      "text": "190 lbs."
+    }
+  },
+  "espn-0154.html": {
+    "279": {
+      "label": "name",
+      "text": "Brian Scalabrine  #24  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "313": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0155.html": {
+    "279": {
+      "label": "name",
+      "text": "Kurt Thomas  #40  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "313": {
+      "label": "weight",
+      "text": "230 lbs."
+    }
+  },
+  "espn-0156.html": {
+    "283": {
+      "label": "name",
+      "text": "C.J. Watson  #32  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "317": {
+      "label": "weight",
+      "text": "175 lbs."
+    }
+  },
+  "espn-0157.html": {
+    "283": {
+      "label": "name",
+      "text": "Christian Eyenga  #8  G"
+    },
+    "249": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "302": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "306": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0158.html": {
+    "284": {
+      "label": "name",
+      "text": "Daniel Gibson  #1  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "318": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0159.html": {
+    "279": {
+      "label": "name",
+      "text": "Joey Graham  #12  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "313": {
+      "label": "weight",
+      "text": "230 lbs."
+    }
+  },
+  "espn-0160.html": {
+    "279": {
+      "label": "name",
+      "text": "Manny Harris  #6  G"
+    },
+    "245": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "313": {
+      "label": "weight",
+      "text": "185 lbs."
+    }
+  },
+  "espn-0161.html": {
+    "282": {
+      "label": "name",
+      "text": "J.J. Hickson  #21  PF"
+    },
+    "248": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "312": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "316": {
+      "label": "weight",
+      "text": "242 lbs."
+    }
+  },
+  "espn-0162.html": {
+    "279": {
+      "label": "name",
+      "text": "Ryan Hollins  #5  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0163.html": {
+    "283": {
+      "label": "name",
+      "text": "Antawn Jamison  #4  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0164.html": {
+    "284": {
+      "label": "name",
+      "text": "Jamario Moon  #15  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "318": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0165.html": {
+    "283": {
+      "label": "name",
+      "text": "Anthony Parker  #18  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0166.html": {
+    "284": {
+      "label": "name",
+      "text": "Leon Powe  #44  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "318": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0167.html": {
+    "284": {
+      "label": "name",
+      "text": "Samardo Samuels  #24  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "260 lbs."
+    }
+  },
+  "espn-0168.html": {
+    "283": {
+      "label": "name",
+      "text": "Ramon Sessions  #3  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "317": {
+      "label": "weight",
+      "text": "190 lbs."
+    }
+  },
+  "espn-0169.html": {
+    "279": {
+      "label": "name",
+      "text": "Anderson Varejao  #17  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "260 lbs."
+    }
+  },
+  "espn-0170.html": {
+    "284": {
+      "label": "name",
+      "text": "Jawad Williams  #31  F"
+    },
+    "250": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0171.html": {
+    "279": {
+      "label": "name",
+      "text": "Mo Williams  #2  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-1"
+    },
+    "313": {
+      "label": "weight",
+      "text": "195 lbs."
+    }
+  },
+  "espn-0172.html": {
+    "283": {
+      "label": "name",
+      "text": "Will Bynum  #12  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-0"
+    },
+    "317": {
+      "label": "weight",
+      "text": "185 lbs."
+    }
+  },
+  "espn-0173.html": {
+    "284": {
+      "label": "name",
+      "text": "Austin Daye  #5  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "318": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0174.html": {
+    "279": {
+      "label": "name",
+      "text": "Ben Gordon  #7  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "313": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0175.html": {
+    "284": {
+      "label": "name",
+      "text": "Richard Hamilton  #32  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "318": {
+      "label": "weight",
+      "text": "193 lbs."
+    }
+  },
+  "espn-0176.html": {
+    "283": {
+      "label": "name",
+      "text": "Jonas Jerebko  #33  F"
+    },
+    "249": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "317": {
+      "label": "weight",
+      "text": "231 lbs."
+    }
+  },
+  "espn-0177.html": {
+    "282": {
+      "label": "name",
+      "text": "Jason Maxiell  #54  PF"
+    },
+    "248": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "312": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "316": {
+      "label": "weight",
+      "text": "260 lbs."
+    }
+  },
+  "espn-0178.html": {
+    "286": {
+      "label": "name",
+      "text": "Tracy McGrady  #1  SG"
+    },
+    "252": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "320": {
+      "label": "weight",
+      "text": "223 lbs."
+    }
+  },
+  "espn-0179.html": {
+    "279": {
+      "label": "name",
+      "text": "Greg Monroe  #10  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0180.html": {
+    "284": {
+      "label": "name",
+      "text": "Tayshaun Prince  #22  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0181.html": {
+    "284": {
+      "label": "name",
+      "text": "Rodney Stuckey  #3  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "318": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0182.html": {
+    "286": {
+      "label": "name",
+      "text": "DaJuan Summers  #35  F"
+    },
+    "252": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "320": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0183.html": {
+    "279": {
+      "label": "name",
+      "text": "Charlie Villanueva  #31  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "232 lbs."
+    }
+  },
+  "espn-0184.html": {
+    "283": {
+      "label": "name",
+      "text": "Ben Wallace  #6  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0185.html": {
+    "284": {
+      "label": "name",
+      "text": "Terrico White  #23  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "303": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "307": {
+      "label": "weight",
+      "text": "213 lbs."
+    }
+  },
+  "espn-0186.html": {
+    "279": {
+      "label": "name",
+      "text": "Chris Wilcox  #9  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0187.html": {
+    "282": {
+      "label": "name",
+      "text": "Darren Collison  #2  PG"
+    },
+    "248": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "312": {
+      "label": "height",
+      "text": "6-0"
+    },
+    "316": {
+      "label": "weight",
+      "text": "160 lbs."
+    }
+  },
+  "espn-0188.html": {
+    "283": {
+      "label": "name",
+      "text": "Mike Dunleavy  #17  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "230 lbs."
+    }
+  },
+  "espn-0189.html": {
+    "279": {
+      "label": "name",
+      "text": "T.J. Ford  #5  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "165 lbs."
+    }
+  },
+  "espn-0190.html": {
+    "283": {
+      "label": "name",
+      "text": "Jeff Foster  #10  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0191.html": {
+    "283": {
+      "label": "name",
+      "text": "Paul George  #24  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "317": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0192.html": {
+    "279": {
+      "label": "name",
+      "text": "Danny Granger  #33  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "313": {
+      "label": "weight",
+      "text": "228 lbs."
+    }
+  },
+  "espn-0193.html": {
+    "286": {
+      "label": "name",
+      "text": "Tyler Hansbrough  #50  PF"
+    },
+    "252": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "320": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0194.html": {
+    "279": {
+      "label": "name",
+      "text": "Roy Hibbert  #55  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-2"
+    },
+    "313": {
+      "label": "weight",
+      "text": "278 lbs."
+    }
+  },
+  "espn-0195.html": {
+    "279": {
+      "label": "name",
+      "text": "Dahntay Jones  #1  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "313": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0196.html": {
+    "279": {
+      "label": "name",
+      "text": "Solomon Jones  #44  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0197.html": {
+    "279": {
+      "label": "name",
+      "text": "Josh McRoberts  #32  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0198.html": {
+    "283": {
+      "label": "name",
+      "text": "James Posey  #41  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "317": {
+      "label": "weight",
+      "text": "217 lbs."
+    }
+  },
+  "espn-0199.html": {
+    "284": {
+      "label": "name",
+      "text": "A.J. Price  #12  G"
+    },
+    "250": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "318": {
+      "label": "weight",
+      "text": "181 lbs."
+    }
+  },
+  "espn-0200.html": {
+    "283": {
+      "label": "name",
+      "text": "Brandon Rush  #25  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0201.html": {
+    "284": {
+      "label": "name",
+      "text": "Lance Stephenson  #6  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "303": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "307": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0202.html": {
+    "283": {
+      "label": "name",
+      "text": "Andrew Bogut  #6  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "317": {
+      "label": "weight",
+      "text": "260 lbs."
+    }
+  },
+  "espn-0203.html": {
+    "279": {
+      "label": "name",
+      "text": "Earl Boykins  #11  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "309": {
+      "label": "height",
+      "text": "5-5"
+    },
+    "313": {
+      "label": "weight",
+      "text": "133 lbs."
+    }
+  },
+  "espn-0204.html": {
+    "286": {
+      "label": "name",
+      "text": "Jon Brockman  #40  F"
+    },
+    "252": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "320": {
+      "label": "weight",
+      "text": "255 lbs."
+    }
+  },
+  "espn-0205.html": {
+    "279": {
+      "label": "name",
+      "text": "Carlos Delfino  #10  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "313": {
+      "label": "weight",
+      "text": "230 lbs."
+    }
+  },
+  "espn-0206.html": {
+    "283": {
+      "label": "name",
+      "text": "Keyon Dooling  #55  G"
+    },
+    "249": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "317": {
+      "label": "weight",
+      "text": "195 lbs."
+    }
+  },
+  "espn-0207.html": {
+    "283": {
+      "label": "name",
+      "text": "Chris Douglas-Roberts  #17  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "317": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0208.html": {
+    "283": {
+      "label": "name",
+      "text": "Drew Gooden  #0  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "317": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0209.html": {
+    "283": {
+      "label": "name",
+      "text": "Ersan Ilyasova  #7  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "317": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0210.html": {
+    "279": {
+      "label": "name",
+      "text": "Brandon Jennings  #3  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-1"
+    },
+    "313": {
+      "label": "weight",
+      "text": "169 lbs."
+    }
+  },
+  "espn-0211.html": {
+    "283": {
+      "label": "name",
+      "text": "Corey Maggette  #5  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0212.html": {
+    "279": {
+      "label": "name",
+      "text": "Luc Richard Mbah a Moute  #12  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "313": {
+      "label": "weight",
+      "text": "230 lbs."
+    }
+  },
+  "espn-0213.html": {
+    "279": {
+      "label": "name",
+      "text": "Michael Redd  #22  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "313": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0214.html": {
+    "279": {
+      "label": "name",
+      "text": "John Salmons  #15  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "313": {
+      "label": "weight",
+      "text": "207 lbs."
+    }
+  },
+  "espn-0215.html": {
+    "283": {
+      "label": "name",
+      "text": "Larry Sanders  #8  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0216.html": {
+    "283": {
+      "label": "name",
+      "text": "Brian Skinner  #54  FC"
+    },
+    "249": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "255 lbs."
+    }
+  },
+  "espn-0217.html": {
+    "283": {
+      "label": "name",
+      "text": "Alexis Ajinca  #8  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "317": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0218.html": {
+    "284": {
+      "label": "name",
+      "text": "Jose Juan Barea  #11  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-0"
+    },
+    "318": {
+      "label": "weight",
+      "text": "175 lbs."
+    }
+  },
+  "espn-0219.html": {
+    "283": {
+      "label": "name",
+      "text": "Rodrigue Beaubois  #3  G"
+    },
+    "249": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-0"
+    },
+    "317": {
+      "label": "weight",
+      "text": "170 lbs."
+    }
+  },
+  "espn-0220.html": {
+    "284": {
+      "label": "name",
+      "text": "Caron Butler  #4  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "318": {
+      "label": "weight",
+      "text": "228 lbs."
+    }
+  },
+  "espn-0221.html": {
+    "279": {
+      "label": "name",
+      "text": "Brian Cardinal  #35  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "313": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0222.html": {
+    "283": {
+      "label": "name",
+      "text": "Tyson Chandler  #6  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-1"
+    },
+    "317": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0223.html": {
+    "279": {
+      "label": "name",
+      "text": "Brendan Haywood  #33  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "263 lbs."
+    }
+  },
+  "espn-0224.html": {
+    "279": {
+      "label": "name",
+      "text": "Dominique Jones  #20  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "313": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0225.html": {
+    "279": {
+      "label": "name",
+      "text": "Jason Kidd  #2  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "313": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0226.html": {
+    "279": {
+      "label": "name",
+      "text": "Ian Mahinmi  #28  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "230 lbs."
+    }
+  },
+  "espn-0227.html": {
+    "279": {
+      "label": "name",
+      "text": "Shawn Marion  #0  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "313": {
+      "label": "weight",
+      "text": "228 lbs."
+    }
+  },
+  "espn-0228.html": {
+    "286": {
+      "label": "name",
+      "text": "Steve Novak  #21  SF"
+    },
+    "252": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "320": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0229.html": {
+    "279": {
+      "label": "name",
+      "text": "Dirk Nowitzki  #41  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0230.html": {
+    "284": {
+      "label": "name",
+      "text": "DeShawn Stevenson  #92  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "318": {
+      "label": "weight",
+      "text": "218 lbs."
+    }
+  },
+  "espn-0231.html": {
+    "284": {
+      "label": "name",
+      "text": "Jason Terry  #31  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "318": {
+      "label": "weight",
+      "text": "180 lbs."
+    }
+  },
+  "espn-0232.html": {
+    "284": {
+      "label": "name",
+      "text": "Shane Battier  #31  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "318": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0233.html": {
+    "284": {
+      "label": "name",
+      "text": "Aaron Brooks  #0  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-0"
+    },
+    "318": {
+      "label": "weight",
+      "text": "161 lbs."
+    }
+  },
+  "espn-0234.html": {
+    "283": {
+      "label": "name",
+      "text": "Chase Budinger  #10  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "317": {
+      "label": "weight",
+      "text": "218 lbs."
+    }
+  },
+  "espn-0235.html": {
+    "284": {
+      "label": "name",
+      "text": "Chuck Hayes  #44  C"
+    },
+    "250": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "318": {
+      "label": "weight",
+      "text": "238 lbs."
+    }
+  },
+  "espn-0236.html": {
+    "285": {
+      "label": "name",
+      "text": "Jordan Hill  #27  F"
+    },
+    "251": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "315": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "319": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0237.html": {
+    "283": {
+      "label": "name",
+      "text": "Jared Jeffries  #20  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0238.html": {
+    "284": {
+      "label": "name",
+      "text": "Courtney Lee  #5  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "318": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0239.html": {
+    "284": {
+      "label": "name",
+      "text": "Kyle Lowry  #7  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-0"
+    },
+    "318": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0240.html": {
+    "284": {
+      "label": "name",
+      "text": "Kevin Martin  #12  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "318": {
+      "label": "weight",
+      "text": "185 lbs."
+    }
+  },
+  "espn-0241.html": {
+    "282": {
+      "label": "name",
+      "text": "Brad Miller  #52  C"
+    },
+    "248": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "312": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "316": {
+      "label": "weight",
+      "text": "261 lbs."
+    }
+  },
+  "espn-0242.html": {
+    "279": {
+      "label": "name",
+      "text": "Yao Ming  #11  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-6"
+    },
+    "313": {
+      "label": "weight",
+      "text": "310 lbs."
+    }
+  },
+  "espn-0243.html": {
+    "284": {
+      "label": "name",
+      "text": "Patrick Patterson  #54  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "303": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "307": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0244.html": {
+    "283": {
+      "label": "name",
+      "text": "Luis Scola  #4  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0245.html": {
+    "284": {
+      "label": "name",
+      "text": "Ishmael Smith  #13  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-0"
+    },
+    "318": {
+      "label": "weight",
+      "text": "175 lbs."
+    }
+  },
+  "espn-0246.html": {
+    "284": {
+      "label": "name",
+      "text": "Jermaine Taylor  #8  G"
+    },
+    "250": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "318": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0247.html": {
+    "284": {
+      "label": "name",
+      "text": "Tony Allen  #9  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "318": {
+      "label": "weight",
+      "text": "213 lbs."
+    }
+  },
+  "espn-0248.html": {
+    "283": {
+      "label": "name",
+      "text": "Darrell Arthur  #0  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0249.html": {
+    "283": {
+      "label": "name",
+      "text": "DeMarre Carroll  #1  F"
+    },
+    "249": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "317": {
+      "label": "weight",
+      "text": "212 lbs."
+    }
+  },
+  "espn-0250.html": {
+    "279": {
+      "label": "name",
+      "text": "Mike Conley  #11  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-1"
+    },
+    "313": {
+      "label": "weight",
+      "text": "185 lbs."
+    }
+  },
+  "espn-0251.html": {
+    "282": {
+      "label": "name",
+      "text": "Marc Gasol  #33  C"
+    },
+    "248": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "312": {
+      "label": "height",
+      "text": "7-1"
+    },
+    "316": {
+      "label": "weight",
+      "text": "265 lbs."
+    }
+  },
+  "espn-0252.html": {
+    "284": {
+      "label": "name",
+      "text": "Rudy Gay  #22  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "318": {
+      "label": "weight",
+      "text": "230 lbs."
+    }
+  },
+  "espn-0253.html": {
+    "283": {
+      "label": "name",
+      "text": "Hamed Haddadi  #15  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-2"
+    },
+    "317": {
+      "label": "weight",
+      "text": "265 lbs."
+    }
+  },
+  "espn-0254.html": {
+    "283": {
+      "label": "name",
+      "text": "Xavier Henry  #13  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0255.html": {
+    "279": {
+      "label": "name",
+      "text": "O.J. Mayo  #32  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "313": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0256.html": {
+    "279": {
+      "label": "name",
+      "text": "Zach Randolph  #50  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "313": {
+      "label": "weight",
+      "text": "260 lbs."
+    }
+  },
+  "espn-0257.html": {
+    "283": {
+      "label": "name",
+      "text": "Hasheem Thabeet  #34  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-3"
+    },
+    "317": {
+      "label": "weight",
+      "text": "267 lbs."
+    }
+  },
+  "espn-0258.html": {
+    "279": {
+      "label": "name",
+      "text": "Greivis Vasquez  #21  G"
+    },
+    "245": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "313": {
+      "label": "weight",
+      "text": "211 lbs."
+    }
+  },
+  "espn-0259.html": {
+    "279": {
+      "label": "name",
+      "text": "Sam Young  #4  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "313": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0260.html": {
+    "283": {
+      "label": "name",
+      "text": "David Andersen  #11  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "247 lbs."
+    }
+  },
+  "espn-0261.html": {
+    "283": {
+      "label": "name",
+      "text": "Trevor Ariza  #1  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "317": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0262.html": {
+    "284": {
+      "label": "name",
+      "text": "Marcus Banks  #15  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "318": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0263.html": {
+    "279": {
+      "label": "name",
+      "text": "Marco Belinelli  #8  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "313": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0264.html": {
+    "279": {
+      "label": "name",
+      "text": "Aaron Gray  #34  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "270 lbs."
+    }
+  },
+  "espn-0265.html": {
+    "284": {
+      "label": "name",
+      "text": "Willie Green  #33  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "318": {
+      "label": "weight",
+      "text": "201 lbs."
+    }
+  },
+  "espn-0266.html": {
+    "279": {
+      "label": "name",
+      "text": "Jarrett Jack  #2  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "313": {
+      "label": "weight",
+      "text": "197 lbs."
+    }
+  },
+  "espn-0267.html": {
+    "284": {
+      "label": "name",
+      "text": "D.J. Mbenga  #28  C"
+    },
+    "250": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "314": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "318": {
+      "label": "weight",
+      "text": "255 lbs."
+    }
+  },
+  "espn-0268.html": {
+    "283": {
+      "label": "name",
+      "text": "Pops Mensah-Bonsu  #44  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0269.html": {
+    "283": {
+      "label": "name",
+      "text": "Emeka Okafor  #50  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "317": {
+      "label": "weight",
+      "text": "255 lbs."
+    }
+  },
+  "espn-0270.html": {
+    "279": {
+      "label": "name",
+      "text": "Chris Paul  #3  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "175 lbs."
+    }
+  },
+  "espn-0271.html": {
+    "284": {
+      "label": "name",
+      "text": "Quincy Pondexter  #20  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "318": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0272.html": {
+    "279": {
+      "label": "name",
+      "text": "Jason Smith  #14  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0273.html": {
+    "279": {
+      "label": "name",
+      "text": "Marcus Thornton  #5  G"
+    },
+    "245": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "313": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0274.html": {
+    "283": {
+      "label": "name",
+      "text": "David West  #30  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0275.html": {
+    "279": {
+      "label": "name",
+      "text": "James Anderson  #25  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "313": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0276.html": {
+    "284": {
+      "label": "name",
+      "text": "DeJuan Blair  #45  F"
+    },
+    "250": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "318": {
+      "label": "weight",
+      "text": "270 lbs."
+    }
+  },
+  "espn-0277.html": {
+    "283": {
+      "label": "name",
+      "text": "Matt Bonner  #15  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "317": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0278.html": {
+    "284": {
+      "label": "name",
+      "text": "Tim Duncan  #21  C"
+    },
+    "250": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "318": {
+      "label": "weight",
+      "text": "255 lbs."
+    }
+  },
+  "espn-0279.html": {
+    "283": {
+      "label": "name",
+      "text": "Manu Ginobili  #20  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0280.html": {
+    "283": {
+      "label": "name",
+      "text": "George Hill  #3  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "317": {
+      "label": "weight",
+      "text": "180 lbs."
+    }
+  },
+  "espn-0281.html": {
+    "279": {
+      "label": "name",
+      "text": "Richard Jefferson  #24  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "313": {
+      "label": "weight",
+      "text": "230 lbs."
+    }
+  },
+  "espn-0282.html": {
+    "283": {
+      "label": "name",
+      "text": "Antonio McDyess  #34  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0283.html": {
+    "279": {
+      "label": "name",
+      "text": "Gary Neal  #14  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "313": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0284.html": {
+    "284": {
+      "label": "name",
+      "text": "Tony Parker  #9  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "318": {
+      "label": "weight",
+      "text": "185 lbs."
+    }
+  },
+  "espn-0285.html": {
+    "283": {
+      "label": "name",
+      "text": "Chris Quinn  #11  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "317": {
+      "label": "weight",
+      "text": "175 lbs."
+    }
+  },
+  "espn-0286.html": {
+    "283": {
+      "label": "name",
+      "text": "Tiago Splitter  #22  F"
+    },
+    "249": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0287.html": {
+    "284": {
+      "label": "name",
+      "text": "Ime Udoka  #5  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "318": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0288.html": {
+    "279": {
+      "label": "name",
+      "text": "Mike Bibby  #10  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "313": {
+      "label": "weight",
+      "text": "195 lbs."
+    }
+  },
+  "espn-0289.html": {
+    "279": {
+      "label": "name",
+      "text": "Jason Collins  #34  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "255 lbs."
+    }
+  },
+  "espn-0290.html": {
+    "283": {
+      "label": "name",
+      "text": "Jamal Crawford  #11  G"
+    },
+    "249": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "317": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0291.html": {
+    "284": {
+      "label": "name",
+      "text": "Jordan Crawford  #55  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "318": {
+      "label": "weight",
+      "text": "195 lbs."
+    }
+  },
+  "espn-0292.html": {
+    "279": {
+      "label": "name",
+      "text": "Maurice Evans  #1  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "313": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0293.html": {
+    "283": {
+      "label": "name",
+      "text": "Al Horford  #15  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "317": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0294.html": {
+    "282": {
+      "label": "name",
+      "text": "Joe Johnson  #2  SG"
+    },
+    "248": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "312": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "316": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0295.html": {
+    "279": {
+      "label": "name",
+      "text": "Zaza Pachulia  #27  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "275 lbs."
+    }
+  },
+  "espn-0296.html": {
+    "283": {
+      "label": "name",
+      "text": "Josh Powell  #12  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0297.html": {
+    "283": {
+      "label": "name",
+      "text": "Josh Smith  #5  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0298.html": {
+    "286": {
+      "label": "name",
+      "text": "Pape Sy  #19  F"
+    },
+    "252": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "305": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "309": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0299.html": {
+    "283": {
+      "label": "name",
+      "text": "Jeff Teague  #0  G"
+    },
+    "249": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "317": {
+      "label": "weight",
+      "text": "180 lbs."
+    }
+  },
+  "espn-0300.html": {
+    "283": {
+      "label": "name",
+      "text": "Etan Thomas  #36  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "317": {
+      "label": "weight",
+      "text": "260 lbs."
+    }
+  },
+  "espn-0301.html": {
+    "283": {
+      "label": "name",
+      "text": "Damien Wilkins  #3  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0302.html": {
+    "279": {
+      "label": "name",
+      "text": "Marvin Williams  #24  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "313": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0303.html": {
+    "279": {
+      "label": "name",
+      "text": "D.J. Augustin  #14  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "180 lbs."
+    }
+  },
+  "espn-0304.html": {
+    "279": {
+      "label": "name",
+      "text": "Derrick Brown  #4  F"
+    },
+    "245": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "313": {
+      "label": "weight",
+      "text": "227 lbs."
+    }
+  },
+  "espn-0305.html": {
+    "284": {
+      "label": "name",
+      "text": "Kwame Brown  #54  C"
+    },
+    "250": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "318": {
+      "label": "weight",
+      "text": "270 lbs."
+    }
+  },
+  "espn-0306.html": {
+    "284": {
+      "label": "name",
+      "text": "Matt Carroll  #33  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "318": {
+      "label": "weight",
+      "text": "212 lbs."
+    }
+  },
+  "espn-0307.html": {
+    "283": {
+      "label": "name",
+      "text": "Sherron Collins  #11  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "313": {
+      "label": "height",
+      "text": "5-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0308.html": {
+    "284": {
+      "label": "name",
+      "text": "Boris Diaw  #32  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "318": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0309.html": {
+    "279": {
+      "label": "name",
+      "text": "DeSagana Diop  #7  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "280 lbs."
+    }
+  },
+  "espn-0310.html": {
+    "283": {
+      "label": "name",
+      "text": "Gerald Henderson  #15  G"
+    },
+    "249": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "317": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0311.html": {
+    "286": {
+      "label": "name",
+      "text": "Stephen Jackson  #1  SG"
+    },
+    "252": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "320": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0312.html": {
+    "279": {
+      "label": "name",
+      "text": "Shaun Livingston  #2  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "313": {
+      "label": "weight",
+      "text": "185 lbs."
+    }
+  },
+  "espn-0313.html": {
+    "282": {
+      "label": "name",
+      "text": "Dominic McGuire  #5  SF"
+    },
+    "248": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "312": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "316": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0314.html": {
+    "284": {
+      "label": "name",
+      "text": "Nazr Mohammed  #13  C"
+    },
+    "250": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "318": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0315.html": {
+    "279": {
+      "label": "name",
+      "text": "Eduardo Najera  #21  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "313": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0316.html": {
+    "283": {
+      "label": "name",
+      "text": "Tyrus Thomas  #12  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "317": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0317.html": {
+    "279": {
+      "label": "name",
+      "text": "Gerald Wallace  #3  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "313": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0318.html": {
+    "283": {
+      "label": "name",
+      "text": "Joel Anthony  #50  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0319.html": {
+    "282": {
+      "label": "name",
+      "text": "Carlos Arroyo  #8  PG"
+    },
+    "248": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "312": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "316": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0320.html": {
+    "283": {
+      "label": "name",
+      "text": "Chris Bosh  #1  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0321.html": {
+    "279": {
+      "label": "name",
+      "text": "Mario Chalmers  #15  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "313": {
+      "label": "weight",
+      "text": "190 lbs."
+    }
+  },
+  "espn-0322.html": {
+    "279": {
+      "label": "name",
+      "text": "Erick Dampier  #25  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "265 lbs."
+    }
+  },
+  "espn-0323.html": {
+    "282": {
+      "label": "name",
+      "text": "Udonis Haslem  #40  PF"
+    },
+    "248": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "312": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "316": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0324.html": {
+    "279": {
+      "label": "name",
+      "text": "Eddie House  #55  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-1"
+    },
+    "313": {
+      "label": "weight",
+      "text": "190 lbs."
+    }
+  },
+  "espn-0325.html": {
+    "284": {
+      "label": "name",
+      "text": "Juwan Howard  #5  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0326.html": {
+    "284": {
+      "label": "name",
+      "text": "Zydrunas Ilgauskas  #11  C"
+    },
+    "250": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "314": {
+      "label": "height",
+      "text": "7-3"
+    },
+    "318": {
+      "label": "weight",
+      "text": "260 lbs."
+    }
+  },
+  "espn-0327.html": {
+    "279": {
+      "label": "name",
+      "text": "LeBron James  #6  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "313": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0328.html": {
+    "283": {
+      "label": "name",
+      "text": "James Jones  #22  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "317": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0329.html": {
+    "283": {
+      "label": "name",
+      "text": "Jamaal Magloire  #21  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "255 lbs."
+    }
+  },
+  "espn-0330.html": {
+    "283": {
+      "label": "name",
+      "text": "Mike Miller  #13  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "317": {
+      "label": "weight",
+      "text": "218 lbs."
+    }
+  },
+  "espn-0331.html": {
+    "279": {
+      "label": "name",
+      "text": "Dexter Pittman  #45  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "298": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "302": {
+      "label": "weight",
+      "text": "308 lbs."
+    }
+  },
+  "espn-0332.html": {
+    "286": {
+      "label": "name",
+      "text": "Dwyane Wade  #3  SG"
+    },
+    "252": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "320": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0333.html": {
+    "279": {
+      "label": "name",
+      "text": "Malik Allen  #35  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "255 lbs."
+    }
+  },
+  "espn-0334.html": {
+    "279": {
+      "label": "name",
+      "text": "Ryan Anderson  #33  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0335.html": {
+    "286": {
+      "label": "name",
+      "text": "Brandon Bass  #30  PF"
+    },
+    "252": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "320": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0336.html": {
+    "279": {
+      "label": "name",
+      "text": "Vince Carter  #15  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "313": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0337.html": {
+    "279": {
+      "label": "name",
+      "text": "Chris Duhon  #25  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-1"
+    },
+    "313": {
+      "label": "weight",
+      "text": "190 lbs."
+    }
+  },
+  "espn-0338.html": {
+    "283": {
+      "label": "name",
+      "text": "Marcin Gortat  #13  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0339.html": {
+    "283": {
+      "label": "name",
+      "text": "Dwight Howard  #12  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "265 lbs."
+    }
+  },
+  "espn-0340.html": {
+    "284": {
+      "label": "name",
+      "text": "Rashard Lewis  #9  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "318": {
+      "label": "weight",
+      "text": "230 lbs."
+    }
+  },
+  "espn-0341.html": {
+    "283": {
+      "label": "name",
+      "text": "Jameer Nelson  #14  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-0"
+    },
+    "317": {
+      "label": "weight",
+      "text": "190 lbs."
+    }
+  },
+  "espn-0342.html": {
+    "283": {
+      "label": "name",
+      "text": "Daniel Orton  #21  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "302": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "306": {
+      "label": "weight",
+      "text": "255 lbs."
+    }
+  },
+  "espn-0343.html": {
+    "283": {
+      "label": "name",
+      "text": "Mickael Pietrus  #20  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0344.html": {
+    "279": {
+      "label": "name",
+      "text": "J.J. Redick  #7  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "313": {
+      "label": "weight",
+      "text": "190 lbs."
+    }
+  },
+  "espn-0345.html": {
+    "283": {
+      "label": "name",
+      "text": "Quentin Richardson  #5  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "228 lbs."
+    }
+  },
+  "espn-0346.html": {
+    "279": {
+      "label": "name",
+      "text": "Jason Williams  #44  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-1"
+    },
+    "313": {
+      "label": "weight",
+      "text": "180 lbs."
+    }
+  },
+  "espn-0347.html": {
+    "286": {
+      "label": "name",
+      "text": "Gilbert Arenas  #9  PG"
+    },
+    "252": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "320": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0348.html": {
+    "283": {
+      "label": "name",
+      "text": "Hilton Armstrong  #24  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0349.html": {
+    "279": {
+      "label": "name",
+      "text": "Andray Blatche  #7  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "260 lbs."
+    }
+  },
+  "espn-0350.html": {
+    "279": {
+      "label": "name",
+      "text": "Trevor Booker  #35  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "313": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0351.html": {
+    "283": {
+      "label": "name",
+      "text": "Alonzo Gee  #15  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0352.html": {
+    "279": {
+      "label": "name",
+      "text": "Kirk Hinrich  #12  G"
+    },
+    "245": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "313": {
+      "label": "weight",
+      "text": "190 lbs."
+    }
+  },
+  "espn-0353.html": {
+    "286": {
+      "label": "name",
+      "text": "Josh Howard  #5  SF"
+    },
+    "252": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "320": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0354.html": {
+    "279": {
+      "label": "name",
+      "text": "Yi Jianlian  #31  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0355.html": {
+    "282": {
+      "label": "name",
+      "text": "Cartier Martin  #20  GF"
+    },
+    "248": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "312": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "316": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0356.html": {
+    "284": {
+      "label": "name",
+      "text": "JaVale McGee  #34  C"
+    },
+    "250": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "314": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "318": {
+      "label": "weight",
+      "text": "252 lbs."
+    }
+  },
+  "espn-0357.html": {
+    "283": {
+      "label": "name",
+      "text": "Hamady Ndiaye  #55  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "317": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0358.html": {
+    "286": {
+      "label": "name",
+      "text": "Kevin Seraphin  #13  F"
+    },
+    "252": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "320": {
+      "label": "weight",
+      "text": "275 lbs."
+    }
+  },
+  "espn-0359.html": {
+    "279": {
+      "label": "name",
+      "text": "Al Thornton  #14  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "313": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0360.html": {
+    "283": {
+      "label": "name",
+      "text": "John Wall  #2  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "317": {
+      "label": "weight",
+      "text": "195 lbs."
+    }
+  },
+  "espn-0361.html": {
+    "284": {
+      "label": "name",
+      "text": "Nick Young  #1  SG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "318": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0362.html": {
+    "282": {
+      "label": "name",
+      "text": "Arron Afflalo  #6  SG"
+    },
+    "248": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "312": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "316": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0363.html": {
+    "279": {
+      "label": "name",
+      "text": "Chris Andersen  #11  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "228 lbs."
+    }
+  },
+  "espn-0364.html": {
+    "283": {
+      "label": "name",
+      "text": "Carmelo Anthony  #15  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "317": {
+      "label": "weight",
+      "text": "230 lbs."
+    }
+  },
+  "espn-0365.html": {
+    "283": {
+      "label": "name",
+      "text": "Renaldo Balkman  #32  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "317": {
+      "label": "weight",
+      "text": "208 lbs."
+    }
+  },
+  "espn-0366.html": {
+    "279": {
+      "label": "name",
+      "text": "Chauncey Billups  #1  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "313": {
+      "label": "weight",
+      "text": "202 lbs."
+    }
+  },
+  "espn-0367.html": {
+    "279": {
+      "label": "name",
+      "text": "Anthony Carter  #25  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "313": {
+      "label": "weight",
+      "text": "195 lbs."
+    }
+  },
+  "espn-0368.html": {
+    "283": {
+      "label": "name",
+      "text": "Melvin Ely  #34  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "317": {
+      "label": "weight",
+      "text": "261 lbs."
+    }
+  },
+  "espn-0369.html": {
+    "284": {
+      "label": "name",
+      "text": "Gary Forbes  #0  F"
+    },
+    "250": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "318": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0370.html": {
+    "279": {
+      "label": "name",
+      "text": "Al Harrington  #7  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "313": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0371.html": {
+    "279": {
+      "label": "name",
+      "text": "Nene Hilario  #31  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0372.html": {
+    "284": {
+      "label": "name",
+      "text": "Ty Lawson  #3  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "314": {
+      "label": "height",
+      "text": "5-11"
+    },
+    "318": {
+      "label": "weight",
+      "text": "195 lbs."
+    }
+  },
+  "espn-0373.html": {
+    "283": {
+      "label": "name",
+      "text": "Kenyon Martin  #4  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0374.html": {
+    "283": {
+      "label": "name",
+      "text": "J.R. Smith  #5  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0375.html": {
+    "279": {
+      "label": "name",
+      "text": "Shelden Williams  #23  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "313": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0376.html": {
+    "283": {
+      "label": "name",
+      "text": "Michael Beasley  #8  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "317": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0377.html": {
+    "286": {
+      "label": "name",
+      "text": "Corey Brewer  #22  SG"
+    },
+    "252": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "320": {
+      "label": "weight",
+      "text": "188 lbs."
+    }
+  },
+  "espn-0378.html": {
+    "283": {
+      "label": "name",
+      "text": "Wayne Ellington  #19  G"
+    },
+    "249": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "317": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0379.html": {
+    "283": {
+      "label": "name",
+      "text": "Jonny Flynn  #10  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-0"
+    },
+    "317": {
+      "label": "weight",
+      "text": "185 lbs."
+    }
+  },
+  "espn-0380.html": {
+    "279": {
+      "label": "name",
+      "text": "Sundiata Gaines  #1  G"
+    },
+    "245": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-1"
+    },
+    "313": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0381.html": {
+    "286": {
+      "label": "name",
+      "text": "Lazar Hayward  #32  F"
+    },
+    "252": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "316": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "320": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0382.html": {
+    "284": {
+      "label": "name",
+      "text": "Wesley Johnson  #4  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "318": {
+      "label": "weight",
+      "text": "205 lbs."
+    }
+  },
+  "espn-0383.html": {
+    "283": {
+      "label": "name",
+      "text": "Kosta Koufos  #41  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "317": {
+      "label": "weight",
+      "text": "265 lbs."
+    }
+  },
+  "espn-0384.html": {
+    "284": {
+      "label": "name",
+      "text": "Kevin Love  #42  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "318": {
+      "label": "weight",
+      "text": "260 lbs."
+    }
+  },
+  "espn-0385.html": {
+    "286": {
+      "label": "name",
+      "text": "Darko Milicic  #31  C"
+    },
+    "252": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "316": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "320": {
+      "label": "weight",
+      "text": "275 lbs."
+    }
+  },
+  "espn-0386.html": {
+    "283": {
+      "label": "name",
+      "text": "Nikola Pekovic  #14  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "243 lbs."
+    }
+  },
+  "espn-0387.html": {
+    "279": {
+      "label": "name",
+      "text": "Luke Ridnour  #13  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "313": {
+      "label": "weight",
+      "text": "175 lbs."
+    }
+  },
+  "espn-0388.html": {
+    "284": {
+      "label": "name",
+      "text": "Sebastian Telfair  #3  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-0"
+    },
+    "318": {
+      "label": "weight",
+      "text": "175 lbs."
+    }
+  },
+  "espn-0389.html": {
+    "279": {
+      "label": "name",
+      "text": "Anthony Tolliver  #44  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "313": {
+      "label": "weight",
+      "text": "243 lbs."
+    }
+  },
+  "espn-0390.html": {
+    "283": {
+      "label": "name",
+      "text": "Martell Webster  #5  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "317": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0391.html": {
+    "279": {
+      "label": "name",
+      "text": "Cole Aldrich  #45  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0392.html": {
+    "279": {
+      "label": "name",
+      "text": "Nick Collison  #4  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "255 lbs."
+    }
+  },
+  "espn-0393.html": {
+    "283": {
+      "label": "name",
+      "text": "Daequan Cook  #14  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "317": {
+      "label": "weight",
+      "text": "210 lbs."
+    }
+  },
+  "espn-0394.html": {
+    "283": {
+      "label": "name",
+      "text": "Kevin Durant  #35  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "230 lbs."
+    }
+  },
+  "espn-0395.html": {
+    "284": {
+      "label": "name",
+      "text": "Jeff Green  #22  F"
+    },
+    "250": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0396.html": {
+    "283": {
+      "label": "name",
+      "text": "James Harden  #13  G"
+    },
+    "249": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "317": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0397.html": {
+    "279": {
+      "label": "name",
+      "text": "Serge Ibaka  #9  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0398.html": {
+    "279": {
+      "label": "name",
+      "text": "Royal Ivey  #7  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-4"
+    },
+    "313": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0399.html": {
+    "285": {
+      "label": "name",
+      "text": "Nenad Krstic  #12  C"
+    },
+    "251": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "315": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "319": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0400.html": {
+    "283": {
+      "label": "name",
+      "text": "Eric Maynor  #6  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "317": {
+      "label": "weight",
+      "text": "175 lbs."
+    }
+  },
+  "espn-0401.html": {
+    "283": {
+      "label": "name",
+      "text": "Byron Mullens  #23  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "317": {
+      "label": "weight",
+      "text": "275 lbs."
+    }
+  },
+  "espn-0402.html": {
+    "279": {
+      "label": "name",
+      "text": "Morris Peterson  #42  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "313": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0403.html": {
+    "283": {
+      "label": "name",
+      "text": "Thabo Sefolosha  #2  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-7"
+    },
+    "317": {
+      "label": "weight",
+      "text": "215 lbs."
+    }
+  },
+  "espn-0404.html": {
+    "284": {
+      "label": "name",
+      "text": "Russell Westbrook  #0  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "318": {
+      "label": "weight",
+      "text": "187 lbs."
+    }
+  },
+  "espn-0405.html": {
+    "284": {
+      "label": "name",
+      "text": "D.J. White  #3  PF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "251 lbs."
+    }
+  },
+  "espn-0406.html": {
+    "283": {
+      "label": "name",
+      "text": "LaMarcus Aldridge  #12  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "317": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0407.html": {
+    "284": {
+      "label": "name",
+      "text": "Luke Babbitt  #11  SF"
+    },
+    "250": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "318": {
+      "label": "weight",
+      "text": "225 lbs."
+    }
+  },
+  "espn-0408.html": {
+    "279": {
+      "label": "name",
+      "text": "Nicolas Batum  #88  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "313": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0409.html": {
+    "279": {
+      "label": "name",
+      "text": "Marcus Camby  #23  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0410.html": {
+    "283": {
+      "label": "name",
+      "text": "Dante Cunningham  #33  F"
+    },
+    "249": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "317": {
+      "label": "weight",
+      "text": "230 lbs."
+    }
+  },
+  "espn-0411.html": {
+    "279": {
+      "label": "name",
+      "text": "Rudy Fernandez  #5  SG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "313": {
+      "label": "weight",
+      "text": "185 lbs."
+    }
+  },
+  "espn-0412.html": {
+    "279": {
+      "label": "name",
+      "text": "Armon Johnson  #1  G"
+    },
+    "245": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "313": {
+      "label": "weight",
+      "text": "195 lbs."
+    }
+  },
+  "espn-0413.html": {
+    "279": {
+      "label": "name",
+      "text": "Sean Marks  #4  PF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "313": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0414.html": {
+    "284": {
+      "label": "name",
+      "text": "Wesley Matthews  #2  G"
+    },
+    "250": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "318": {
+      "label": "weight",
+      "text": "220 lbs."
+    }
+  },
+  "espn-0415.html": {
+    "284": {
+      "label": "name",
+      "text": "Andre Miller  #24  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "318": {
+      "label": "weight",
+      "text": "200 lbs."
+    }
+  },
+  "espn-0416.html": {
+    "284": {
+      "label": "name",
+      "text": "Patrick Mills  #8  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-0"
+    },
+    "318": {
+      "label": "weight",
+      "text": "185 lbs."
+    }
+  },
+  "espn-0417.html": {
+    "279": {
+      "label": "name",
+      "text": "Greg Oden  #52  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "309": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "313": {
+      "label": "weight",
+      "text": "285 lbs."
+    }
+  },
+  "espn-0418.html": {
+    "286": {
+      "label": "name",
+      "text": "Joel Przybilla  #10  C"
+    },
+    "252": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "316": {
+      "label": "height",
+      "text": "7-1"
+    },
+    "320": {
+      "label": "weight",
+      "text": "245 lbs."
+    }
+  },
+  "espn-0419.html": {
+    "282": {
+      "label": "name",
+      "text": "Brandon Roy  #7  SG"
+    },
+    "248": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "312": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "316": {
+      "label": "weight",
+      "text": "211 lbs."
+    }
+  },
+  "espn-0420.html": {
+    "283": {
+      "label": "name",
+      "text": "Elliot Williams  #9  G"
+    },
+    "249": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "302": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "306": {
+      "label": "weight",
+      "text": "180 lbs."
+    }
+  },
+  "espn-0421.html": {
+    "283": {
+      "label": "name",
+      "text": "Raja Bell  #19  SG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-5"
+    },
+    "317": {
+      "label": "weight",
+      "text": "206 lbs."
+    }
+  },
+  "espn-0422.html": {
+    "283": {
+      "label": "name",
+      "text": "Francisco Elson  #16  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-0"
+    },
+    "317": {
+      "label": "weight",
+      "text": "240 lbs."
+    }
+  },
+  "espn-0423.html": {
+    "283": {
+      "label": "name",
+      "text": "Jeremy Evans  #40  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "317": {
+      "label": "weight",
+      "text": "196 lbs."
+    }
+  },
+  "espn-0424.html": {
+    "283": {
+      "label": "name",
+      "text": "Kyrylo Fesenko  #44  C"
+    },
+    "249": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "313": {
+      "label": "height",
+      "text": "7-1"
+    },
+    "317": {
+      "label": "weight",
+      "text": "280 lbs."
+    }
+  },
+  "espn-0425.html": {
+    "283": {
+      "label": "name",
+      "text": "Gordon Hayward  #20  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "317": {
+      "label": "weight",
+      "text": "207 lbs."
+    }
+  },
+  "espn-0426.html": {
+    "284": {
+      "label": "name",
+      "text": "Al Jefferson  #25  C"
+    },
+    "250": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-10"
+    },
+    "318": {
+      "label": "weight",
+      "text": "280 lbs."
+    }
+  },
+  "espn-0427.html": {
+    "279": {
+      "label": "name",
+      "text": "Andrei Kirilenko  #47  SF"
+    },
+    "245": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-9"
+    },
+    "313": {
+      "label": "weight",
+      "text": "235 lbs."
+    }
+  },
+  "espn-0428.html": {
+    "283": {
+      "label": "name",
+      "text": "C.J. Miles  #34  SF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-6"
+    },
+    "317": {
+      "label": "weight",
+      "text": "232 lbs."
+    }
+  },
+  "espn-0429.html": {
+    "283": {
+      "label": "name",
+      "text": "Paul Millsap  #24  PF"
+    },
+    "249": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-8"
+    },
+    "317": {
+      "label": "weight",
+      "text": "250 lbs."
+    }
+  },
+  "espn-0430.html": {
+    "279": {
+      "label": "name",
+      "text": "Mehmet Okur  #13  C"
+    },
+    "245": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-11"
+    },
+    "313": {
+      "label": "weight",
+      "text": "265 lbs."
+    }
+  },
+  "espn-0431.html": {
+    "283": {
+      "label": "name",
+      "text": "Ronnie Price  #17  PG"
+    },
+    "249": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "313": {
+      "label": "height",
+      "text": "6-2"
+    },
+    "317": {
+      "label": "weight",
+      "text": "187 lbs."
+    }
+  },
+  "espn-0432.html": {
+    "279": {
+      "label": "name",
+      "text": "Earl Watson  #11  PG"
+    },
+    "245": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "309": {
+      "label": "height",
+      "text": "6-1"
+    },
+    "313": {
+      "label": "weight",
+      "text": "195 lbs."
+    }
+  },
+  "espn-0433.html": {
+    "284": {
+      "label": "name",
+      "text": "Deron Williams  #8  PG"
+    },
+    "250": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "314": {
+      "label": "height",
+      "text": "6-3"
+    },
+    "318": {
+      "label": "weight",
+      "text": "209 lbs."
+    }
+  }
+}

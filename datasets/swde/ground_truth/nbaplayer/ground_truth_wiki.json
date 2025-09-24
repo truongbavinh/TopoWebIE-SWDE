@@ -1,0 +1,7562 @@
+{
+  "wiki-0000.html": {
+    "41": {
+      "label": "name",
+      "text": "Ray Allen"
+    },
+    "66": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "95_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "99_weight": {
+      "label": "weight",
+      "text": "205 lb (93 kg)"
+    }
+  },
+  "wiki-0001.html": {
+    "43": {
+      "label": "name",
+      "text": "Avery Bradley"
+    },
+    "54": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "180 lb (82 kg)"
+    }
+  },
+  "wiki-0002.html": {
+    "43": {
+      "label": "name",
+      "text": "Marquis Daniels"
+    },
+    "73": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "109_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "113_weight": {
+      "label": "weight",
+      "text": "200 lb (91 kg)"
+    }
+  },
+  "wiki-0003.html": {
+    "43": {
+      "label": "name",
+      "text": "Glen Davis (basketball)"
+    },
+    "58": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "289 lb (131 kg)"
+    }
+  },
+  "wiki-0004.html": {
+    "43": {
+      "label": "name",
+      "text": "Semih Erden"
+    },
+    "54": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "80_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "84_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0005.html": {
+    "43": {
+      "label": "name",
+      "text": "Kevin Garnett"
+    },
+    "60": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "253 lb (115 kg)"
+    }
+  },
+  "wiki-0006.html": {
+    "43": {
+      "label": "name",
+      "text": "Luke Harangody"
+    },
+    "58": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "251 lb (114 kg)"
+    }
+  },
+  "wiki-0007.html": {
+    "43": {
+      "label": "name",
+      "text": "Jermaine O'Neal"
+    },
+    "60": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "255 lb (116 kg)"
+    }
+  },
+  "wiki-0008.html": {
+    "41": {
+      "label": "name",
+      "text": "Shaquille O'Neal"
+    },
+    "87": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "117_height": {
+      "label": "height",
+      "text": "7 ft 1 in (2.16 m)"
+    },
+    "121_weight": {
+      "label": "weight",
+      "text": "325 lb (147 kg)"
+    }
+  },
+  "wiki-0009.html": {
+    "43": {
+      "label": "name",
+      "text": "Kendrick Perkins"
+    },
+    "71": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "102_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "106_weight": {
+      "label": "weight",
+      "text": "280 lb (127 kg)"
+    }
+  },
+  "wiki-0010.html": {
+    "41": {
+      "label": "name",
+      "text": "Paul Pierce"
+    },
+    "63": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "95_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "99_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0011.html": {
+    "43": {
+      "label": "name",
+      "text": "Nate Robinson"
+    },
+    "62": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "5 ft 9 in (1.75 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "180 lb (82 kg)"
+    }
+  },
+  "wiki-0012.html": {
+    "41": {
+      "label": "name",
+      "text": "Rajon Rondo"
+    },
+    "61": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "98_height": {
+      "label": "height",
+      "text": "6 ft 1 in (1.85 m)"
+    },
+    "102_weight": {
+      "label": "weight",
+      "text": "171 lb (78 kg)"
+    }
+  },
+  "wiki-0013.html": {
+    "43": {
+      "label": "name",
+      "text": "Von Wafer"
+    },
+    "54": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "209 lb (95 kg)"
+    }
+  },
+  "wiki-0014.html": {
+    "41": {
+      "label": "name",
+      "text": "Delonte West"
+    },
+    "61": {
+      "label": "team",
+      "text": "Boston Celtics"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "180 lb (82 kg)"
+    }
+  },
+  "wiki-0015.html": {
+    "43": {
+      "label": "name",
+      "text": "Jordan Farmar"
+    },
+    "58": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "180 lb (82 kg)"
+    }
+  },
+  "wiki-0016.html": {
+    "43": {
+      "label": "name",
+      "text": "Derrick Favors"
+    },
+    "58": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "246 lb (112 kg)"
+    }
+  },
+  "wiki-0017.html": {
+    "43": {
+      "label": "name",
+      "text": "Stephen Graham (basketball)"
+    },
+    "54": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0018.html": {
+    "43": {
+      "label": "name",
+      "text": "Devin Harris"
+    },
+    "76": {
+      "label": "team",
+      "text": "[ 1 ]"
+    },
+    "110_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "114_weight": {
+      "label": "weight",
+      "text": "190 lb (86 kg)"
+    }
+  },
+  "wiki-0019.html": {
+    "43": {
+      "label": "name",
+      "text": "Kris Humphries"
+    },
+    "58": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0020.html": {
+    "43": {
+      "label": "name",
+      "text": "Damion James"
+    },
+    "60": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "230 lb (104 kg)"
+    }
+  },
+  "wiki-0021.html": {
+    "43": {
+      "label": "name",
+      "text": "Brook Lopez"
+    },
+    "60": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "265 lb (120 kg)"
+    }
+  },
+  "wiki-0022.html": {
+    "43": {
+      "label": "name",
+      "text": "Anthony Morrow"
+    },
+    "75": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "110_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "114_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0023.html": {
+    "43": {
+      "label": "name",
+      "text": "Troy Murphy"
+    },
+    "58": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "245 lb (111 kg)"
+    }
+  },
+  "wiki-0024.html": {
+    "43": {
+      "label": "name",
+      "text": "Travis Outlaw"
+    },
+    "58": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "207 lb (94 kg)"
+    }
+  },
+  "wiki-0025.html": {
+    "43": {
+      "label": "name",
+      "text": "Johan Petro"
+    },
+    "58": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "247 lb (112 kg)"
+    }
+  },
+  "wiki-0026.html": {
+    "43": {
+      "label": "name",
+      "text": "Quinton Ross"
+    },
+    "58": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "193 lb (88 kg)"
+    }
+  },
+  "wiki-0027.html": {
+    "43": {
+      "label": "name",
+      "text": "Joe Smith (basketball)"
+    },
+    "60": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0028.html": {
+    "43": {
+      "label": "name",
+      "text": "Terrence Williams"
+    },
+    "58": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0029.html": {
+    "43": {
+      "label": "name",
+      "text": "Kelenna Azubuike"
+    },
+    "58": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0030.html": {
+    "43": {
+      "label": "name",
+      "text": "Wilson Chandler"
+    },
+    "60": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0031.html": {
+    "43": {
+      "label": "name",
+      "text": "Eddy Curry"
+    },
+    "58": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "295 lb (134 kg)"
+    }
+  },
+  "wiki-0032.html": {
+    "43": {
+      "label": "name",
+      "text": "Toney Douglas"
+    },
+    "54": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "185 lb (84 kg)"
+    }
+  },
+  "wiki-0033.html": {
+    "43": {
+      "label": "name",
+      "text": "Raymond Felton"
+    },
+    "58": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 1 in (1.85 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "198 lb (90 kg)"
+    }
+  },
+  "wiki-0034.html": {
+    "43": {
+      "label": "name",
+      "text": "Landry Fields"
+    },
+    "60": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0035.html": {
+    "43": {
+      "label": "name",
+      "text": "Danilo Gallinari"
+    },
+    "60": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0036.html": {
+    "43": {
+      "label": "name",
+      "text": "Timofey Mozgov"
+    },
+    "60": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "7 ft 1 in (2.16 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "270 lb (122 kg)"
+    }
+  },
+  "wiki-0037.html": {
+    "43": {
+      "label": "name",
+      "text": "Anthony Randolph"
+    },
+    "58": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0038.html": {
+    "43": {
+      "label": "name",
+      "text": "Andy Rautins"
+    },
+    "60": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "205 lb (93 kg)"
+    }
+  },
+  "wiki-0039.html": {
+    "43": {
+      "label": "name",
+      "text": "Amar'e Stoudemire"
+    },
+    "60": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "249 lb (113 kg)"
+    }
+  },
+  "wiki-0040.html": {
+    "43": {
+      "label": "name",
+      "text": "Ronny Turiaf"
+    },
+    "58": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0041.html": {
+    "43": {
+      "label": "name",
+      "text": "Bill Walker (basketball)"
+    },
+    "54": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0042.html": {
+    "43": {
+      "label": "name",
+      "text": "Shawne Williams"
+    },
+    "60": {
+      "label": "team",
+      "text": "New York Knicks"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0043.html": {
+    "43": {
+      "label": "name",
+      "text": "Tony Battie"
+    },
+    "60": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0044.html": {
+    "43": {
+      "label": "name",
+      "text": "Elton Brand"
+    },
+    "60": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "254 lb (115 kg)"
+    }
+  },
+  "wiki-0045.html": {
+    "43": {
+      "label": "name",
+      "text": "Spencer Hawes"
+    },
+    "54": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "7 ft 1 in (2.16 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "245 lb (111 kg)"
+    }
+  },
+  "wiki-0046.html": {
+    "43": {
+      "label": "name",
+      "text": "Jrue Holiday"
+    },
+    "58": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "180 lb (82 kg)"
+    }
+  },
+  "wiki-0047.html": {
+    "43": {
+      "label": "name",
+      "text": "Andre Iguodala"
+    },
+    "60": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "207 lb (94 kg)"
+    }
+  },
+  "wiki-0048.html": {
+    "43": {
+      "label": "name",
+      "text": "Jason Kapono"
+    },
+    "58": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0049.html": {
+    "43": {
+      "label": "name",
+      "text": "Jodie Meeks"
+    },
+    "58": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "208 lb (94 kg)"
+    }
+  },
+  "wiki-0050.html": {
+    "43": {
+      "label": "name",
+      "text": "Andrés Nocioni"
+    },
+    "58": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0051.html": {
+    "43": {
+      "label": "name",
+      "text": "Darius Songaila"
+    },
+    "58": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "248 lb (112 kg)"
+    }
+  },
+  "wiki-0052.html": {
+    "43": {
+      "label": "name",
+      "text": "Marreese Speights"
+    },
+    "60": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0053.html": {
+    "43": {
+      "label": "name",
+      "text": "Evan Turner"
+    },
+    "60": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0054.html": {
+    "43": {
+      "label": "name",
+      "text": "Louis Williams"
+    },
+    "57": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "175 lb (79 kg)"
+    }
+  },
+  "wiki-0055.html": {
+    "43": {
+      "label": "name",
+      "text": "Thaddeus Young"
+    },
+    "58": {
+      "label": "team",
+      "text": "Philadelphia 76ers"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0056.html": {
+    "41": {
+      "label": "name",
+      "text": "Leandro Barbosa"
+    },
+    "73": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "99_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "103_weight": {
+      "label": "weight",
+      "text": "202 lb (92 kg)"
+    }
+  },
+  "wiki-0057.html": {
+    "43": {
+      "label": "name",
+      "text": "Andrea Bargnani"
+    },
+    "60": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0058.html": {
+    "43": {
+      "label": "name",
+      "text": "Jerryd Bayless"
+    },
+    "58": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "200 lb (91 kg)"
+    }
+  },
+  "wiki-0059.html": {
+    "43": {
+      "label": "name",
+      "text": "José Calderón (basketball)"
+    },
+    "58": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0060.html": {
+    "43": {
+      "label": "name",
+      "text": "Ed Davis (basketball)"
+    },
+    "0": {
+      "label": "team",
+      "text": ""
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0061.html": {
+    "43": {
+      "label": "name",
+      "text": "DeMar DeRozan"
+    },
+    "60": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0062.html": {
+    "43": {
+      "label": "name",
+      "text": "Joey Dorsey"
+    },
+    "54": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "268 lb (122 kg)"
+    }
+  },
+  "wiki-0063.html": {
+    "43": {
+      "label": "name",
+      "text": "Reggie Evans"
+    },
+    "60": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "245 lb (111 kg)"
+    }
+  },
+  "wiki-0064.html": {
+    "43": {
+      "label": "name",
+      "text": "Amir Johnson"
+    },
+    "60": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0065.html": {
+    "43": {
+      "label": "name",
+      "text": "Linas Kleiza"
+    },
+    "58": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "245 lb (111 kg)"
+    }
+  },
+  "wiki-0066.html": {
+    "44": {
+      "label": "name",
+      "text": "Peja Stojaković"
+    },
+    "56": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "83_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "87_weight": {
+      "label": "weight",
+      "text": "229 lb (104 kg)"
+    }
+  },
+  "wiki-0067.html": {
+    "43": {
+      "label": "name",
+      "text": "Sonny Weems"
+    },
+    "54": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "203 lb (92 kg)"
+    }
+  },
+  "wiki-0068.html": {
+    "43": {
+      "label": "name",
+      "text": "Julian Wright"
+    },
+    "60": {
+      "label": "team",
+      "text": "Toronto Raptors"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0069.html": {
+    "43": {
+      "label": "name",
+      "text": "Derrick Rose"
+    },
+    "58": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "190 lb (86 kg)"
+    }
+  },
+  "wiki-0070.html": {
+    "43": {
+      "label": "name",
+      "text": "Ömer Aşık"
+    },
+    "58": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "255 lb (116 kg)"
+    }
+  },
+  "wiki-0071.html": {
+    "43": {
+      "label": "name",
+      "text": "Carlos Boozer"
+    },
+    "60": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "266 lb (121 kg)"
+    }
+  },
+  "wiki-0072.html": {
+    "43": {
+      "label": "name",
+      "text": "Keith Bogans"
+    },
+    "58": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "83_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "87_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0073.html": {
+    "43": {
+      "label": "name",
+      "text": "Luol Deng"
+    },
+    "58": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0074.html": {
+    "43": {
+      "label": "name",
+      "text": "Ronnie Brewer"
+    },
+    "61": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "227 lb (103 kg)"
+    }
+  },
+  "wiki-0075.html": {
+    "43": {
+      "label": "name",
+      "text": "Joakim Noah"
+    },
+    "58": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "94_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "98_weight": {
+      "label": "weight",
+      "text": "232 lb (105 kg)"
+    }
+  },
+  "wiki-0076.html": {
+    "43": {
+      "label": "name",
+      "text": "John Lucas III"
+    },
+    "54": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "79_height": {
+      "label": "height",
+      "text": "6 ft 0 in (1.83 m)"
+    },
+    "83_weight": {
+      "label": "weight",
+      "text": "180 lb (82 kg)"
+    }
+  },
+  "wiki-0077.html": {
+    "43": {
+      "label": "name",
+      "text": "James Johnson (basketball)"
+    },
+    "58": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "245 lb (111 kg)"
+    }
+  },
+  "wiki-0078.html": {
+    "43": {
+      "label": "name",
+      "text": "Taj Gibson"
+    },
+    "58": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0079.html": {
+    "43": {
+      "label": "name",
+      "text": "Brian Scalabrine"
+    },
+    "58": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0080.html": {
+    "43": {
+      "label": "name",
+      "text": "Kyle Korver"
+    },
+    "61": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "211 lb (96 kg)"
+    }
+  },
+  "wiki-0081.html": {
+    "43": {
+      "label": "name",
+      "text": "C. J. Watson"
+    },
+    "58": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "175 lb (79 kg)"
+    }
+  },
+  "wiki-0082.html": {
+    "43": {
+      "label": "name",
+      "text": "Kurt Thomas (basketball)"
+    },
+    "58": {
+      "label": "team",
+      "text": "Chicago Bulls"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0083.html": {
+    "43": {
+      "label": "name",
+      "text": "Daniel Gibson"
+    },
+    "60": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "200 lb (91 kg)"
+    }
+  },
+  "wiki-0084.html": {
+    "43": {
+      "label": "name",
+      "text": "Joey Graham"
+    },
+    "54": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "79_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "83_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0085.html": {
+    "43": {
+      "label": "name",
+      "text": "Manny Harris"
+    },
+    "64": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "192 lb (87 kg)"
+    }
+  },
+  "wiki-0086.html": {
+    "43": {
+      "label": "name",
+      "text": "J. J. Hickson"
+    },
+    "58": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "242 lb (110 kg)"
+    }
+  },
+  "wiki-0087.html": {
+    "43": {
+      "label": "name",
+      "text": "Ryan Hollins"
+    },
+    "58": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "230 lb (104 kg)"
+    }
+  },
+  "wiki-0088.html": {
+    "43": {
+      "label": "name",
+      "text": "Antawn Jamison"
+    },
+    "60": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0089.html": {
+    "43": {
+      "label": "name",
+      "text": "Jamario Moon"
+    },
+    "60": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "200 lb (91 kg)"
+    }
+  },
+  "wiki-0090.html": {
+    "43": {
+      "label": "name",
+      "text": "Anthony Parker"
+    },
+    "67": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "96_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "100_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0091.html": {
+    "43": {
+      "label": "name",
+      "text": "Samardo Samuels"
+    },
+    "54": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "265 lb (120 kg)"
+    }
+  },
+  "wiki-0092.html": {
+    "43": {
+      "label": "name",
+      "text": "Ramon Sessions"
+    },
+    "58": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "190 lb (86 kg)"
+    }
+  },
+  "wiki-0093.html": {
+    "43": {
+      "label": "name",
+      "text": "Anderson Varejão"
+    },
+    "58": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "260 lb (118 kg)"
+    }
+  },
+  "wiki-0094.html": {
+    "43": {
+      "label": "name",
+      "text": "Jawad Williams"
+    },
+    "58": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "218 lb (99 kg)"
+    }
+  },
+  "wiki-0095.html": {
+    "43": {
+      "label": "name",
+      "text": "Mo Williams"
+    },
+    "62": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 1 in (1.85 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "190 lb (86 kg)"
+    }
+  },
+  "wiki-0096.html": {
+    "43": {
+      "label": "name",
+      "text": "Will Bynum"
+    },
+    "61": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 0 in (1.83 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "185 lb (84 kg)"
+    }
+  },
+  "wiki-0097.html": {
+    "43": {
+      "label": "name",
+      "text": "Austin Daye"
+    },
+    "58": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "200 lb (91 kg)"
+    }
+  },
+  "wiki-0098.html": {
+    "43": {
+      "label": "name",
+      "text": "Ben Gordon"
+    },
+    "62": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "200 lb (91 kg)"
+    }
+  },
+  "wiki-0099.html": {
+    "43": {
+      "label": "name",
+      "text": "Richard Hamilton (basketball)"
+    },
+    "60": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "193 lb (88 kg)"
+    }
+  },
+  "wiki-0100.html": {
+    "43": {
+      "label": "name",
+      "text": "Jonas Jerebko"
+    },
+    "58": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "232 lb (105 kg)"
+    }
+  },
+  "wiki-0101.html": {
+    "43": {
+      "label": "name",
+      "text": "Jason Maxiell"
+    },
+    "60": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "260 lb (118 kg)"
+    }
+  },
+  "wiki-0102.html": {
+    "43": {
+      "label": "name",
+      "text": "Tracy McGrady"
+    },
+    "60": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "98_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "102_weight": {
+      "label": "weight",
+      "text": "223 lb (101 kg)"
+    }
+  },
+  "wiki-0103.html": {
+    "43": {
+      "label": "name",
+      "text": "Greg Monroe"
+    },
+    "54": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0104.html": {
+    "43": {
+      "label": "name",
+      "text": "Tayshaun Prince"
+    },
+    "58": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0105.html": {
+    "43": {
+      "label": "name",
+      "text": "Rodney Stuckey"
+    },
+    "60": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "205 lb (93 kg)"
+    }
+  },
+  "wiki-0106.html": {
+    "43": {
+      "label": "name",
+      "text": "DaJuan Summers"
+    },
+    "86": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "120_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "124_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0107.html": {
+    "43": {
+      "label": "name",
+      "text": "Charlie Villanueva"
+    },
+    "58": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0108.html": {
+    "43": {
+      "label": "name",
+      "text": "Ben Wallace"
+    },
+    "63": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0109.html": {
+    "43": {
+      "label": "name",
+      "text": "Terrico White"
+    },
+    "54": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "83_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "87_weight": {
+      "label": "weight",
+      "text": "203 lb (92 kg)"
+    }
+  },
+  "wiki-0110.html": {
+    "43": {
+      "label": "name",
+      "text": "Chris Wilcox"
+    },
+    "58": {
+      "label": "team",
+      "text": "Detroit Pistons"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0111.html": {
+    "43": {
+      "label": "name",
+      "text": "Darren Collison"
+    },
+    "60": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 0 in (1.83 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "160 lb (73 kg)"
+    }
+  },
+  "wiki-0112.html": {
+    "43": {
+      "label": "name",
+      "text": "T. J. Ford"
+    },
+    "58": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 0 in (1.83 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "165 lb (75 kg)"
+    }
+  },
+  "wiki-0113.html": {
+    "43": {
+      "label": "name",
+      "text": "Jeff Foster"
+    },
+    "54": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "81_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "85_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0114.html": {
+    "43": {
+      "label": "name",
+      "text": "Paul George (basketball)"
+    },
+    "54": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0115.html": {
+    "43": {
+      "label": "name",
+      "text": "Danny Granger"
+    },
+    "60": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "228 lb (103 kg)"
+    }
+  },
+  "wiki-0116.html": {
+    "43": {
+      "label": "name",
+      "text": "Tyler Hansbrough"
+    },
+    "60": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0117.html": {
+    "43": {
+      "label": "name",
+      "text": "Roy Hibbert"
+    },
+    "58": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "7 ft 2 in (2.18 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "278 lb (126 kg)"
+    }
+  },
+  "wiki-0118.html": {
+    "43": {
+      "label": "name",
+      "text": "Dahntay Jones"
+    },
+    "58": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0119.html": {
+    "43": {
+      "label": "name",
+      "text": "Solomon Jones (basketball)"
+    },
+    "62": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "245 lb (111 kg)"
+    }
+  },
+  "wiki-0120.html": {
+    "43": {
+      "label": "name",
+      "text": "Josh McRoberts"
+    },
+    "58": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0121.html": {
+    "43": {
+      "label": "name",
+      "text": "James Posey"
+    },
+    "58": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "217 lb (98 kg)"
+    }
+  },
+  "wiki-0122.html": {
+    "43": {
+      "label": "name",
+      "text": "A. J. Price"
+    },
+    "58": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "181 lb (82 kg)"
+    }
+  },
+  "wiki-0123.html": {
+    "43": {
+      "label": "name",
+      "text": "Brandon Rush"
+    },
+    "58": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0124.html": {
+    "43": {
+      "label": "name",
+      "text": "Lance Stephenson"
+    },
+    "58": {
+      "label": "team",
+      "text": "Indiana Pacers"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0125.html": {
+    "43": {
+      "label": "name",
+      "text": "Andrew Bogut"
+    },
+    "60": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "260 lb (118 kg)"
+    }
+  },
+  "wiki-0126.html": {
+    "43": {
+      "label": "name",
+      "text": "Earl Boykins"
+    },
+    "58": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "5 ft 5 in (1.65 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "133 lb (60 kg)"
+    }
+  },
+  "wiki-0127.html": {
+    "43": {
+      "label": "name",
+      "text": "Jon Brockman"
+    },
+    "54": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "255 lb (116 kg)"
+    }
+  },
+  "wiki-0128.html": {
+    "43": {
+      "label": "name",
+      "text": "Carlos Delfino"
+    },
+    "54": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "230 lb (104 kg)"
+    }
+  },
+  "wiki-0129.html": {
+    "43": {
+      "label": "name",
+      "text": "Keyon Dooling"
+    },
+    "54": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "195 lb (88 kg)"
+    }
+  },
+  "wiki-0130.html": {
+    "43": {
+      "label": "name",
+      "text": "Chris Douglas-Roberts"
+    },
+    "60": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0131.html": {
+    "43": {
+      "label": "name",
+      "text": "Drew Gooden"
+    },
+    "58": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0132.html": {
+    "43": {
+      "label": "name",
+      "text": "Ersan İlyasova"
+    },
+    "61": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "82_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "86_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0133.html": {
+    "43": {
+      "label": "name",
+      "text": "Brandon Jennings"
+    },
+    "60": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "95_height": {
+      "label": "height",
+      "text": "6 ft 1 in (1.85 m)"
+    },
+    "99_weight": {
+      "label": "weight",
+      "text": "169 lb (77 kg)"
+    }
+  },
+  "wiki-0134.html": {
+    "43": {
+      "label": "name",
+      "text": "Corey Maggette"
+    },
+    "88": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "119_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "123_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0135.html": {
+    "43": {
+      "label": "name",
+      "text": "Luc Mbah a Moute"
+    },
+    "58": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "230 lb (104 kg)"
+    }
+  },
+  "wiki-0136.html": {
+    "43": {
+      "label": "name",
+      "text": "Michael Redd"
+    },
+    "60": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0137.html": {
+    "43": {
+      "label": "name",
+      "text": "John Salmons"
+    },
+    "60": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "207 lb (94 kg)"
+    }
+  },
+  "wiki-0138.html": {
+    "43": {
+      "label": "name",
+      "text": "Larry Sanders (basketball)"
+    },
+    "54": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0139.html": {
+    "43": {
+      "label": "name",
+      "text": "Brian Skinner"
+    },
+    "58": {
+      "label": "team",
+      "text": "Milwaukee Bucks"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "255 lb (116 kg)"
+    }
+  },
+  "wiki-0140.html": {
+    "43": {
+      "label": "name",
+      "text": "Mike Bibby"
+    },
+    "60": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "195 lb (88 kg)"
+    }
+  },
+  "wiki-0141.html": {
+    "43": {
+      "label": "name",
+      "text": "Jason Collins"
+    },
+    "60": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "255 lb (116 kg)"
+    }
+  },
+  "wiki-0142.html": {
+    "43": {
+      "label": "name",
+      "text": "Jamal Crawford"
+    },
+    "60": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "200 lb (91 kg)"
+    }
+  },
+  "wiki-0143.html": {
+    "43": {
+      "label": "name",
+      "text": "Jordan Crawford"
+    },
+    "80": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "113_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "117_weight": {
+      "label": "weight",
+      "text": "195 lb (88 kg)"
+    }
+  },
+  "wiki-0144.html": {
+    "43": {
+      "label": "name",
+      "text": "Al Horford"
+    },
+    "60": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "245 lb (111 kg)"
+    }
+  },
+  "wiki-0145.html": {
+    "46": {
+      "label": "name",
+      "text": "Joe Johnson (basketball)"
+    },
+    "74": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "103_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "107_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0146.html": {
+    "43": {
+      "label": "name",
+      "text": "Zaza Pachulia"
+    },
+    "61": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "280 lb (127 kg)"
+    }
+  },
+  "wiki-0147.html": {
+    "43": {
+      "label": "name",
+      "text": "Josh Powell"
+    },
+    "58": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0148.html": {
+    "43": {
+      "label": "name",
+      "text": "Josh Smith"
+    },
+    "62": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "98_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "102_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0149.html": {
+    "43": {
+      "label": "name",
+      "text": "Pape Sy"
+    },
+    "54": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "81_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "85_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0150.html": {
+    "43": {
+      "label": "name",
+      "text": "Jeff Teague (basketball)"
+    },
+    "54": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "180 lb (82 kg)"
+    }
+  },
+  "wiki-0151.html": {
+    "43": {
+      "label": "name",
+      "text": "Etan Thomas"
+    },
+    "58": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "260 lb (118 kg)"
+    }
+  },
+  "wiki-0152.html": {
+    "43": {
+      "label": "name",
+      "text": "Marvin Williams"
+    },
+    "62": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0153.html": {
+    "43": {
+      "label": "name",
+      "text": "Damien Wilkins"
+    },
+    "58": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0154.html": {
+    "43": {
+      "label": "name",
+      "text": "D. J. Augustin"
+    },
+    "54": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 0 in (1.83 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "180 lb (82 kg)"
+    }
+  },
+  "wiki-0155.html": {
+    "43": {
+      "label": "name",
+      "text": "Derrick Brown (basketball)"
+    },
+    "54": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "227 lb (103 kg)"
+    }
+  },
+  "wiki-0156.html": {
+    "43": {
+      "label": "name",
+      "text": "Kwame Brown"
+    },
+    "60": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "94_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "98_weight": {
+      "label": "weight",
+      "text": "270 lb (122 kg)"
+    }
+  },
+  "wiki-0157.html": {
+    "43": {
+      "label": "name",
+      "text": "Matt Carroll (basketball)"
+    },
+    "56": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "212 lb (96 kg)"
+    }
+  },
+  "wiki-0158.html": {
+    "43": {
+      "label": "name",
+      "text": "Sherron Collins"
+    },
+    "58": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "5 ft 11 in (1.80 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0159.html": {
+    "41": {
+      "label": "name",
+      "text": "Boris Diaw"
+    },
+    "56": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "82_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "86_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0160.html": {
+    "43": {
+      "label": "name",
+      "text": "DeSagana Diop"
+    },
+    "69": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "101_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "105_weight": {
+      "label": "weight",
+      "text": "280 lb (127 kg)"
+    }
+  },
+  "wiki-0161.html": {
+    "43": {
+      "label": "name",
+      "text": "Stephen Jackson"
+    },
+    "62": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "99_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "103_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0162.html": {
+    "43": {
+      "label": "name",
+      "text": "Shaun Livingston"
+    },
+    "58": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "185 lb (84 kg)"
+    }
+  },
+  "wiki-0163.html": {
+    "43": {
+      "label": "name",
+      "text": "Dominic McGuire"
+    },
+    "58": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0164.html": {
+    "43": {
+      "label": "name",
+      "text": "Nazr Mohammed"
+    },
+    "54": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "82_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "86_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0165.html": {
+    "43": {
+      "label": "name",
+      "text": "Eduardo Nájera"
+    },
+    "71": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "104_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "108_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0166.html": {
+    "43": {
+      "label": "name",
+      "text": "Tyrus Thomas"
+    },
+    "76": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "108_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "112_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0167.html": {
+    "43": {
+      "label": "name",
+      "text": "Gerald Wallace"
+    },
+    "62": {
+      "label": "team",
+      "text": "Charlotte Bobcats"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0168.html": {
+    "43": {
+      "label": "name",
+      "text": "Joel Anthony"
+    },
+    "58": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "260 lb (118 kg)"
+    }
+  },
+  "wiki-0169.html": {
+    "43": {
+      "label": "name",
+      "text": "Carlos Arroyo"
+    },
+    "62": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "202 lb (92 kg)"
+    }
+  },
+  "wiki-0170.html": {
+    "41": {
+      "label": "name",
+      "text": "Chris Bosh"
+    },
+    "63": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "94_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "98_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg) [a]"
+    }
+  },
+  "wiki-0171.html": {
+    "43": {
+      "label": "name",
+      "text": "Mario Chalmers"
+    },
+    "60": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 1 in (1.85 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "195 lb (88 kg)"
+    }
+  },
+  "wiki-0172.html": {
+    "43": {
+      "label": "name",
+      "text": "Erick Dampier"
+    },
+    "58": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "265 lb (120 kg)"
+    }
+  },
+  "wiki-0173.html": {
+    "43": {
+      "label": "name",
+      "text": "Udonis Haslem"
+    },
+    "58": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0174.html": {
+    "43": {
+      "label": "name",
+      "text": "Eddie House"
+    },
+    "58": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 1 in (1.85 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "175 lb (79 kg)"
+    }
+  },
+  "wiki-0175.html": {
+    "43": {
+      "label": "name",
+      "text": "Juwan Howard"
+    },
+    "58": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "253 lb (115 kg)"
+    }
+  },
+  "wiki-0176.html": {
+    "43": {
+      "label": "name",
+      "text": "Žydrūnas Ilgauskas"
+    },
+    "58": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "7 ft 3 in (2.21 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "260 lb (118 kg)"
+    }
+  },
+  "wiki-0177.html": {
+    "41": {
+      "label": "name",
+      "text": "LeBron James"
+    },
+    "61": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0178.html": {
+    "43": {
+      "label": "name",
+      "text": "James Jones (basketball player)"
+    },
+    "60": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0179.html": {
+    "43": {
+      "label": "name",
+      "text": "Jamaal Magloire"
+    },
+    "61": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "94_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "98_weight": {
+      "label": "weight",
+      "text": "265 lb (120 kg)"
+    }
+  },
+  "wiki-0180.html": {
+    "43": {
+      "label": "name",
+      "text": "Mike Miller (basketball)"
+    },
+    "63": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "218 lb (99 kg)"
+    }
+  },
+  "wiki-0181.html": {
+    "43": {
+      "label": "name",
+      "text": "Dexter Pittman"
+    },
+    "58": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "308 lb (140 kg)"
+    }
+  },
+  "wiki-0182.html": {
+    "41": {
+      "label": "name",
+      "text": "Dwyane Wade"
+    },
+    "59": {
+      "label": "team",
+      "text": "Miami Heat"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0183.html": {
+    "43": {
+      "label": "name",
+      "text": "Quentin Richardson"
+    },
+    "75": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "105_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "109_weight": {
+      "label": "weight",
+      "text": "228 lb (103 kg)"
+    }
+  },
+  "wiki-0184.html": {
+    "43": {
+      "label": "name",
+      "text": "J. J. Redick"
+    },
+    "58": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "190 lb (86 kg)"
+    }
+  },
+  "wiki-0185.html": {
+    "43": {
+      "label": "name",
+      "text": "Rashard Lewis"
+    },
+    "60": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "230 lb (104 kg)"
+    }
+  },
+  "wiki-0186.html": {
+    "41": {
+      "label": "name",
+      "text": "Dwight Howard"
+    },
+    "59": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "265 lb (120 kg)"
+    }
+  },
+  "wiki-0187.html": {
+    "43": {
+      "label": "name",
+      "text": "Marcin Gortat"
+    },
+    "58": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0188.html": {
+    "43": {
+      "label": "name",
+      "text": "Jameer Nelson"
+    },
+    "60": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 0 in (1.83 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "190 lb (86 kg)"
+    }
+  },
+  "wiki-0189.html": {
+    "43": {
+      "label": "name",
+      "text": "Vince Carter"
+    },
+    "61": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0190.html": {
+    "43": {
+      "label": "name",
+      "text": "Mickaël Piétrus"
+    },
+    "86": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "113_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "117_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0191.html": {
+    "43": {
+      "label": "name",
+      "text": "Daniel Orton"
+    },
+    "58": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "255 lb (116 kg)"
+    }
+  },
+  "wiki-0192.html": {
+    "43": {
+      "label": "name",
+      "text": "Chris Duhon"
+    },
+    "60": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 1 in (1.85 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "185 lb (84 kg)"
+    }
+  },
+  "wiki-0193.html": {
+    "43": {
+      "label": "name",
+      "text": "Brandon Bass"
+    },
+    "54": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0194.html": {
+    "43": {
+      "label": "name",
+      "text": "Ryan Anderson (basketball)"
+    },
+    "61": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0195.html": {
+    "43": {
+      "label": "name",
+      "text": "Malik Allen"
+    },
+    "54": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "255 lb (116 kg)"
+    }
+  },
+  "wiki-0196.html": {
+    "43": {
+      "label": "name",
+      "text": "Jason Williams (basketball)"
+    },
+    "58": {
+      "label": "team",
+      "text": "Orlando Magic"
+    },
+    "80_height": {
+      "label": "height",
+      "text": "6 ft 1 in (1.85 m)"
+    },
+    "84_weight": {
+      "label": "weight",
+      "text": "180 lb (82 kg)"
+    }
+  },
+  "wiki-0197.html": {
+    "43": {
+      "label": "name",
+      "text": "Gilbert Arenas"
+    },
+    "60": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0198.html": {
+    "43": {
+      "label": "name",
+      "text": "Hilton Armstrong"
+    },
+    "54": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "80_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "84_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0199.html": {
+    "43": {
+      "label": "name",
+      "text": "Andray Blatche"
+    },
+    "58": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "260 lb (118 kg)"
+    }
+  },
+  "wiki-0200.html": {
+    "43": {
+      "label": "name",
+      "text": "Trevor Booker"
+    },
+    "58": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "82_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "86_weight": {
+      "label": "weight",
+      "text": "242 lb (110 kg)"
+    }
+  },
+  "wiki-0201.html": {
+    "43": {
+      "label": "name",
+      "text": "Alonzo Gee"
+    },
+    "54": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "83_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "87_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0202.html": {
+    "43": {
+      "label": "name",
+      "text": "Kirk Hinrich"
+    },
+    "60": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "190 lb (86 kg)"
+    }
+  },
+  "wiki-0203.html": {
+    "43": {
+      "label": "name",
+      "text": "Josh Howard"
+    },
+    "62": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0204.html": {
+    "43": {
+      "label": "name",
+      "text": "Cartier Martin"
+    },
+    "54": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0205.html": {
+    "43": {
+      "label": "name",
+      "text": "JaVale McGee"
+    },
+    "58": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "252 lb (114 kg)"
+    }
+  },
+  "wiki-0206.html": {
+    "43": {
+      "label": "name",
+      "text": "Hamady N'Diaye"
+    },
+    "54": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0207.html": {
+    "43": {
+      "label": "name",
+      "text": "Kevin Seraphin"
+    },
+    "54": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "82_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "86_weight": {
+      "label": "weight",
+      "text": "264 lb (120 kg)"
+    }
+  },
+  "wiki-0208.html": {
+    "43": {
+      "label": "name",
+      "text": "Al Thornton"
+    },
+    "60": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0209.html": {
+    "41": {
+      "label": "name",
+      "text": "John Wall (basketball)"
+    },
+    "62": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "195 lb (88 kg)"
+    }
+  },
+  "wiki-0210.html": {
+    "43": {
+      "label": "name",
+      "text": "Yi Jianlian"
+    },
+    "59": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0211.html": {
+    "43": {
+      "label": "name",
+      "text": "Nick Young (basketball)"
+    },
+    "58": {
+      "label": "team",
+      "text": "Washington Wizards"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0212.html": {
+    "43": {
+      "label": "name",
+      "text": "Alexis Ajinça"
+    },
+    "58": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0213.html": {
+    "43": {
+      "label": "name",
+      "text": "José Juan Barea"
+    },
+    "58": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 0 in (1.83 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "175 lb (79 kg)"
+    }
+  },
+  "wiki-0214.html": {
+    "43": {
+      "label": "name",
+      "text": "Caron Butler"
+    },
+    "60": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "96_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "100_weight": {
+      "label": "weight",
+      "text": "228 lb (103 kg)"
+    }
+  },
+  "wiki-0215.html": {
+    "43": {
+      "label": "name",
+      "text": "Brian Cardinal"
+    },
+    "58": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "245 lb (111 kg)"
+    }
+  },
+  "wiki-0216.html": {
+    "43": {
+      "label": "name",
+      "text": "Tyson Chandler"
+    },
+    "60": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "7 ft 1 in (2.16 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0217.html": {
+    "43": {
+      "label": "name",
+      "text": "Brendan Haywood"
+    },
+    "75": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "105_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "109_weight": {
+      "label": "weight",
+      "text": "263 lb (119 kg)"
+    }
+  },
+  "wiki-0218.html": {
+    "43": {
+      "label": "name",
+      "text": "Jason Kidd"
+    },
+    "60": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0219.html": {
+    "43": {
+      "label": "name",
+      "text": "Ian Mahinmi"
+    },
+    "58": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "230 lb (104 kg)"
+    }
+  },
+  "wiki-0220.html": {
+    "43": {
+      "label": "name",
+      "text": "Shawn Marion"
+    },
+    "58": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "228 lb (103 kg)"
+    }
+  },
+  "wiki-0221.html": {
+    "43": {
+      "label": "name",
+      "text": "Steve Novak"
+    },
+    "58": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0222.html": {
+    "43": {
+      "label": "name",
+      "text": "Dirk Nowitzki"
+    },
+    "61": {
+      "label": "team",
+      "text": "[ 1 ]"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "245 lb (111 kg)"
+    }
+  },
+  "wiki-0223.html": {
+    "43": {
+      "label": "name",
+      "text": "DeShawn Stevenson"
+    },
+    "58": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "218 lb (99 kg)"
+    }
+  },
+  "wiki-0224.html": {
+    "43": {
+      "label": "name",
+      "text": "Jason Terry"
+    },
+    "58": {
+      "label": "team",
+      "text": "Dallas Mavericks"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "181 lb (82 kg)"
+    }
+  },
+  "wiki-0225.html": {
+    "43": {
+      "label": "name",
+      "text": "Shane Battier"
+    },
+    "60": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0226.html": {
+    "43": {
+      "label": "name",
+      "text": "Aaron Brooks (basketball)"
+    },
+    "77": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "109_height": {
+      "label": "height",
+      "text": "6 ft 0 in (1.83 m)"
+    },
+    "113_weight": {
+      "label": "weight",
+      "text": "161 lb (73 kg)"
+    }
+  },
+  "wiki-0227.html": {
+    "43": {
+      "label": "name",
+      "text": "Chase Budinger"
+    },
+    "58": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "218 lb (99 kg)"
+    }
+  },
+  "wiki-0228.html": {
+    "43": {
+      "label": "name",
+      "text": "Chuck Hayes"
+    },
+    "58": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "238 lb (108 kg)"
+    }
+  },
+  "wiki-0229.html": {
+    "43": {
+      "label": "name",
+      "text": "Jordan Hill (basketball)"
+    },
+    "54": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0230.html": {
+    "43": {
+      "label": "name",
+      "text": "Jared Jeffries"
+    },
+    "58": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0231.html": {
+    "43": {
+      "label": "name",
+      "text": "Courtney Lee"
+    },
+    "58": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "200 lb (91 kg)"
+    }
+  },
+  "wiki-0232.html": {
+    "43": {
+      "label": "name",
+      "text": "Kyle Lowry"
+    },
+    "59": {
+      "label": "team",
+      "text": "[ 1 ]"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 0 in (1.83 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "205 lb (93 kg)"
+    }
+  },
+  "wiki-0233.html": {
+    "43": {
+      "label": "name",
+      "text": "Kevin Martin (basketball)"
+    },
+    "60": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "185 lb (84 kg)"
+    }
+  },
+  "wiki-0234.html": {
+    "43": {
+      "label": "name",
+      "text": "Brad Miller (basketball)"
+    },
+    "58": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "261 lb (118 kg)"
+    }
+  },
+  "wiki-0235.html": {
+    "43": {
+      "label": "name",
+      "text": "Luis Scola"
+    },
+    "54": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "81_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "85_weight": {
+      "label": "weight",
+      "text": "245 lb (111 kg)"
+    }
+  },
+  "wiki-0236.html": {
+    "43": {
+      "label": "name",
+      "text": "Ishmael Smith"
+    },
+    "54": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "75_height": {
+      "label": "height",
+      "text": "6 ft 0 in (1.83 m)"
+    },
+    "79_weight": {
+      "label": "weight",
+      "text": "175 lb (79 kg)"
+    }
+  },
+  "wiki-0237.html": {
+    "43": {
+      "label": "name",
+      "text": "Jermaine Taylor (basketball)"
+    },
+    "54": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0238.html": {
+    "41": {
+      "label": "name",
+      "text": "Yao Ming"
+    },
+    "81": {
+      "label": "team",
+      "text": "Houston Rockets"
+    },
+    "107_height": {
+      "label": "height",
+      "text": "7 ft 6 in (2.29 m)"
+    },
+    "111_weight": {
+      "label": "weight",
+      "text": "310 lb (141 kg)"
+    }
+  },
+  "wiki-0239.html": {
+    "43": {
+      "label": "name",
+      "text": "Tony Allen (basketball)"
+    },
+    "58": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "213 lb (97 kg)"
+    }
+  },
+  "wiki-0240.html": {
+    "43": {
+      "label": "name",
+      "text": "Darrell Arthur"
+    },
+    "58": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "230 lb (104 kg)"
+    }
+  },
+  "wiki-0241.html": {
+    "43": {
+      "label": "name",
+      "text": "DeMarre Carroll"
+    },
+    "58": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0242.html": {
+    "43": {
+      "label": "name",
+      "text": "Marc Gasol"
+    },
+    "63": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "94_height": {
+      "label": "height",
+      "text": "7 ft 1 in (2.16 m)"
+    },
+    "98_weight": {
+      "label": "weight",
+      "text": "265 lb (120 kg)"
+    }
+  },
+  "wiki-0243.html": {
+    "43": {
+      "label": "name",
+      "text": "Rudy Gay"
+    },
+    "58": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "82_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "86_weight": {
+      "label": "weight",
+      "text": "230 lb (104 kg)"
+    }
+  },
+  "wiki-0244.html": {
+    "43": {
+      "label": "name",
+      "text": "Hamed Haddadi"
+    },
+    "54": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "80_height": {
+      "label": "height",
+      "text": "7 ft 2 in (2.18 m)"
+    },
+    "84_weight": {
+      "label": "weight",
+      "text": "265 lb (120 kg)"
+    }
+  },
+  "wiki-0245.html": {
+    "43": {
+      "label": "name",
+      "text": "Xavier Henry"
+    },
+    "58": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0246.html": {
+    "43": {
+      "label": "name",
+      "text": "O. J. Mayo"
+    },
+    "54": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0247.html": {
+    "43": {
+      "label": "name",
+      "text": "Zach Randolph"
+    },
+    "60": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "260 lb (118 kg)"
+    }
+  },
+  "wiki-0248.html": {
+    "43": {
+      "label": "name",
+      "text": "Hasheem Thabeet"
+    },
+    "58": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "7 ft 3 in (2.21 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "267 lb (121 kg)"
+    }
+  },
+  "wiki-0249.html": {
+    "43": {
+      "label": "name",
+      "text": "Greivis Vasquez"
+    },
+    "58": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "200 lb (91 kg)"
+    }
+  },
+  "wiki-0250.html": {
+    "43": {
+      "label": "name",
+      "text": "Sam Young (basketball)"
+    },
+    "54": {
+      "label": "team",
+      "text": "Memphis Grizzlies"
+    },
+    "79_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "83_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0251.html": {
+    "43": {
+      "label": "name",
+      "text": "David Andersen"
+    },
+    "63": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "96_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "100_weight": {
+      "label": "weight",
+      "text": "247 lb (112 kg)"
+    }
+  },
+  "wiki-0252.html": {
+    "43": {
+      "label": "name",
+      "text": "Trevor Ariza"
+    },
+    "58": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0253.html": {
+    "43": {
+      "label": "name",
+      "text": "Marcus Banks"
+    },
+    "58": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "205 lb (93 kg)"
+    }
+  },
+  "wiki-0254.html": {
+    "43": {
+      "label": "name",
+      "text": "Marco Belinelli"
+    },
+    "58": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "200 lb (91 kg)"
+    }
+  },
+  "wiki-0255.html": {
+    "43": {
+      "label": "name",
+      "text": "Aaron Gray"
+    },
+    "60": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "270 lb (122 kg)"
+    }
+  },
+  "wiki-0256.html": {
+    "43": {
+      "label": "name",
+      "text": "Willie Green"
+    },
+    "60": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "201 lb (91 kg)"
+    }
+  },
+  "wiki-0257.html": {
+    "41": {
+      "label": "name",
+      "text": "D. J. Mbenga"
+    },
+    "70": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "101_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "105_weight": {
+      "label": "weight",
+      "text": "255 lb (116 kg)"
+    }
+  },
+  "wiki-0258.html": {
+    "43": {
+      "label": "name",
+      "text": "Jarrett Jack"
+    },
+    "60": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "104_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "108_weight": {
+      "label": "weight",
+      "text": "197 lb (89 kg)"
+    }
+  },
+  "wiki-0259.html": {
+    "43": {
+      "label": "name",
+      "text": "Pops Mensah-Bonsu"
+    },
+    "61": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0260.html": {
+    "43": {
+      "label": "name",
+      "text": "Emeka Okafor"
+    },
+    "63": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "95_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "99_weight": {
+      "label": "weight",
+      "text": "255 lb (116 kg)"
+    }
+  },
+  "wiki-0261.html": {
+    "41": {
+      "label": "name",
+      "text": "Chris Paul"
+    },
+    "59": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "6 ft 0 in (1.83 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "175 lb (79 kg)"
+    }
+  },
+  "wiki-0262.html": {
+    "43": {
+      "label": "name",
+      "text": "Quincy Pondexter"
+    },
+    "54": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "83_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "87_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0263.html": {
+    "43": {
+      "label": "name",
+      "text": "Jason Smith (American basketball)"
+    },
+    "58": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0264.html": {
+    "43": {
+      "label": "name",
+      "text": "Marcus Thornton"
+    },
+    "54": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "205 lb (93 kg)"
+    }
+  },
+  "wiki-0265.html": {
+    "43": {
+      "label": "name",
+      "text": "David West (basketball)"
+    },
+    "54": {
+      "label": "team",
+      "text": "New Orleans Hornets"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0266.html": {
+    "43": {
+      "label": "name",
+      "text": "DeJuan Blair"
+    },
+    "60": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "94_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "98_weight": {
+      "label": "weight",
+      "text": "265 lb (120 kg)"
+    }
+  },
+  "wiki-0267.html": {
+    "43": {
+      "label": "name",
+      "text": "Matt Bonner"
+    },
+    "60": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "249 lb (113 kg)"
+    }
+  },
+  "wiki-0268.html": {
+    "43": {
+      "label": "name",
+      "text": "Tim Duncan"
+    },
+    "65": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "260 lb (118 kg)"
+    }
+  },
+  "wiki-0269.html": {
+    "43": {
+      "label": "name",
+      "text": "Manu Ginóbili"
+    },
+    "60": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "205 lb (93 kg)"
+    }
+  },
+  "wiki-0270.html": {
+    "43": {
+      "label": "name",
+      "text": "George Hill (basketball)"
+    },
+    "62": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "180 lb (82 kg)"
+    }
+  },
+  "wiki-0271.html": {
+    "43": {
+      "label": "name",
+      "text": "Richard Jefferson"
+    },
+    "75": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "104_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "108_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0272.html": {
+    "43": {
+      "label": "name",
+      "text": "Antonio McDyess"
+    },
+    "61": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "245 lb (111 kg)"
+    }
+  },
+  "wiki-0273.html": {
+    "43": {
+      "label": "name",
+      "text": "Gary Neal"
+    },
+    "61": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "95_height": {
+      "label": "height",
+      "text": "6 ft 4.75 in (1.95 m)"
+    },
+    "99_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0274.html": {
+    "43": {
+      "label": "name",
+      "text": "Tony Parker"
+    },
+    "63": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "180 lb (82 kg)"
+    }
+  },
+  "wiki-0275.html": {
+    "43": {
+      "label": "name",
+      "text": "Chris Quinn"
+    },
+    "58": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "175 lb (79 kg)"
+    }
+  },
+  "wiki-0276.html": {
+    "43": {
+      "label": "name",
+      "text": "Tiago Splitter"
+    },
+    "61": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "232 lb (105 kg)"
+    }
+  },
+  "wiki-0277.html": {
+    "43": {
+      "label": "name",
+      "text": "Arron Afflalo"
+    },
+    "58": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0278.html": {
+    "43": {
+      "label": "name",
+      "text": "Chris Andersen"
+    },
+    "75": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "106_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "110_weight": {
+      "label": "weight",
+      "text": "228 lb (103 kg)"
+    }
+  },
+  "wiki-0279.html": {
+    "41": {
+      "label": "name",
+      "text": "Carmelo Anthony"
+    },
+    "61": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "95_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "99_weight": {
+      "label": "weight",
+      "text": "228 lb (103 kg)"
+    }
+  },
+  "wiki-0280.html": {
+    "43": {
+      "label": "name",
+      "text": "Renaldo Balkman"
+    },
+    "58": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "208 lb (94 kg)"
+    }
+  },
+  "wiki-0281.html": {
+    "43": {
+      "label": "name",
+      "text": "Chauncey Billups"
+    },
+    "60": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "202 lb (92 kg)"
+    }
+  },
+  "wiki-0282.html": {
+    "43": {
+      "label": "name",
+      "text": "Anthony Carter"
+    },
+    "65": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "95_height": {
+      "label": "height",
+      "text": "6 ft 1 in (1.85 m)"
+    },
+    "99_weight": {
+      "label": "weight",
+      "text": "190 lb (86 kg)"
+    }
+  },
+  "wiki-0283.html": {
+    "43": {
+      "label": "name",
+      "text": "Melvin Ely"
+    },
+    "54": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "261 lb (118 kg)"
+    }
+  },
+  "wiki-0284.html": {
+    "43": {
+      "label": "name",
+      "text": "Gary Forbes"
+    },
+    "54": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "79_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "83_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0285.html": {
+    "43": {
+      "label": "name",
+      "text": "Al Harrington"
+    },
+    "60": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0286.html": {
+    "43": {
+      "label": "name",
+      "text": "Ty Lawson"
+    },
+    "62": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "97_height": {
+      "label": "height",
+      "text": "5 ft 11 in (1.80 m)"
+    },
+    "101_weight": {
+      "label": "weight",
+      "text": "195 lb (88 kg)"
+    }
+  },
+  "wiki-0287.html": {
+    "43": {
+      "label": "name",
+      "text": "Kenyon Martin"
+    },
+    "60": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0288.html": {
+    "43": {
+      "label": "name",
+      "text": "Nenê"
+    },
+    "60": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0289.html": {
+    "43": {
+      "label": "name",
+      "text": "J. R. Smith"
+    },
+    "73": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "105_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "109_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0290.html": {
+    "43": {
+      "label": "name",
+      "text": "Shelden Williams"
+    },
+    "54": {
+      "label": "team",
+      "text": "Denver Nuggets"
+    },
+    "81_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "85_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0291.html": {
+    "43": {
+      "label": "name",
+      "text": "Michael Beasley"
+    },
+    "62": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0292.html": {
+    "43": {
+      "label": "name",
+      "text": "Corey Brewer"
+    },
+    "60": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "185 lb (84 kg)"
+    }
+  },
+  "wiki-0293.html": {
+    "43": {
+      "label": "name",
+      "text": "Wayne Ellington"
+    },
+    "60": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "202 lb (92 kg)"
+    }
+  },
+  "wiki-0294.html": {
+    "43": {
+      "label": "name",
+      "text": "Jonny Flynn"
+    },
+    "60": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 0 in (1.83 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "185 lb (84 kg)"
+    }
+  },
+  "wiki-0295.html": {
+    "43": {
+      "label": "name",
+      "text": "Sundiata Gaines"
+    },
+    "54": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 1 in (1.85 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "195 lb (88 kg)"
+    }
+  },
+  "wiki-0296.html": {
+    "43": {
+      "label": "name",
+      "text": "Lazar Hayward"
+    },
+    "54": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "83_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "87_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0297.html": {
+    "43": {
+      "label": "name",
+      "text": "Wesley Johnson (basketball)"
+    },
+    "60": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "206 lb (93 kg)"
+    }
+  },
+  "wiki-0298.html": {
+    "43": {
+      "label": "name",
+      "text": "Kosta Koufos"
+    },
+    "58": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "265 lb (120 kg)"
+    }
+  },
+  "wiki-0299.html": {
+    "43": {
+      "label": "name",
+      "text": "Kevin Love"
+    },
+    "62": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "260 lb (118 kg)"
+    }
+  },
+  "wiki-0300.html": {
+    "43": {
+      "label": "name",
+      "text": "Darko Miličić"
+    },
+    "60": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "275 lb (125 kg)"
+    }
+  },
+  "wiki-0301.html": {
+    "43": {
+      "label": "name",
+      "text": "Luke Ridnour"
+    },
+    "60": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "175 lb (79 kg)"
+    }
+  },
+  "wiki-0302.html": {
+    "43": {
+      "label": "name",
+      "text": "Sebastian Telfair"
+    },
+    "58": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 0 in (1.83 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "175 lb (79 kg)"
+    }
+  },
+  "wiki-0303.html": {
+    "43": {
+      "label": "name",
+      "text": "Anthony Tolliver"
+    },
+    "58": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "242 lb (110 kg)"
+    }
+  },
+  "wiki-0304.html": {
+    "43": {
+      "label": "name",
+      "text": "Martell Webster"
+    },
+    "54": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0305.html": {
+    "43": {
+      "label": "name",
+      "text": "LaMarcus Aldridge"
+    },
+    "60": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0306.html": {
+    "43": {
+      "label": "name",
+      "text": "Luke Babbitt"
+    },
+    "54": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0307.html": {
+    "43": {
+      "label": "name",
+      "text": "Nicolas Batum"
+    },
+    "58": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "200 lb (91 kg)"
+    }
+  },
+  "wiki-0308.html": {
+    "43": {
+      "label": "name",
+      "text": "Marcus Camby"
+    },
+    "73": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "105_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "109_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0309.html": {
+    "43": {
+      "label": "name",
+      "text": "Dante Cunningham"
+    },
+    "54": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "230 lb (104 kg)"
+    }
+  },
+  "wiki-0310.html": {
+    "43": {
+      "label": "name",
+      "text": "Rudy Fernández (basketball)"
+    },
+    "58": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "185 lb (84 kg)"
+    }
+  },
+  "wiki-0311.html": {
+    "43": {
+      "label": "name",
+      "text": "Armon Johnson"
+    },
+    "61": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "195 lb (88 kg)"
+    }
+  },
+  "wiki-0312.html": {
+    "43": {
+      "label": "name",
+      "text": "Sean Marks"
+    },
+    "58": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0313.html": {
+    "43": {
+      "label": "name",
+      "text": "Wesley Matthews"
+    },
+    "54": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0314.html": {
+    "43": {
+      "label": "name",
+      "text": "Andre Miller"
+    },
+    "54": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "205 lb (93 kg)"
+    }
+  },
+  "wiki-0315.html": {
+    "43": {
+      "label": "name",
+      "text": "Patrick Mills"
+    },
+    "60": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 0 in (1.83 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "185 lb (84 kg)"
+    }
+  },
+  "wiki-0316.html": {
+    "43": {
+      "label": "name",
+      "text": "Greg Oden"
+    },
+    "60": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "285 lb (129 kg)"
+    }
+  },
+  "wiki-0317.html": {
+    "43": {
+      "label": "name",
+      "text": "Joel Przybilla"
+    },
+    "58": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "7 ft 1 in (2.16 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "245 lb (111 kg)"
+    }
+  },
+  "wiki-0318.html": {
+    "43": {
+      "label": "name",
+      "text": "Brandon Roy"
+    },
+    "58": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "211 lb (96 kg)"
+    }
+  },
+  "wiki-0319.html": {
+    "43": {
+      "label": "name",
+      "text": "Elliot Williams"
+    },
+    "54": {
+      "label": "team",
+      "text": "Portland Trail Blazers"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "180 lb (82 kg)"
+    }
+  },
+  "wiki-0320.html": {
+    "43": {
+      "label": "name",
+      "text": "Cole Aldrich"
+    },
+    "0": {
+      "label": "team",
+      "text": ""
+    },
+    "87_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "245 lb (111 kg)"
+    }
+  },
+  "wiki-0321.html": {
+    "43": {
+      "label": "name",
+      "text": "Nick Collison"
+    },
+    "60": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "255 lb (116 kg)"
+    }
+  },
+  "wiki-0322.html": {
+    "43": {
+      "label": "name",
+      "text": "Daequan Cook"
+    },
+    "60": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0323.html": {
+    "41": {
+      "label": "name",
+      "text": "Kevin Durant"
+    },
+    "64": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "100_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "104_weight": {
+      "label": "weight",
+      "text": "230 lb (104 kg)"
+    }
+  },
+  "wiki-0324.html": {
+    "43": {
+      "label": "name",
+      "text": "Jeff Green (basketball)"
+    },
+    "58": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0325.html": {
+    "43": {
+      "label": "name",
+      "text": "James Harden (basketball)"
+    },
+    "58": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "218 lb (99 kg)"
+    }
+  },
+  "wiki-0326.html": {
+    "43": {
+      "label": "name",
+      "text": "Serge Ibaka"
+    },
+    "54": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "80_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "84_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0327.html": {
+    "43": {
+      "label": "name",
+      "text": "Royal Ivey"
+    },
+    "54": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "87_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "91_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0328.html": {
+    "43": {
+      "label": "name",
+      "text": "Eric Maynor"
+    },
+    "60": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "95_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "99_weight": {
+      "label": "weight",
+      "text": "175 lb (79 kg)"
+    }
+  },
+  "wiki-0329.html": {
+    "43": {
+      "label": "name",
+      "text": "Byron Mullens"
+    },
+    "58": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "275 lb (125 kg)"
+    }
+  },
+  "wiki-0330.html": {
+    "43": {
+      "label": "name",
+      "text": "Morris Peterson"
+    },
+    "58": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "83_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "87_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0331.html": {
+    "43": {
+      "label": "name",
+      "text": "Thabo Sefolosha"
+    },
+    "60": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0332.html": {
+    "43": {
+      "label": "name",
+      "text": "Russell Westbrook"
+    },
+    "60": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "187 lb (85 kg)"
+    }
+  },
+  "wiki-0333.html": {
+    "43": {
+      "label": "name",
+      "text": "D. J. White"
+    },
+    "58": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "251 lb (114 kg)"
+    }
+  },
+  "wiki-0334.html": {
+    "43": {
+      "label": "name",
+      "text": "Raja Bell"
+    },
+    "58": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0335.html": {
+    "43": {
+      "label": "name",
+      "text": "Francisco Elson"
+    },
+    "58": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0336.html": {
+    "43": {
+      "label": "name",
+      "text": "Jeremy Evans"
+    },
+    "54": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "77_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "81_weight": {
+      "label": "weight",
+      "text": "196 lb (89 kg)"
+    }
+  },
+  "wiki-0337.html": {
+    "43": {
+      "label": "name",
+      "text": "Kyrylo Fesenko"
+    },
+    "55": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "82_height": {
+      "label": "height",
+      "text": "7 ft 1 in (2.16 m)"
+    },
+    "86_weight": {
+      "label": "weight",
+      "text": "285 lb (129 kg)"
+    }
+  },
+  "wiki-0338.html": {
+    "43": {
+      "label": "name",
+      "text": "Gordon Hayward"
+    },
+    "54": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "78_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "82_weight": {
+      "label": "weight",
+      "text": "207 lb (94 kg)"
+    }
+  },
+  "wiki-0339.html": {
+    "43": {
+      "label": "name",
+      "text": "Al Jefferson"
+    },
+    "60": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "265 lb (120 kg)"
+    }
+  },
+  "wiki-0340.html": {
+    "43": {
+      "label": "name",
+      "text": "Andrei Kirilenko (basketball)"
+    },
+    "55": {
+      "label": "team",
+      "text": "[ 1 ]"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0341.html": {
+    "43": {
+      "label": "name",
+      "text": "C. J. Miles"
+    },
+    "54": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0342.html": {
+    "43": {
+      "label": "name",
+      "text": "Paul Millsap"
+    },
+    "60": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0343.html": {
+    "43": {
+      "label": "name",
+      "text": "Mehmet Okur"
+    },
+    "58": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "263 lb (119 kg)"
+    }
+  },
+  "wiki-0344.html": {
+    "43": {
+      "label": "name",
+      "text": "Ronnie Price"
+    },
+    "54": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 2 in (1.88 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "190 lb (86 kg)"
+    }
+  },
+  "wiki-0345.html": {
+    "43": {
+      "label": "name",
+      "text": "Earl Watson"
+    },
+    "60": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "100_height": {
+      "label": "height",
+      "text": "6 ft 1 in (1.85 m)"
+    },
+    "104_weight": {
+      "label": "weight",
+      "text": "195 lb (88 kg)"
+    }
+  },
+  "wiki-0346.html": {
+    "43": {
+      "label": "name",
+      "text": "Deron Williams"
+    },
+    "58": {
+      "label": "team",
+      "text": "Utah Jazz"
+    },
+    "83_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "87_weight": {
+      "label": "weight",
+      "text": "207 lb (94 kg)"
+    }
+  },
+  "wiki-0347.html": {
+    "43": {
+      "label": "name",
+      "text": "Jeff Adrien"
+    },
+    "54": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "83_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "87_weight": {
+      "label": "weight",
+      "text": "243 lb (110 kg)"
+    }
+  },
+  "wiki-0348.html": {
+    "43": {
+      "label": "name",
+      "text": "Louis Amundson"
+    },
+    "60": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0349.html": {
+    "43": {
+      "label": "name",
+      "text": "Charlie Bell (basketball)"
+    },
+    "58": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "200 lb (91 kg)"
+    }
+  },
+  "wiki-0350.html": {
+    "43": {
+      "label": "name",
+      "text": "Andris Biedriņš"
+    },
+    "62": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0351.html": {
+    "43": {
+      "label": "name",
+      "text": "Rodney Carney"
+    },
+    "58": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "205 lb (93 kg)"
+    }
+  },
+  "wiki-0352.html": {
+    "43": {
+      "label": "name",
+      "text": "Stephen Curry (basketball)"
+    },
+    "60": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "185 lb (84 kg)"
+    }
+  },
+  "wiki-0353.html": {
+    "43": {
+      "label": "name",
+      "text": "Monta Ellis"
+    },
+    "60": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "180 lb (82 kg)"
+    }
+  },
+  "wiki-0354.html": {
+    "43": {
+      "label": "name",
+      "text": "David Lee (basketball)"
+    },
+    "58": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0355.html": {
+    "43": {
+      "label": "name",
+      "text": "Jeremy Lin"
+    },
+    "60": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "200 lb (91 kg)"
+    }
+  },
+  "wiki-0356.html": {
+    "43": {
+      "label": "name",
+      "text": "Vladimir Radmanović"
+    },
+    "75": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "99_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "103_weight": {
+      "label": "weight",
+      "text": "234 lb (106 kg)"
+    }
+  },
+  "wiki-0357.html": {
+    "43": {
+      "label": "name",
+      "text": "Ekpe Udoh"
+    },
+    "54": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0358.html": {
+    "43": {
+      "label": "name",
+      "text": "Reggie Williams (basketball, born 1986)"
+    },
+    "54": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "80_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "84_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0359.html": {
+    "43": {
+      "label": "name",
+      "text": "Brandan Wright"
+    },
+    "58": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0360.html": {
+    "43": {
+      "label": "name",
+      "text": "Dorell Wright"
+    },
+    "54": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0361.html": {
+    "43": {
+      "label": "name",
+      "text": "Al-Farouq Aminu"
+    },
+    "58": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0362.html": {
+    "43": {
+      "label": "name",
+      "text": "Eric Bledsoe"
+    },
+    "54": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 1 in (1.85 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "190 lb (86 kg)"
+    }
+  },
+  "wiki-0363.html": {
+    "43": {
+      "label": "name",
+      "text": "Rasual Butler"
+    },
+    "58": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "205 lb (93 kg)"
+    }
+  },
+  "wiki-0364.html": {
+    "43": {
+      "label": "name",
+      "text": "Jarron Collins"
+    },
+    "58": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "248 lb (112 kg)"
+    }
+  },
+  "wiki-0365.html": {
+    "43": {
+      "label": "name",
+      "text": "Brian Cook"
+    },
+    "64": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "96_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "100_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0366.html": {
+    "43": {
+      "label": "name",
+      "text": "Baron Davis"
+    },
+    "60": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0367.html": {
+    "43": {
+      "label": "name",
+      "text": "Randy Foye"
+    },
+    "71": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "101_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "105_weight": {
+      "label": "weight",
+      "text": "213 lb (97 kg)"
+    }
+  },
+  "wiki-0368.html": {
+    "43": {
+      "label": "name",
+      "text": "Ryan Gomes"
+    },
+    "61": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0369.html": {
+    "43": {
+      "label": "name",
+      "text": "Eric Gordon"
+    },
+    "60": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "222 lb (101 kg)"
+    }
+  },
+  "wiki-0370.html": {
+    "43": {
+      "label": "name",
+      "text": "Blake Griffin"
+    },
+    "60": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "95_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "99_weight": {
+      "label": "weight",
+      "text": "251 lb (114 kg)"
+    }
+  },
+  "wiki-0371.html": {
+    "43": {
+      "label": "name",
+      "text": "DeAndre Jordan"
+    },
+    "58": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0372.html": {
+    "43": {
+      "label": "name",
+      "text": "Chris Kaman"
+    },
+    "58": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "265 lb (120 kg)"
+    }
+  },
+  "wiki-0373.html": {
+    "43": {
+      "label": "name",
+      "text": "Craig Smith"
+    },
+    "60": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0374.html": {
+    "43": {
+      "label": "name",
+      "text": "Willie Warren"
+    },
+    "54": {
+      "label": "team",
+      "text": "Los Angeles Clippers"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "207 lb (94 kg)"
+    }
+  },
+  "wiki-0375.html": {
+    "43": {
+      "label": "name",
+      "text": "Ron Artest"
+    },
+    "61": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "93_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "97_weight": {
+      "label": "weight",
+      "text": "260 lb (118 kg)"
+    }
+  },
+  "wiki-0376.html": {
+    "41": {
+      "label": "name",
+      "text": "Matt Barnes"
+    },
+    "58": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "226 lb (103 kg)"
+    }
+  },
+  "wiki-0377.html": {
+    "43": {
+      "label": "name",
+      "text": "Steve Blake"
+    },
+    "58": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "172 lb (78 kg)"
+    }
+  },
+  "wiki-0378.html": {
+    "43": {
+      "label": "name",
+      "text": "Shannon Brown"
+    },
+    "60": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "94_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "98_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0379.html": {
+    "41": {
+      "label": "name",
+      "text": "Kobe Bryant"
+    },
+    "62": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "96_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "100_weight": {
+      "label": "weight",
+      "text": "205 lb (93 kg)"
+    }
+  },
+  "wiki-0380.html": {
+    "43": {
+      "label": "name",
+      "text": "Andrew Bynum"
+    },
+    "58": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "285 lb (129 kg)"
+    }
+  },
+  "wiki-0381.html": {
+    "41": {
+      "label": "name",
+      "text": "Derrick Caracter"
+    },
+    "52": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "73_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "77_weight": {
+      "label": "weight",
+      "text": "275 lb (125 kg)"
+    }
+  },
+  "wiki-0382.html": {
+    "43": {
+      "label": "name",
+      "text": "Devin Ebanks"
+    },
+    "54": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "78_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "82_weight": {
+      "label": "weight",
+      "text": "215 lb (98 kg)"
+    }
+  },
+  "wiki-0383.html": {
+    "43": {
+      "label": "name",
+      "text": "Derek Fisher"
+    },
+    "75": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "106_height": {
+      "label": "height",
+      "text": "6 ft 1 in (1.85 m)"
+    },
+    "110_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0384.html": {
+    "43": {
+      "label": "name",
+      "text": "Pau Gasol"
+    },
+    "65": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "96_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "100_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0385.html": {
+    "41": {
+      "label": "name",
+      "text": "Lamar Odom"
+    },
+    "62": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "94_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "98_weight": {
+      "label": "weight",
+      "text": "230 lb (104 kg)"
+    }
+  },
+  "wiki-0386.html": {
+    "43": {
+      "label": "name",
+      "text": "Theo Ratliff"
+    },
+    "54": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0387.html": {
+    "43": {
+      "label": "name",
+      "text": "Sasha Vujačić"
+    },
+    "58": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "205 lb (93 kg)"
+    }
+  },
+  "wiki-0388.html": {
+    "43": {
+      "label": "name",
+      "text": "Luke Walton"
+    },
+    "58": {
+      "label": "team",
+      "text": "Los Angeles Lakers"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0389.html": {
+    "43": {
+      "label": "name",
+      "text": "Earl Barron"
+    },
+    "54": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0390.html": {
+    "41": {
+      "label": "name",
+      "text": "Josh Childress"
+    },
+    "59": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0391.html": {
+    "43": {
+      "label": "name",
+      "text": "Earl Clark"
+    },
+    "62": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "94_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "98_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0392.html": {
+    "43": {
+      "label": "name",
+      "text": "Goran Dragić"
+    },
+    "60": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 4 in (1.93 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "190 lb (86 kg)"
+    }
+  },
+  "wiki-0393.html": {
+    "43": {
+      "label": "name",
+      "text": "Jared Dudley"
+    },
+    "60": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "235 lb (107 kg)"
+    }
+  },
+  "wiki-0394.html": {
+    "43": {
+      "label": "name",
+      "text": "Channing Frye"
+    },
+    "58": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "245 lb (111 kg)"
+    }
+  },
+  "wiki-0395.html": {
+    "43": {
+      "label": "name",
+      "text": "Grant Hill"
+    },
+    "60": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0396.html": {
+    "43": {
+      "label": "name",
+      "text": "Robin Lopez"
+    },
+    "60": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "255 lb (116 kg)"
+    }
+  },
+  "wiki-0397.html": {
+    "41": {
+      "label": "name",
+      "text": "Steve Nash"
+    },
+    "63": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "178 lb (81 kg)"
+    }
+  },
+  "wiki-0398.html": {
+    "43": {
+      "label": "name",
+      "text": "Jason Richardson"
+    },
+    "60": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0399.html": {
+    "43": {
+      "label": "name",
+      "text": "Garret Siler"
+    },
+    "54": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "280 lb (127 kg)"
+    }
+  },
+  "wiki-0400.html": {
+    "41": {
+      "label": "name",
+      "text": "Hedo Türkoğlu"
+    },
+    "58": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 10 in (2.08 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0401.html": {
+    "43": {
+      "label": "name",
+      "text": "Hakim Warrick"
+    },
+    "54": {
+      "label": "team",
+      "text": "Phoenix Suns"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "219 lb (99 kg)"
+    }
+  },
+  "wiki-0402.html": {
+    "43": {
+      "label": "name",
+      "text": "Omri Casspi"
+    },
+    "58": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "225 lb (102 kg)"
+    }
+  },
+  "wiki-0403.html": {
+    "43": {
+      "label": "name",
+      "text": "DeMarcus Cousins"
+    },
+    "60": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "270 lb (122 kg)"
+    }
+  },
+  "wiki-0404.html": {
+    "43": {
+      "label": "name",
+      "text": "Samuel Dalembert"
+    },
+    "54": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0405.html": {
+    "43": {
+      "label": "name",
+      "text": "Tyreke Evans"
+    },
+    "54": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "84_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "88_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0406.html": {
+    "43": {
+      "label": "name",
+      "text": "Francisco García"
+    },
+    "54": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "81_height": {
+      "label": "height",
+      "text": "6 ft 7 in (2.01 m)"
+    },
+    "85_weight": {
+      "label": "weight",
+      "text": "195 lb (88 kg)"
+    }
+  },
+  "wiki-0407.html": {
+    "43": {
+      "label": "name",
+      "text": "Donté Greene"
+    },
+    "59": {
+      "label": "team",
+      "text": "[ 1 ]"
+    },
+    "97_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "101_weight": {
+      "label": "weight",
+      "text": "226 lb (103 kg)"
+    }
+  },
+  "wiki-0408.html": {
+    "43": {
+      "label": "name",
+      "text": "Luther Head"
+    },
+    "58": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "90_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "94_weight": {
+      "label": "weight",
+      "text": "185 lb (84 kg)"
+    }
+  },
+  "wiki-0409.html": {
+    "44": {
+      "label": "name",
+      "text": "Eugene Jeter"
+    },
+    "60": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "91_height": {
+      "label": "height",
+      "text": "5 ft 11 in (1.80 m)"
+    },
+    "95_weight": {
+      "label": "weight",
+      "text": "176 lb (80 kg)"
+    }
+  },
+  "wiki-0410.html": {
+    "43": {
+      "label": "name",
+      "text": "Carl Landry"
+    },
+    "60": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 9 in (2.06 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "248 lb (112 kg)"
+    }
+  },
+  "wiki-0411.html": {
+    "43": {
+      "label": "name",
+      "text": "Jason Thompson (basketball)"
+    },
+    "54": {
+      "label": "team",
+      "text": "Sacramento Kings"
+    },
+    "88_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "92_weight": {
+      "label": "weight",
+      "text": "250 lb (113 kg)"
+    }
+  },
+  "wiki-0412.html": {
+    "43": {
+      "label": "name",
+      "text": "Beno Udrih"
+    },
+    "55": {
+      "label": "team",
+      "text": "[ 1 ]"
+    },
+    "86_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "90_weight": {
+      "label": "weight",
+      "text": "205 lb (93 kg)"
+    }
+  },
+  "wiki-0413.html": {
+    "43": {
+      "label": "name",
+      "text": "Ben Uzoh"
+    },
+    "69": {
+      "label": "team",
+      "text": "New Jersey Nets"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 3 in (1.91 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "205 lb (93 kg)"
+    }
+  },
+  "wiki-0414.html": {
+    "43": {
+      "label": "name",
+      "text": "Leon Powe"
+    },
+    "60": {
+      "label": "team",
+      "text": "Cleveland Cavaliers"
+    },
+    "95_height": {
+      "label": "height",
+      "text": "6 ft 8 in (2.03 m)"
+    },
+    "99_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0415.html": {
+    "43": {
+      "label": "name",
+      "text": "Nikola Peković"
+    },
+    "59": {
+      "label": "team",
+      "text": "Minnesota Timberwolves"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "265 lb (120 kg)"
+    }
+  },
+  "wiki-0416.html": {
+    "43": {
+      "label": "name",
+      "text": "Dan Gadzuric"
+    },
+    "58": {
+      "label": "team",
+      "text": "Golden State Warriors"
+    },
+    "89_height": {
+      "label": "height",
+      "text": "6 ft 11 in (2.11 m)"
+    },
+    "93_weight": {
+      "label": "weight",
+      "text": "240 lb (109 kg)"
+    }
+  },
+  "wiki-0417.html": {
+    "43": {
+      "label": "name",
+      "text": "Maurice Evans (basketball)"
+    },
+    "62": {
+      "label": "team",
+      "text": "Atlanta Hawks"
+    },
+    "92_height": {
+      "label": "height",
+      "text": "6 ft 5 in (1.96 m)"
+    },
+    "96_weight": {
+      "label": "weight",
+      "text": "220 lb (100 kg)"
+    }
+  },
+  "wiki-0418.html": {
+    "43": {
+      "label": "name",
+      "text": "James Anderson (basketball)"
+    },
+    "54": {
+      "label": "team",
+      "text": "San Antonio Spurs"
+    },
+    "78_height": {
+      "label": "height",
+      "text": "6 ft 6 in (1.98 m)"
+    },
+    "82_weight": {
+      "label": "weight",
+      "text": "210 lb (95 kg)"
+    }
+  },
+  "wiki-0419.html": {
+    "43": {
+      "label": "name",
+      "text": "Nenad Krstić"
+    },
+    "58": {
+      "label": "team",
+      "text": "Oklahoma City Thunder"
+    },
+    "85_height": {
+      "label": "height",
+      "text": "7 ft 0 in (2.13 m)"
+    },
+    "89_weight": {
+      "label": "weight",
+      "text": "260 lb (118 kg)"
+    }
+  }
+}

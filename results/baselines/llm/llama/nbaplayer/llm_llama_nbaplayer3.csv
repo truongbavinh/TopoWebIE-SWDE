@@ -1,0 +1,662 @@
+filename,name,team,height,weight
+nba-0177.html,Avery Bradley,BOS,"188 cm (6'2"")",82 kg (180 lb)
+nba-0240.html,Antonio McDyess,SAS,"206 cm (6'9"")",111 kg (245 lb)
+nba-0359.html,Gerald Wallace,CHA,"201 cm (6'7"")",100 kg (220 lb)
+foxsports-0301.html,Wayne Ellington,Minnesota Timberwolves,"193 cm (6'4"")",200
+msnca-0230.html,Darko Milicic,Minnesota Timberwolves,"213 cm (7'0"")",275
+si-0131.html,Mehmet Okur,Jazz,"211 cm (6'11"")",273
+wiki-0403.html,DeMarcus Cousins,Sacramento Kings,"211 cm (6'11"")",122 kg (269 lb)
+fanhouse-0404.html,Udonis Haslem,Miami Heat,"203 cm (6'8"")",235
+foxsports-0170.html,Johan Petro,New Jersey Nets,"213 cm (7'0"")",247
+yahoo-0073.html,Dexter Pittman,Miami Heat,"211 cm (6'11"")",308
+si-0413.html,Leandro Barbosa,Raptors,"190 cm (6'3"")",202
+nba-0432.html,Bill Walker,NYK,"198 cm (6'6"")",100 kg (220 lb)
+espn-0351.html,Alonzo Gee,Washington Wizards,"198 cm (6'6"")",100 kg (220 lb)
+foxsports-0039.html,LeBron James,Miami Heat,"203 cm (6'8"")",250
+si-0452.html,James Johnson,Bulls,"206 cm (6'9"")",245
+foxsports-0146.html,Avery Bradley,Boston Celtics,"188 cm (6'2"")",195
+nba-0118.html,Lou Amundson,GSW,"206 cm (6'9"")",102 kg (225 lb)
+slam-0088.html,,Washington Wizards,"211 cm (6'11"")",107 kg (235 lb)
+foxsports-0091.html,Antawn Jamison,Cleveland Cavaliers,"206 cm (6'9"")",235
+si-0075.html,Erick Dampier,Heat,"211 cm (6'11"")",265
+nba-0416.html,Anderson Varejao,CLE,"211 cm (6'11"")",118 kg (260 lb)
+fanhouse-0052.html,Rashard Lewis,Orlando Magic,"208 cm (6'10"")",230
+nba-0268.html,Reggie Evans,TOR,"203 cm (6'8"")",111 kg (245 lb)
+wiki-0064.html,Amir Jalla Johnson,Toronto Raptors,"206 cm (6'9"")",95 kg (209 lb)
+wiki-0072.html,Keith Ramon Bogans,Chicago Bulls,"196 cm (6'5"")",98 kg (216 lb)
+espn-0123.html,Gani Lawal,Phoenix Suns,"206 cm (6'9"")",106 kg (234 lb)
+nba-0158.html,Ish Smith,HOU,"183 cm (6'0"")",79 kg (175 lb)
+si-0019.html,Glen Davis,Celtics,"206 cm (6'9"")",295
+nba-0392.html,Marco Belinelli,NOH,"196 cm (6'5"")",91 kg (200 lb)
+yahoo-0352.html,Andrea Bargnani,Toronto Raptors,"213 cm (7'0"")",250
+wiki-0297.html,Wesley JaMarr Johnson,Minnesota Timberwolves,"201 cm (6'7"")",93 kg (205 lb)
+espn-0175.html,Richard Hamilton,Detroit Pistons,"201 cm (6'7"")",88 kg (193 lb)
+wiki-0095.html,Maurice Williams,Cleveland Cavaliers,"185 cm (6'1"")",86 kg (190 lb)
+fanhouse-0114.html,Steve Novak,Dallas Mavericks,"208 cm (6'10"")",220
+foxsports-0289.html,Chauncey Billups,Denver Nuggets,"190 cm (6'3"")",202
+nba-0023.html,Brandon Jennings,MIL,"185 cm (6'1"")",77 kg (169 lb)
+msnca-0315.html,Sean Marks,Portland Trail Blazers,"208 cm (6'10"")",250
+foxsports-0405.html,DJ Mbenga,New Orleans Hornets,"213 cm (7'0"")",255
+wiki-0133.html,Brandon Jennings,Milwaukee Bucks,"185 cm (6'1"")",77 kg (170 lb)
+yahoo-0241.html,Robin Lopez,Phoenix Suns,"213 cm (7'0"")",255
+si-0341.html,Darryl Watkins,Cavaliers,"211 cm (6'11"")",258
+yahoo-0127.html,Sebastian Telfair,Minnesota Timberwolves,"183 cm (6'0"")",170
+foxsports-0046.html,Ryan Anderson,Orlando Magic,"208 cm (6'10"")",240
+nba-0266.html,DeMar DeRozan,TOR,"201 cm (6'7"")",100 kg (220 lb)
+nba-0196.html,Danny Granger,IND,"203 cm (6'8"")",103 kg (228 lb)
+msnca-0032.html,Marcus Banks,New Orleans Hornets,"188 cm (6'2"")",205
+espn-0037.html,Roger Mason,New York Knicks,"196 cm (6'5"")",93 kg (205 lb)
+fanhouse-0099.html,Kevin Seraphin,Washington Wizards,"206 cm (6'9"")",275
+espn-0382.html,Wesley Johnson,Minnesota Timberwolves,"201 cm (6'7"")",93 kg (205 lb)
+msnca-0271.html,Marcin Gortat,Orlando Magic,"211 cm (6'11"")",240
+si-0484.html,T.J. Ford,Pacers,"183 cm (6'0"")",165
+si-0292.html,Dan Gadzuric,Warriors,"211 cm (6'11"")",245
+fanhouse-0259.html,Nenad Krstic,Oklahoma City Thunder,"213 cm (7'0"")",240
+espn-0291.html,Jordan Crawford,Atlanta Hawks,"193 cm (6'4"")",88 kg (195 lb)
+wiki-0142.html,Jamal Crawford,Atlanta Hawks,"196 cm (6'5"")",91 kg (201 lb)
+nba-0221.html,Rasual Butler,LAC,"201 cm (6'7"")",98 kg (215 lb)
+wiki-0381.html,Derrick Caracter,Los Angeles Lakers,"206 cm (6'9"")",125 kg (276 lb)
+foxsports-0378.html,Kyle Lowry,Houston Rockets,"183 cm (6'0"")",205
+slam-0227.html,,Los Angeles Lakers,"208 cm (6'10"")",107 kg (235 lb)
+nba-0184.html,Shaquille O'Neal,BOS,"216 cm (7'1"")",147 kg (325 lb)
+wiki-0310.html,Rodolfo 'Rudy' Fernández i Farrés,Portland Trail Blazers,"198 cm (6'6"")",84 kg (185 lb)
+msnca-0061.html,Joey Graham,Cleveland Cavaliers,"201 cm (6'7"")",225
+yahoo-0269.html,Ian Mahinmi,Dallas Mavericks,"211 cm (6'11"")",230
+yahoo-0353.html,Jerryd Bayless,Toronto Raptors,"190 cm (6'3"")",200
+slam-0206.html,,,"206 cm (6'9"")",113 kg (250 lb)
+wiki-0023.html,Troy Murphy,New Jersey Nets,"211 cm (6'11"")",111 kg (245 lb)
+wiki-0278.html,Chris Andersen,Denver Nuggets,"208 cm (6'10"")",103 kg (227 lb)
+usatoday-0216.html,Mike Conley,Memphis Grizzlies,"185 cm (6'1"")",185
+wiki-0287.html,Kenyon Lee Martin,Denver Nuggets,"206 cm (6'9"")",109 kg (240 lb)
+nba-0203.html,A.J. Price,IND,"188 cm (6'2"")",82 kg (181 lb)
+espn-0093.html,Baron Davis,Los Angeles Clippers,"190 cm (6'3"")",98 kg (215 lb)
+usatoday-0346.html,Ben Uzoh,New Jersey Nets,"190 cm (6'3"")",205
+si-0398.html,Devin Harris,Nets,"190 cm (6'3"")",190
+nba-0378.html,Ronnie Brewer,CHI,"201 cm (6'7"")",103 kg (227 lb)
+slam-0219.html,,Los Angeles Lakers,"193 cm (6'4"")",95 kg (210 lb)
+wiki-0284.html,Gary Orlando Forbes,Denver Nuggets,"201 cm (6'7"")",100 kg (220 lb)
+fanhouse-0049.html,Chris Duhon,Orlando Magic,"185 cm (6'1"")",190
+slam-0176.html,,New York Knicks,"185 cm (6'1"")",93 kg (205 lb)
+msnca-0151.html,Jeff Foster,Indiana Pacers,"211 cm (6'11"")",250
+usatoday-0416.html,James Jones,Miami Heat,"203 cm (6'8"")",215
+wiki-0223.html,DeShawn Stevenson,Dallas Mavericks,"196 cm (6'5"")",99 kg (218 lb)
+foxsports-0214.html,Linas Kleiza,Toronto Raptors,"203 cm (6'8"")",245
+yahoo-0055.html,Eduardo Najera,Charlotte Bobcats,"203 cm (6'8"")",235
+espn-0221.html,Brian Cardinal,Dallas Mavericks,"203 cm (6'8"")",109 kg (240 lb)
+nba-0384.html,Joakim Noah,CHI,"211 cm (6'11"")",105 kg (232 lb)
+wiki-0180.html,Mike Miller,Miami Heat,"203 cm (6'8"")",99 kg (218 lb)
+foxsports-0174.html,Terrence Williams,New Jersey Nets,"198 cm (6'6"")",220
+wiki-0092.html,Ramon Sessions,Cleveland Cavaliers,"191 cm (6'3"")",86 kg (190 lb)
+slam-0325.html,,Philadelphia 76ers,"206 cm (6'9"")",115 kg (254 lb)
+nba-0159.html,Jermaine Taylor,HOU,"193 cm (6'4"")",95 kg (210 lb)
+si-0333.html,Emeka Okafor,Hornets,"208 cm (6'10"")",255
+si-0209.html,Landry Fields,Knicks,"201 cm (6'7"")",210
+slam-0035.html,,Atlanta Hawks,"208 cm (6'10"")",111 kg (245 lb)
+espn-0422.html,Francisco Elson,Utah Jazz,"213 cm (7'0"")",109 kg (240 lb)
+fanhouse-0414.html,Dwyane Wade,Miami Heat,"193 cm (6'4"")",220
+slam-0107.html,,Denver Nuggets,"188 cm (6'2"")",88 kg (195 lb)
+fanhouse-0372.html,Richard Hamilton,Detroit Pistons,"201 cm (6'7"")",193
+usatoday-0338.html,Damion James,New Jersey Nets,"201 cm (6'7"")",220
+msnca-0093.html,Chauncey Billups,Denver Nuggets,"190 cm (6'3"")",202
+slam-0049.html,,,"180 cm (5'11"")",93 kg (205 lb)
+foxsports-0215.html,Peja Stojakovic,Toronto Raptors,"208 cm (6'10"")",229
+slam-0402.html,,Indiana Pacers,"208 cm (6'10"")",111 kg (245 lb)
+espn-0189.html,T.J. Ford,Indiana Pacers,"183 cm (6'0"")",75 kg (165 lb)
+fanhouse-0000.html,Mike Bibby,Atlanta Hawks,"188 cm (6'2"")",195
+slam-0270.html,,Houston Rockets,"183 cm (6'0"")",73 kg (161 lb)
+slam-0374.html,,Cleveland Cavaliers,"190 cm (6'3"")",86 kg (190 lb)
+msnca-0341.html,George Hill,San Antonio Spurs,"188 cm (6'2"")",180
+foxsports-0238.html,Randy Foye,Los Angeles Clippers,"193 cm (6'4"")",213
+si-0044.html,Larry Hughes,Bobcats,"196 cm (6'5"")",185
+usatoday-0105.html,Tyson Chandler,Dallas Mavericks,"216 cm (7'1"")",235
+wiki-0258.html,Jarrett Matthew Jack,New Orleans Hornets,"191 cm (6'3"")",89 kg (196 lb)
+usatoday-0263.html,Trevor Ariza,New Orleans Hornets,"203 cm (6'8"")",210
+espn-0064.html,Ed Davis,Toronto Raptors,"208 cm (6'10"")",98 kg (215 lb)
+msnca-0348.html,Ime Udoka,San Antonio Spurs,"198 cm (6'6"")",215
+slam-0225.html,,Los Angeles Lakers,"213 cm (7'0"")",113 kg (250 lb)
+msnca-0067.html,Anthony Parker,Cleveland Cavaliers,"198 cm (6'6"")",210
+espn-0412.html,Armon Johnson,Portland Trail Blazers,"190 cm (6'3"")",88 kg (195 lb)
+slam-0000.html,,Boston Celtics,"196 cm (6'5"")",93 kg (205 lb)
+wiki-0394.html,Channing Thomas Frye,Phoenix Suns,"211 cm (6'11"")",111 kg (245 lb)
+nba-0144.html,Hedo Turkoglu,PHX,"208 cm (6'10"")",100 kg (220 lb)
+usatoday-0357.html,Jawad Williams,Cleveland Cavaliers,"206 cm (6'9"")",225
+foxsports-0322.html,Andre Miller,Portland Trail Blazers,"188 cm (6'2"")",200
+si-0234.html,Craig Smith,Clippers,"201 cm (6'7"")",265
+slam-0226.html,,Los Angeles Lakers,"208 cm (6'10"")",104 kg (230 lb)
+slam-0033.html,,Atlanta Hawks,"193 cm (6'4"")",88 kg (195 lb)
+msnca-0396.html,Jose Calderon,Toronto Raptors,"190 cm (6'3"")",210
+fanhouse-0402.html,Mario Chalmers,Miami Heat,"185 cm (6'1"")",190
+msnca-0381.html,Alonzo Gee,Washington Wizards,"198 cm (6'6"")",219
+si-0408.html,Quinton Ross,Nets,"198 cm (6'6"")",193
+foxsports-0076.html,Luol Deng,Chicago Bulls,"206 cm (6'9"")",220
+slam-0286.html,,Memphis Grizzlies,"185 cm (6'1"")",84 kg (185 lb)
+yahoo-0080.html,Chris Duhon,Orlando Magic,"185 cm (6'1"")",190
+espn-0032.html,Eddy Curry,New York Knicks,"213 cm (7'0"")",134 kg (295 lb)
+usatoday-0222.html,B.J. Mullens,Oklahoma City Thunder,"213 cm (7'0"")",275
+nba-0083.html,Daniel Orton,Team,"208 cm (6'10"")",116 kg (255 lb)
+wiki-0109.html,Terrico White,Detroit Pistons,"196 cm (6'5"")",92 kg (203 lb)
+espn-0060.html,Leandro Barbosa,Toronto Raptors,"190 cm (6'3"")",92 kg (202 lb)
+msnca-0027.html,Rajon Rondo,Boston Celtics,"185 cm (6'1"")",186
+msnca-0030.html,David Andersen,New Orleans Hornets,"211 cm (6'11"")",245
+foxsports-0277.html,Donte Greene,Sacramento Kings,"211 cm (6'11"")",226
+si-0448.html,Ronnie Brewer,Bulls,"201 cm (6'7"")",227
+foxsports-0095.html,Samardo Samuels,Cleveland Cavaliers,"206 cm (6'9"")",260
+yahoo-0346.html,Evan Turner,Philadelphia 76ers,"201 cm (6'7"")",210
+nba-0131.html,Dorell Wright,GSW,"206 cm (6'9"")",93 kg (205 lb)
+nba-0386.html,Brian Scalabrine,CHI,"206 cm (6'9"")",107 kg (235 lb)
+yahoo-0022.html,Anthony Morrow,New Jersey Nets,"196 cm (6'5"")",210
+usatoday-0303.html,Ime Udoka,San Antonio Spurs,"198 cm (6'6"")",215
+nba-0285.html,Greivis Vasquez,MEM,"198 cm (6'6"")",96 kg (211 lb)
+espn-0401.html,Byron Mullens,Oklahoma City Thunder,"213 cm (7'0"")",125 kg (275 lb)
+si-0375.html,Yao Ming,Rockets,"229 cm (7'6"")",310
+nba-0082.html,Jameer Nelson,ORL,"183 cm (6'0"")",86 kg (190 lb)
+yahoo-0147.html,Earl Barron,Portland Trail Blazers,"213 cm (7'0"")",245
+msnca-0234.html,Anthony Tolliver,Minnesota Timberwolves,"206 cm (6'9"")",240
+espn-0176.html,Jonas Jerebko,Detroit Pistons,"208 cm (6'10"")",105 kg (231 lb)
+fanhouse-0153.html,Courtney Lee,Houston Rockets,"196 cm (6'5"")",200
+foxsports-0262.html,Goran Dragic,Phoenix Suns,"190 cm (6'3"")",190
+foxsports-0297.html,J.R. Smith,Denver Nuggets,"198 cm (6'6"")",220
+usatoday-0142.html,Jeremy Lin,Golden State Warriors,"190 cm (6'3"")",200
+slam-0245.html,,Sacramento Kings,"211 cm (6'11"")",113 kg (250 lb)
+fanhouse-0129.html,Kenyon Martin,Denver Nuggets,"206 cm (6'9"")",240
+nba-0173.html,Joel Przybilla,POR,"216 cm (7'1"")",111 kg (245 lb)
+slam-0060.html,,Miami Heat,"206 cm (6'9"")",111 kg (245 lb)
+espn-0040.html,Andy Rautins,New York Knicks,"193 cm (6'4"")",86 kg (190 lb)
+slam-0173.html,,New York Knicks,"203 cm (6'8"")",102 kg (225 lb)
+slam-0360.html,,Chicago Bulls,"190 cm (6'3"")",86 kg (190 lb)
+fanhouse-0280.html,Hakim Warrick,Phoenix Suns,"206 cm (6'9"")",219
+si-0440.html,Luc Richard Mbah a Moute,Bucks,"203 cm (6'8"")",230
+usatoday-0198.html,Craig Smith,Los Angeles Clippers,"201 cm (6'7"")",265
+fanhouse-0444.html,Ben Uzoh,New Jersey Nets,"190 cm (6'3"")",205
+slam-0193.html,,Golden State Warriors,"190 cm (6'3"")",82 kg (180 lb)
+nba-0167.html,Armon Johnson,POR,"190 cm (6'3"")",88 kg (195 lb)
+yahoo-0202.html,Dorell Wright,Golden State Warriors,"206 cm (6'9"")",210
+espn-0413.html,Sean Marks,Portland Trail Blazers,"208 cm (6'10"")",113 kg (250 lb)
+nba-0320.html,Alonzo Gee,WAS,"198 cm (6'6"")",100 kg (220 lb)
+yahoo-0279.html,Chuck Hayes,Houston Rockets,"198 cm (6'6"")",238
+slam-0393.html,,Indiana Pacers,"183 cm (6'0"")",73 kg (160 lb)
+wiki-0156.html,Kwame Brown,Charlotte Bobcats,"211 cm (6'11"")",122 kg (269 lb)
+espn-0144.html,Keith Bogans,Chicago Bulls,"196 cm (6'5"")",98 kg (215 lb)
+slam-0157.html,,Portland Trail Blazers,"198 cm (6'6"")",96 kg (211 lb)
+fanhouse-0334.html,C.J. Miles,Utah Jazz,"198 cm (6'6"")",232
+wiki-0383.html,Derek Fisher,Los Angeles Lakers,"185 cm (6'1"")",95 kg (209 lb)
+si-0067.html,Marvin Williams,Hawks,"206 cm (6'9"")",240
+nba-0383.html,JohnIII Lucas,CHI,"180 cm (5'11"")",75 kg (165 lb)
+yahoo-0400.html,Tracy McGrady,Detroit Pistons,"203 cm (6'8"")",223
+fanhouse-0295.html,Brandon Roy,Portland Trail Blazers,"198 cm (6'6"")",211
+foxsports-0325.html,Joel Przybilla,Portland Trail Blazers,"216 cm (7'1"")",259
+slam-0068.html,,Miami Heat,"221 cm (7'3"")",118 kg (260 lb)
+wiki-0199.html,Andray Blatche,Washington Wizards,"211 cm (6'11"")",118 kg (260 lb)
+nba-0298.html,Earl Watson,UTA,"185 cm (6'1"")",88 kg (195 lb)
+usatoday-0153.html,Brad Miller,Houston Rockets,"213 cm (7'0"")",261
+si-0387.html,Richard Jefferson,Spurs,"201 cm (6'7"")",230
+usatoday-0013.html,Rajon Rondo,Boston Celtics,"185 cm (6'1"")",186
+msnca-0135.html,Chase Budinger,Houston Rockets,"201 cm (6'7"")",218
+fanhouse-0115.html,Dirk Nowitzki,Dallas Mavericks,"213 cm (7'0"")",245
+wiki-0138.html,Larry Sanders,Milwaukee Bucks,"211 cm (6'11"")",107 kg (236 lb)
+wiki-0171.html,Mario Chalmers,Miami Heat,"185 cm (6'1"")",88 kg (194 lb)
+si-0411.html,Terrence Williams,Nets,"198 cm (6'6"")",220
+si-0166.html,Michael Beasley,Timberwolves,"208 cm (6'10"")",230
+foxsports-0234.html,Rasual Butler,Los Angeles Clippers,"201 cm (6'7"")",215
+si-0182.html,Anthony Tolliver,Timberwolves,"206 cm (6'9"")",240
+wiki-0031.html,Eddy Curry,New York Knicks,"213 cm (7'0"")",134 kg (295 lb)
+usatoday-0325.html,Tyreke Evans,Sacramento Kings,"198 cm (6'6"")",220
+si-0386.html,George Hill,Spurs,"188 cm (6'2"")",180
+wiki-0172.html,Erick Dampier,Miami Heat,"211 cm (6'11"")",120 kg (265 lb)
+foxsports-0037.html,Juwan Howard,Miami Heat,"206 cm (6'9"")",250
+yahoo-0176.html,Chauncey Billups,New York Knicks,"190 cm (6'3"")",202
+nba-0205.html,Lance Stephenson,SITES,"196 cm (6'5"")",95 kg (210 lb)
+usatoday-0050.html,Malik Allen,Orlando Magic,"208 cm (6'10"")",255
+usatoday-0054.html,J.J. Redick,Orlando Magic,"193 cm (6'4"")",190
+nba-0124.html,Dan Gadzuric,GSW,"211 cm (6'11"")",109 kg (240 lb)
+espn-0358.html,Kevin Seraphin,Washington Wizards,"206 cm (6'9"")",125 kg (275 lb)
+usatoday-0259.html,Chris Paul,New Orleans Hornets,"183 cm (6'0"")",175
+fanhouse-0284.html,Marcus Camby,Portland Trail Blazers,"211 cm (6'11"")",235
+fanhouse-0385.html,Mike Dunleavy,Indiana Pacers,"206 cm (6'9"")",230
+nba-0110.html,Jodie Meeks,PHI,"193 cm (6'4"")",94 kg (208 lb)
+nba-0120.html,Andris Biedrins,GSW,"213 cm (7'0"")",109 kg (240 lb)
+foxsports-0328.html,Cole Aldrich,Oklahoma City Thunder,"211 cm (6'11"")",245
+msnca-0047.html,Carlos Boozer,Chicago Bulls,"206 cm (6'9"")",266
+msnca-0275.html,Daniel Orton,Orlando Magic,"208 cm (6'10"")",255
+foxsports-0195.html,Andre Iguodala,Philadelphia 76ers,"198 cm (6'6"")",207
+usatoday-0140.html,Jeff Adrien,Golden State Warriors,"201 cm (6'7"")",243
+foxsports-0216.html,Sonny Weems,Toronto Raptors,"198 cm (6'6"")",205
+wiki-0365.html,Brian Joshua Cook,Los Angeles Clippers,"206 cm (6'9"")",113 kg (249 lb)
+si-0082.html,LeBron James,Heat,"203 cm (6'8"")",250
+slam-0149.html,,Portland Trail Blazers,"198 cm (6'6"")",84 kg (185 lb)
+usatoday-0157.html,Ishmael Smith,Houston Rockets,"183 cm (6'0"")",175
+wiki-0098.html,Ben Gordon,Detroit Pistons,"191 cm (6'3"")",91 kg (201 lb)
+espn-0077.html,Rodney Carney,Golden State Warriors,"201 cm (6'7"")",93 kg (205 lb)
+nba-0233.html,James Anderson,SAS,"198 cm (6'6"")",98 kg (215 lb)
+yahoo-0303.html,Sam Young,Memphis Grizzlies,"198 cm (6'6"")",220
+si-0395.html,Jordan Farmar,Nets,"188 cm (6'2"")",180
+slam-0044.html,,Atlanta Hawks,"206 cm (6'9"")",109 kg (240 lb)
+foxsports-0388.html,DeMarre Carroll,Memphis Grizzlies,"203 cm (6'8"")",212
+foxsports-0402.html,Aaron Gray,New Orleans Hornets,"213 cm (7'0"")",270
+nba-0423.html,Raymond Felton,NYK,"185 cm (6'1"")",93 kg (205 lb)
+usatoday-0118.html,Dominique Jones,Dallas Mavericks,"193 cm (6'4"")",215
+yahoo-0381.html,Christian Eyenga,Cleveland Cavaliers,"196 cm (6'5"")",210
+foxsports-0110.html,DaJuan Summers,Detroit Pistons,"203 cm (6'8"")",240
+wiki-0048.html,Jason Alan Kapono,Philadelphia 76ers,"203 cm (6'8"")",98 kg (216 lb)
+msnca-0179.html,Steve Blake,Los Angeles Lakers,"190 cm (6'3"")",172
+slam-0397.html,,Indiana Pacers,"203 cm (6'8"")",95 kg (210 lb)
+nba-0292.html,Al Jefferson,UTA,"208 cm (6'10"")",127 kg (280 lb)
+foxsports-0135.html,Chris Douglas-Roberts,Milwaukee Bucks,"201 cm (6'7"")",210
+espn-0085.html,Reggie Williams,Golden State Warriors,"198 cm (6'6"")",93 kg (205 lb)
+foxsports-0350.html,C.J. Miles,Utah Jazz,"198 cm (6'6"")",232
+nba-0366.html,Brook Lopez,NJN,"213 cm (7'0"")",120 kg (265 lb)
+foxsports-0172.html,Joe Smith,New Jersey Nets,"208 cm (6'10"")",225
+nba-0219.html,Al-Farouq Aminu,LAC,"206 cm (6'9"")",98 kg (215 lb)
+si-0280.html,Jason Richardson,Suns,"198 cm (6'6"")",225
+msnca-0201.html,James Jones,Miami Heat,"203 cm (6'8"")",215
+yahoo-0380.html,Semih Erden,Cleveland Cavaliers,"213 cm (7'0"")",240
+fanhouse-0428.html,John Salmons,Milwaukee Bucks,"198 cm (6'6"")",207
+foxsports-0326.html,Brandon Roy,Portland Trail Blazers,"198 cm (6'6"")",211
+yahoo-0165.html,Devin Harris,Utah Jazz,"190 cm (6'3"")",190
+msnca-0227.html,Wes Johnson,Minnesota Timberwolves,"201 cm (6'7"")",215
+si-0229.html,Ryan Gomes,Clippers,"201 cm (6'7"")",240
+msnca-0049.html,Luol Deng,Chicago Bulls,"206 cm (6'9"")",220
+espn-0323.html,Udonis Haslem,Miami Heat,"203 cm (6'8"")",107 kg (235 lb)
+wiki-0309.html,Dante Cunningham,Portland Trail Blazers,"203 cm (6'8"")",104 kg (229 lb)
+msnca-0355.html,Serge Ibaka,Oklahoma City Thunder,"208 cm (6'10"")",240
+si-0455.html,John Lucas,Bulls,"180 cm (5'11"")",165
+yahoo-0103.html,Arron Afflalo,Denver Nuggets,"196 cm (6'5"")",215
+nba-0163.html,Nicolas Batum,POR,"203 cm (6'8"")",91 kg (200 lb)
+slam-0057.html,,,"203 cm (6'8"")",107 kg (235 lb)
+slam-0031.html,,Atlanta Hawks,"213 cm (7'0"")",116 kg (255 lb)
+usatoday-0045.html,Marcin Gortat,Orlando Magic,"211 cm (6'11"")",240
+slam-0113.html,,Denver Nuggets,"211 cm (6'11"")",113 kg (250 lb)
+nba-0249.html,Steve Blake,LAL,"190 cm (6'3"")",78 kg (172 lb)
+slam-0380.html,,Detroit Pistons,"190 cm (6'3"")",91 kg (200 lb)
+espn-0263.html,Marco Belinelli,New Orleans Hornets,"196 cm (6'5"")",91 kg (200 lb)
+slam-0130.html,,Oklahoma City Thunder,"208 cm (6'10"")",116 kg (255 lb)
+slam-0067.html,,Miami Heat,"206 cm (6'9"")",113 kg (250 lb)
+slam-0141.html,,Oklahoma City Thunder,"201 cm (6'7"")",98 kg (215 lb)
+espn-0243.html,Patrick Patterson,Houston Rockets,"206 cm (6'9"")",107 kg (235 lb)
+si-0120.html,Nick Young,Wizards,"201 cm (6'7"")",210
+si-0018.html,Marquis Daniels,Celtics,"198 cm (6'6"")",200
+msnca-0054.html,Joakim Noah,Chicago Bulls,"211 cm (6'11"")",232
+yahoo-0179.html,Toney Douglas,New York Knicks,"188 cm (6'2"")",185
+yahoo-0196.html,David Lee,Golden State Warriors,"206 cm (6'9"")",250
+nba-0322.html,Josh Howard,Team,"201 cm (6'7"")",95 kg (210 lb)
+foxsports-0150.html,Kevin Garnett,Boston Celtics,"211 cm (6'11"")",253
+usatoday-0138.html,Brandan Wright,Golden State Warriors,"208 cm (6'10"")",220
+nba-0156.html,Patrick Patterson,SITES,"206 cm (6'9"")",107 kg (235 lb)
+msnca-0430.html,Nazr Mohammed,Charlotte Bobcats,"208 cm (6'10"")",250
+espn-0396.html,James Harden,Oklahoma City Thunder,"196 cm (6'5"")",100 kg (220 lb)
+usatoday-0434.html,Andre Iguodala,Philadelphia 76ers,"198 cm (6'6"")",207
+foxsports-0098.html,Jawad Williams,Cleveland Cavaliers,"206 cm (6'9"")",225
+espn-0181.html,Rodney Stuckey,Detroit Pistons,"196 cm (6'5"")",93 kg (205 lb)
+si-0217.html,Amar'e Stoudemire,Knicks,"208 cm (6'10"")",240
+usatoday-0237.html,Theo Ratliff,Los Angeles Lakers,"208 cm (6'10"")",235
+foxsports-0361.html,Tyson Chandler,Dallas Mavericks,"216 cm (7'1"")",235
+slam-0084.html,,Orlando Magic,"193 cm (6'4"")",86 kg (190 lb)
+fanhouse-0159.html,Luis Scola,Houston Rockets,"206 cm (6'9"")",245
+msnca-0411.html,Rudy Gay,Memphis Grizzlies,"203 cm (6'8"")",230
+espn-0044.html,Shawne Williams,New York Knicks,"206 cm (6'9"")",102 kg (225 lb)
+fanhouse-0168.html,Randy Foye,Los Angeles Clippers,"193 cm (6'4"")",213
+fanhouse-0426.html,Luc Richard Mbah a Moute,Milwaukee Bucks,"203 cm (6'8"")",230
+wiki-0154.html,"Darryl Gerard D. J. Augustin, Jr.",Charlotte Bobcats,"183 cm (6'0"")",82 kg (181 lb)
+nba-0271.html,Peja Stojakovic,Team,"208 cm (6'10"")",104 kg (229 lb)
+espn-0318.html,Joel Anthony,Miami Heat,"206 cm (6'9"")",111 kg (245 lb)
+msnca-0022.html,Jermaine O'Neal,Boston Celtics,"211 cm (6'11"")",268
+slam-0338.html,,Toronto Raptors,"213 cm (7'0"")",113 kg (250 lb)
+wiki-0151.html,Etan Thomas,Atlanta Hawks,"208 cm (6'10"")",118 kg (260 lb)
+yahoo-0093.html,Othyus Jeffers,Washington Wizards,"196 cm (6'5"")",210
+yahoo-0041.html,Jeff Teague,Atlanta Hawks,"188 cm (6'2"")",180
+yahoo-0394.html,Will Bynum,Detroit Pistons,"183 cm (6'0"")",185
+espn-0313.html,Dominic McGuire,Charlotte Bobcats,"206 cm (6'9"")",100 kg (220 lb)
+msnca-0391.html,Nick Young,Washington Wizards,"201 cm (6'7"")",210
+usatoday-0334.html,Brook Lopez,New Jersey Nets,"213 cm (7'0"")",265
+usatoday-0058.html,Andrea Bargnani,Toronto Raptors,"213 cm (7'0"")",250
+nba-0055.html,Byron Mullens,OKC,"213 cm (7'0"")",125 kg (275 lb)
+foxsports-0393.html,Xavier Henry,Memphis Grizzlies,"198 cm (6'6"")",220
+foxsports-0047.html,Brandon Bass,Orlando Magic,"203 cm (6'8"")",250
+fanhouse-0332.html,Al Jefferson,Utah Jazz,"208 cm (6'10"")",280
+si-0365.html,Mike Harris,Rockets,"198 cm (6'6"")",240
+usatoday-0286.html,Josh Childress,Phoenix Suns,"203 cm (6'8"")",210
+wiki-0112.html,Terrance Jerod Ford,Indiana Pacers,"183 cm (6'0"")",75 kg (165 lb)
+fanhouse-0244.html,Pops Mensah Bonsu,New Orleans Hornets,"206 cm (6'9"")",235
+slam-0144.html,,Portland Trail Blazers,"211 cm (6'11"")",109 kg (240 lb)
+foxsports-0247.html,Matt Barnes,Los Angeles Lakers,"201 cm (6'7"")",226
+foxsports-0118.html,Jeff Foster,Indiana Pacers,"211 cm (6'11"")",250
+slam-0258.html,,Dallas Mavericks,"201 cm (6'7"")",103 kg (228 lb)
+wiki-0078.html,Taj Jami Gibson,Chicago Bulls,"206 cm (6'9"")",102 kg (225 lb)
+slam-0392.html,,Detroit Pistons,"208 cm (6'10"")",107 kg (235 lb)
+usatoday-0328.html,Beno Udrih,Sacramento Kings,"190 cm (6'3"")",205
+slam-0155.html,,Portland Trail Blazers,"213 cm (7'0"")",129 kg (285 lb)
+foxsports-0026.html,Nazr Mohammed,Charlotte Bobcats,"208 cm (6'10"")",250
+slam-0316.html,,San Antonio Spurs,"188 cm (6'2"")",82 kg (180 lb)
+fanhouse-0337.html,Ronnie Price,Utah Jazz,"188 cm (6'2"")",187
+si-0425.html,Patrick O'Bryant,Raptors,"213 cm (7'0"")",250
+msnca-0339.html,Tim Duncan,San Antonio Spurs,"211 cm (6'11"")",255
+usatoday-0362.html,DeSagana Diop,Charlotte Bobcats,"213 cm (7'0"")",280
+fanhouse-0249.html,Marcus Thornton,New Orleans Hornets,"193 cm (6'4"")",205
+foxsports-0340.html,Thabo Sefolosha,Oklahoma City Thunder,"201 cm (6'7"")",215
+yahoo-0206.html,Shannon Brown,Los Angeles Lakers,"193 cm (6'4"")",210
+yahoo-0076.html,Ryan Anderson,Orlando Magic,"208 cm (6'10"")",240
+fanhouse-0300.html,Tyreke Evans,Sacramento Kings,"198 cm (6'6"")",220
+wiki-0149.html,Pape Sy,Atlanta Hawks,"201 cm (6'7"")",102 kg (225 lb)
+usatoday-0295.html,Antonio McDyess,San Antonio Spurs,"206 cm (6'9"")",245
+espn-0308.html,Boris Diaw,Charlotte Bobcats,"203 cm (6'8"")",107 kg (235 lb)
+foxsports-0342.html,D.J. White,Oklahoma City Thunder,"206 cm (6'9"")",251
+usatoday-0089.html,Andray Blatche,Washington Wizards,"211 cm (6'11"")",260
+slam-0030.html,,Atlanta Hawks,"188 cm (6'2"")",88 kg (195 lb)
+wiki-0147.html,Josh Powell,Atlanta Hawks,"206 cm (6'9"")",109 kg (240 lb)
+wiki-0261.html,Chris Paul,New Orleans Hornets,"183 cm (6'0"")",79 kg (174 lb)
+foxsports-0303.html,Lazar Hayward,Minnesota Timberwolves,"198 cm (6'6"")",225
+espn-0140.html,Jason Thompson,Sacramento Kings,"211 cm (6'11"")",113 kg (250 lb)
+yahoo-0097.html,Hamady N'diaye,Washington Wizards,"213 cm (7'0"")",235
+espn-0006.html,Luke Harangody,Boston Celtics,"201 cm (6'7"")",114 kg (251 lb)
+yahoo-0218.html,Al-Farouq Aminu,Los Angeles Clippers,"206 cm (6'9"")",215
+espn-0409.html,Marcus Camby,Portland Trail Blazers,"211 cm (6'11"")",107 kg (235 lb)
+slam-0265.html,,Dallas Mavericks,"208 cm (6'10"")",109 kg (240 lb)
+slam-0243.html,,Sacramento Kings,"206 cm (6'9"")",102 kg (225 lb)
+yahoo-0249.html,Marquis Daniels,Sacramento Kings,"198 cm (6'6"")",200
+foxsports-0194.html,Jrue Holiday,Philadelphia 76ers,"193 cm (6'4"")",180
+wiki-0419.html,Nenad Krstić,Oklahoma City Thunder,"213 cm (7'0"")",118 kg (260 lb)
+yahoo-0377.html,Kurt Thomas,Chicago Bulls,"206 cm (6'9"")",230
+si-0015.html,Thaddeus Young,76ers,"203 cm (6'8"")",220
+msnca-0110.html,Greg Monroe,Detroit Pistons,"211 cm (6'11"")",253
+usatoday-0032.html,Jeff Foster,Indiana Pacers,"211 cm (6'11"")",250
+msnca-0186.html,Pau Gasol,Los Angeles Lakers,"213 cm (7'0"")",250
+si-0363.html,Aaron Brooks,Rockets,"183 cm (6'0"")",161
+espn-0229.html,Dirk Nowitzki,Dallas Mavericks,"213 cm (7'0"")",111 kg (245 lb)
+espn-0226.html,Ian Mahinmi,Dallas Mavericks,"211 cm (6'11"")",104 kg (230 lb)
+fanhouse-0219.html,Maurice Ager,Minnesota Timberwolves,"196 cm (6'5"")",212
+foxsports-0358.html,Rodrigue Beaubois,Dallas Mavericks,"188 cm (6'2"")",182
+foxsports-0298.html,Shelden Williams,Denver Nuggets,"206 cm (6'9"")",250
+usatoday-0361.html,Christian Eyenga,Cleveland Cavaliers,"196 cm (6'5"")",210
+slam-0077.html,,Orlando Magic,"198 cm (6'6"")",100 kg (220 lb)
+nba-0394.html,Willie Green,NOH,"190 cm (6'3"")",91 kg (201 lb)
+espn-0165.html,Anthony Parker,Cleveland Cavaliers,"198 cm (6'6"")",98 kg (215 lb)
+wiki-0000.html,Ray Allen,Boston Celtics,"196 cm (6'5"")",93 kg (205 lb)
+fanhouse-0081.html,Reggie Evans,Toronto Raptors,"203 cm (6'8"")",245
+espn-0424.html,Kyrylo Fesenko,Utah Jazz,"216 cm (7'1"")",127 kg (280 lb)
+msnca-0229.html,Kevin Love,Minnesota Timberwolves,"208 cm (6'10"")",260
+msnca-0075.html,Jose Juan Barea,Dallas Mavericks,"183 cm (6'0"")",175
+nba-0302.html,Chris Bosh,MIA,"211 cm (6'11"")",107 kg (235 lb)
+si-0129.html,C.J. Miles,Jazz,"198 cm (6'6"")",232
+yahoo-0364.html,Omer Asik,Chicago Bulls,"213 cm (7'0"")",255
+fanhouse-0195.html,Kobe Bryant,Los Angeles Lakers,"198 cm (6'6"")",205
+wiki-0215.html,Brian Cardinal,Dallas Mavericks,"203 cm (6'8"")",111 kg (245 lb)
+foxsports-0410.html,Jason Smith,New Orleans Hornets,"213 cm (7'0"")",240
+slam-0096.html,,Washington Wizards,"213 cm (7'0"")",114 kg (252 lb)
+slam-0351.html,,Chicago Bulls,"196 cm (6'5"")",98 kg (215 lb)
+nba-0342.html,Sebastian Telfair,Team,"183 cm (6'0"")",79 kg (175 lb)
+fanhouse-0032.html,Eddy Curry,New York Knicks,"213 cm (7'0"")",295
+usatoday-0306.html,Al Jefferson,Utah Jazz,"208 cm (6'10"")",280
+fanhouse-0240.html,Aaron Gray,New Orleans Hornets,"213 cm (7'0"")",270
+espn-0309.html,DeSagana Diop,Charlotte Bobcats,"213 cm (7'0"")",127 kg (280 lb)
+wiki-0027.html,Joe Smith,New Jersey Nets,"208 cm (6'10"")",102 kg (225 lb)
+msnca-0131.html,Brandan Wright,Golden State Warriors,"208 cm (6'10"")",220
+msnca-0280.html,Tony Battie,Philadelphia 76ers,"211 cm (6'11"")",240
+usatoday-0356.html,Joey Graham,Cleveland Cavaliers,"201 cm (6'7"")",225
+foxsports-0209.html,Ed Davis,Toronto Raptors,"208 cm (6'10"")",215
+foxsports-0065.html,Yi Jianlian,Washington Wizards,"213 cm (7'0"")",250
+yahoo-0111.html,Nene Hilario,Denver Nuggets,"211 cm (6'11"")",250
+slam-0143.html,,Oklahoma City Thunder,"206 cm (6'9"")",114 kg (251 lb)
+espn-0232.html,Shane Battier,Houston Rockets,"203 cm (6'8"")",100 kg (220 lb)
+espn-0001.html,Avery Bradley,Boston Celtics,"188 cm (6'2"")",82 kg (180 lb)
+nba-0183.html,Jermaine O'Neal,BOS,"211 cm (6'11"")",116 kg (255 lb)
+foxsports-0097.html,Anderson Varejao,Cleveland Cavaliers,"211 cm (6'11"")",260
+msnca-0007.html,Zaza Pachulia,Atlanta Hawks,"211 cm (6'11"")",275
+msnca-0332.html,Carl Landry,Sacramento Kings,"206 cm (6'9"")",248
+espn-0393.html,Daequan Cook,Oklahoma City Thunder,"196 cm (6'5"")",95 kg (210 lb)
+msnca-0126.html,David Lee,Golden State Warriors,"206 cm (6'9"")",250
+si-0495.html,Magnum Rolle,Thunder,"211 cm (6'11"")",225
+msnca-0427.html,Stephen Jackson,Charlotte Bobcats,"203 cm (6'8"")",215
+espn-0171.html,Mo Williams,Cavaliers,"185 cm (6'1"")",88 kg (195 lb)
+fanhouse-0424.html,Brandon Jennings,Milwaukee Bucks,"185 cm (6'1"")",169
+usatoday-0332.html,Troy Murphy,New Jersey Nets,"211 cm (6'11"")",245
+usatoday-0047.html,Rashard Lewis,Orlando Magic,"208 cm (6'10"")",230
+nba-0408.html,J.J. Hickson,CLE,"206 cm (6'9"")",110 kg (242 lb)
+slam-0335.html,,Philadelphia 76ers,"185 cm (6'1"")",79 kg (175 lb)
+si-0462.html,Kurt Thomas,Bulls,"206 cm (6'9"")",230
+si-0344.html,Jose Juan Barea,Mavericks,"183 cm (6'0"")",175
+wiki-0007.html,Jermaine O'Neal,Boston Celtics,"211 cm (6'11"")",116 kg (256 lb)
+nba-0056.html,Morris Peterson,OKC,"201 cm (6'7"")",100 kg (220 lb)
+yahoo-0314.html,Emeka Okafor,New Orleans Hornets,"208 cm (6'10"")",255
+slam-0047.html,,,"211 cm (6'11"")",122 kg (270 lb)
+si-0210.html,Danilo Gallinari,Knicks,"208 cm (6'10"")",225
+msnca-0352.html,Kevin Durant,Oklahoma City Thunder,"206 cm (6'9"")",230
+espn-0287.html,Ime Udoka,San Antonio Spurs,"196 cm (6'5"")",100 kg (220 lb)
+fanhouse-0105.html,Rodrigue Beaubois,Dallas Mavericks,"188 cm (6'2"")",182
+si-0116.html,Hamady N'diaye,Wizards,"213 cm (7'0"")",235
+slam-0342.html,,Toronto Raptors,"201 cm (6'7"")",100 kg (220 lb)
+yahoo-0169.html,C.J. Miles,Utah Jazz,"198 cm (6'6"")",232
+msnca-0043.html,Marcus Thornton,New Orleans Hornets,"193 cm (6'4"")",205
+foxsports-0053.html,Jameer Nelson,Orlando Magic,"183 cm (6'0"")",190
+foxsports-0307.html,Darko Milicic,Minnesota Timberwolves,"213 cm (7'0"")",275
+foxsports-0386.html,Tony Allen,Memphis Grizzlies,"193 cm (6'4"")",213
+nba-0270.html,Linas Kleiza,TOR,"203 cm (6'8"")",111 kg (245 lb)
+yahoo-0361.html,Linas Kleiza,Toronto Raptors,"203 cm (6'8"")",245
+si-0378.html,Ishmael Smith,Rockets,"183 cm (6'0"")",175
+msnca-0254.html,Toney Douglas,New York Knicks,"188 cm (6'2"")",185
+si-0162.html,Morris Peterson,Thunder,"201 cm (6'7"")",220
+fanhouse-0169.html,Ryan Gomes,Los Angeles Clippers,"201 cm (6'7"")",240
+usatoday-0094.html,Kevin Palmer,Washington Wizards,"198 cm (6'6"")",205
+yahoo-0054.html,Dominic McGuire,Charlotte Bobcats,"206 cm (6'9"")",235
+nba-0217.html,Beno Udrih,SAC,"190 cm (6'3"")",93 kg (205 lb)
+fanhouse-0384.html,Darren Collison,Indiana Pacers,"183 cm (6'0"")",160
+espn-0275.html,James Anderson,San Antonio Spurs,"198 cm (6'6"")",98 kg (215 lb)
+usatoday-0329.html,Francisco Garcia,Sacramento Kings,"201 cm (6'7"")",195
+yahoo-0310.html,Willie Green,New Orleans Hornets,"190 cm (6'3"")",201
+yahoo-0429.html,Chris Douglas-Roberts,Milwaukee Bucks,"201 cm (6'7"")",210
+fanhouse-0069.html,Marreese Speights,Philadelphia 76ers,"208 cm (6'10"")",245
+wiki-0238.html,Yao Ming,Houston Rockets,"229 cm (7'6"")",141 kg (311 lb)
+usatoday-0007.html,Ray Allen,Boston Celtics,"196 cm (6'5"")",205
+foxsports-0265.html,Grant Hill,Phoenix Suns,"203 cm (6'8"")",225
+slam-0375.html,,Cleveland Cavaliers,"211 cm (6'11"")",118 kg (260 lb)
+nba-0037.html,Dominique Jones,DAL,"196 cm (6'5"")",98 kg (215 lb)
+slam-0334.html,,Philadelphia 76ers,"201 cm (6'7"")",93 kg (205 lb)
+msnca-0328.html,Donte Greene,Sacramento Kings,"211 cm (6'11"")",226
+fanhouse-0341.html,Keith Bogans,Chicago Bulls,"196 cm (6'5"")",215
+nba-0162.html,Luke Babbitt,Team,"206 cm (6'9"")",102 kg (225 lb)
+slam-0204.html,,,"201 cm (6'7"")",93 kg (205 lb)
+msnca-0121.html,Andris Biedrins,Golden State Warriors,"213 cm (7'0"")",240
+slam-0358.html,,Chicago Bulls,"180 cm (5'11"")",75 kg (165 lb)
+wiki-0207.html,Kevin Seraphin,Washington Wizards,"206 cm (6'9"")",120 kg (265 lb)
+wiki-0150.html,Jeff Teague,Atlanta Hawks,"188 cm (6'2"")",82 kg (181 lb)
+wiki-0249.html,Greivis Vasquez,Memphis Grizzlies,"198 cm (6'6"")",91 kg (201 lb)
+usatoday-0403.html,Rodney Stuckey,Detroit Pistons,"196 cm (6'5"")",205
+espn-0346.html,Jason Williams,Orlando Magic,"185 cm (6'1"")",82 kg (180 lb)
+slam-0029.html,,,"198 cm (6'6"")",100 kg (220 lb)
+wiki-0073.html,Luol Michael Deng,Chicago Bulls,"206 cm (6'9"")",100 kg (220 lb)
+usatoday-0197.html,Al-Farouq Aminu,Los Angeles Clippers,"206 cm (6'9"")",215
+yahoo-0242.html,Steve Nash,Phoenix Suns,"190 cm (6'3"")",178
+si-0410.html,Ben Uzoh,Nets,"190 cm (6'3"")",205
+wiki-0344.html,Ronnie Price,Utah Jazz,"188 cm (6'2"")",86 kg (190 lb)
+msnca-0066.html,Jamario Moon,Cleveland Cavaliers,"203 cm (6'8"")",205
+slam-0353.html,,Chicago Bulls,"201 cm (6'7"")",103 kg (227 lb)
+si-0371.html,Kyle Lowry,Rockets,"183 cm (6'0"")",205
+slam-0293.html,,Memphis Grizzlies,"221 cm (7'3"")",119 kg (263 lb)
+usatoday-0187.html,Maurice Evans,Atlanta Hawks,"196 cm (6'5"")",220
+nba-0278.html,Marc Gasol,MEM,"216 cm (7'1"")",120 kg (265 lb)
+yahoo-0425.html,Earl Boykins,Milwaukee Bucks,"165 cm (5'5"")",135
+espn-0301.html,Damien Wilkins,Atlanta Hawks,"198 cm (6'6"")",102 kg (225 lb)
+wiki-0293.html,Wayne Robert Ellington Jr.,Minnesota Timberwolves,"196 cm (6'5"")",92 kg (203 lb)
+nba-0043.html,DeShawn Stevenson,DAL,"196 cm (6'5"")",99 kg (218 lb)
+fanhouse-0434.html,Devin Harris,New Jersey Nets,"190 cm (6'3"")",190
+msnca-0202.html,Jamaal Magloire,Miami Heat,"211 cm (6'11"")",255
+yahoo-0142.html,Thabo Sefolosha,Oklahoma City Thunder,"201 cm (6'7"")",215
+si-0249.html,Marcus Landry,Celtics,"201 cm (6'7"")",230
+fanhouse-0021.html,Luke Harangody,Boston Celtics,"203 cm (6'8"")",246
+msnca-0326.html,Tyreke Evans,Sacramento Kings,"198 cm (6'6"")",220
+espn-0162.html,Ryan Hollins,Cleveland Cavaliers,"213 cm (7'0"")",109 kg (240 lb)
+foxsports-0264.html,Channing Frye,Phoenix Suns,"211 cm (6'11"")",245
+usatoday-0417.html,Mario Chalmers,Miami Heat,"185 cm (6'1"")",190
+foxsports-0324.html,Greg Oden,Portland Trail Blazers,"213 cm (7'0"")",285
+fanhouse-0375.html,Tracy McGrady,Detroit Pistons,"203 cm (6'8"")",223
+nba-0239.html,Richard Jefferson,SAS,"201 cm (6'7"")",104 kg (230 lb)
+slam-0224.html,,Los Angeles Lakers,"185 cm (6'1"")",95 kg (210 lb)
+si-0257.html,Kobe Bryant,Lakers,"198 cm (6'6"")",205
+fanhouse-0178.html,Kwame Brown,Charlotte Bobcats,"211 cm (6'11"")",270
+foxsports-0321.html,Wesley Matthews,Portland Trail Blazers,"196 cm (6'5"")",200
+si-0021.html,Michael Finley,Celtics,"201 cm (6'7"")",225
+msnca-0124.html,Monta Ellis,Golden State Warriors,"190 cm (6'3"")",180
+slam-0179.html,,New York Knicks,"196 cm (6'5"")",93 kg (205 lb)
+wiki-0066.html,Predrag Stojaković,Toronto Raptors,"208 cm (6'10"")",104 kg (229 lb)
+nba-0102.html,Chris Wilcox,DET,"208 cm (6'10"")",107 kg (235 lb)
+si-0236.html,Willie Warren,Clippers,"193 cm (6'4"")",205
+espn-0119.html,Goran Dragic,Phoenix Suns,"190 cm (6'3"")",86 kg (190 lb)
+wiki-0043.html,Tony Battie,Philadelphia 76ers,"211 cm (6'11"")",109 kg (240 lb)
+yahoo-0291.html,Darrell Arthur,Memphis Grizzlies,"206 cm (6'9"")",235
+slam-0013.html,,Boston Celtics,"196 cm (6'5"")",95 kg (209 lb)
+nba-0352.html,Gerald Henderson,CHA,"193 cm (6'4"")",98 kg (215 lb)
+slam-0241.html,,Phoenix Suns,"208 cm (6'10"")",100 kg (220 lb)
+usatoday-0324.html,Darnell Jackson,Sacramento Kings,"206 cm (6'9"")",253
+nba-0000.html,Mike Bibby,ATL,"188 cm (6'2"")",88 kg (195 lb)
+espn-0311.html,Stephen Jackson,Charlotte Bobcats,"203 cm (6'8"")",98 kg (215 lb)
+foxsports-0255.html,Pau Gasol,Los Angeles Lakers,"213 cm (7'0"")",250
+yahoo-0140.html,Kendrick Perkins,Oklahoma City Thunder,"208 cm (6'10"")",275
+slam-0208.html,,,"193 cm (6'4"")",97 kg (213 lb)
+si-0361.html,Antonio Anderson,Thunder,"198 cm (6'6"")",214
+msnca-0044.html,David West,New Orleans Hornets,"206 cm (6'9"")",240
+yahoo-0401.html,Greg Monroe,Detroit Pistons,"211 cm (6'11"")",253
+fanhouse-0433.html,Stephen Graham,New Jersey Nets,"198 cm (6'6"")",215
+nba-0038.html,Jason Kidd,DAL,"193 cm (6'4"")",95 kg (210 lb)
+si-0014.html,Louis Williams,76ers,"185 cm (6'1"")",175
+msnca-0088.html,Jason Terry,Dallas Mavericks,"188 cm (6'2"")",180
+si-0134.html,Deron Williams,Jazz,"190 cm (6'3"")",207
+si-0320.html,Greivis Vasquez,Grizzlies,"198 cm (6'6"")",211
+espn-0345.html,Quentin Richardson,Orlando Magic,"198 cm (6'6"")",103 kg (228 lb)
+msnca-0408.html,DeMarre Carroll,Memphis Grizzlies,"203 cm (6'8"")",212
+yahoo-0049.html,Boris Diaw,Charlotte Bobcats,"203 cm (6'8"")",245
+si-0328.html,Willie Green,Hornets,"190 cm (6'3"")",201
+nba-0335.html,Lazar Hayward,Team,"198 cm (6'6"")",102 kg (225 lb)
+wiki-0385.html,Lamar Joseph Odom,Los Angeles Lakers,"208 cm (6'10"")",104 kg (229 lb)
+si-0198.html,Jeff Pendergraph,Trail Blazers,"206 cm (6'9"")",240
+espn-0167.html,Samardo Samuels,Cleveland Cavaliers,"206 cm (6'9"")",118 kg (260 lb)
+yahoo-0155.html,Patty Mills,Portland Trail Blazers,"183 cm (6'0"")",185
+fanhouse-0367.html,Mo Williams,Cleveland Cavaliers,"185 cm (6'1"")",195
+fanhouse-0298.html,DeMarcus Cousins,Sacramento Kings,"211 cm (6'11"")",270
+nba-0373.html,Ben Uzoh,NJN,"190 cm (6'3"")",93 kg (205 lb)
+fanhouse-0054.html,Daniel Orton,Orlando Magic,"208 cm (6'10"")",255
+slam-0150.html,,Portland Trail Blazers,"190 cm (6'3"")",88 kg (195 lb)
+fanhouse-0302.html,Donte Greene,Sacramento Kings,"211 cm (6'11"")",226
+si-0238.html,DeMarcus Cousins,Kings,"211 cm (6'11"")",270
+msnca-0369.html,Al Jefferson,Utah Jazz,"208 cm (6'10"")",280
+foxsports-0160.html,Jordan Farmar,New Jersey Nets,"188 cm (6'2"")",180
+yahoo-0053.html,Shaun Livingston,Charlotte Bobcats,"201 cm (6'7"")",190
+nba-0052.html,Royal Ivey,OKC,"193 cm (6'4"")",98 kg (215 lb)
+slam-0171.html,,Utah Jazz,"190 cm (6'3"")",95 kg (209 lb)
+slam-0014.html,,Boston Celtics,"190 cm (6'3"")",82 kg (180 lb)
+foxsports-0149.html,Semih Erden,Boston Celtics,"213 cm (7'0"")",240
+si-0121.html,Raja Bell,Jazz,"196 cm (6'5"")",205
+usatoday-0090.html,Hilton Armstrong,Washington Wizards,"211 cm (6'11"")",235
+msnca-0238.html,Stephen Graham,New Jersey Nets,"198 cm (6'6"")",215
+nba-0197.html,Tyler Hansbrough,IND,"206 cm (6'9"")",113 kg (250 lb)
+espn-0097.html,Blake Griffin,Los Angeles Clippers,"208 cm (6'10"")",114 kg (251 lb)
+espn-0057.html,Lou Williams,Philadelphia 76ers,"185 cm (6'1"")",79 kg (175 lb)
+fanhouse-0437.html,Brook Lopez,New Jersey Nets,"213 cm (7'0"")",265
+usatoday-0185.html,Josh Smith,Atlanta Hawks,"206 cm (6'9"")",240
+wiki-0030.html,Wilson Chandler,New York Knicks,"203 cm (6'8"")",100 kg (220 lb)
+msnca-0334.html,Beno Udrih,Sacramento Kings,"190 cm (6'3"")",205
+si-0112.html,Yi Jianlian,Wizards,"213 cm (7'0"")",250
+espn-0240.html,Kevin Martin,Houston Rockets,"201 cm (6'7"")",84 kg (185 lb)
+wiki-0028.html,Terrence Deshon Williams,New Jersey Nets,"198 cm (6'6"")",100 kg (220 lb)
+fanhouse-0022.html,Jermaine O'Neal,Boston Celtics,"211 cm (6'11"")",268
+si-0213.html,Timofey Mozgov,Knicks,"216 cm (7'1"")",250
+espn-0022.html,Anthony Morrow,New Jersey Nets,"196 cm (6'5"")",95 kg (210 lb)
+slam-0042.html,,Atlanta Hawks,"208 cm (6'10"")",118 kg (260 lb)
+msnca-0089.html,Arron Afflalo,Denver Nuggets,"196 cm (6'5"")",215
+espn-0095.html,Ryan Gomes,Los Angeles Clippers,"201 cm (6'7"")",111 kg (245 lb)
+yahoo-0042.html,Etan Thomas,Atlanta Hawks,"208 cm (6'10"")",260
+usatoday-0270.html,Luke Babbitt,Portland Trail Blazers,"206 cm (6'9"")",217
+usatoday-0287.html,Goran Dragic,Phoenix Suns,"190 cm (6'3"")",190
+si-0106.html,Andray Blatche,Wizards,"211 cm (6'11"")",260
+fanhouse-0051.html,Dwight Howard,Orlando Magic,"211 cm (6'11"")",265
+foxsports-0015.html,D.J. Augustin,Charlotte Bobcats,"183 cm (6'0"")",180
+wiki-0146.html,Zaza Pachulia,Atlanta Hawks,"211 cm (6'11"")",127 kg (280 lb)
+si-0316.html,Zach Randolph,Grizzlies,"206 cm (6'9"")",260
+usatoday-0067.html,Linas Kleiza,Toronto Raptors,"203 cm (6'8"")",245
+si-0367.html,Jordan Hill,Rockets,"208 cm (6'10"")",235
+msnca-0358.html,Eric Maynor,Oklahoma City Thunder,"190 cm (6'3"")",170
+slam-0369.html,,Cleveland Cavaliers,"206 cm (6'9"")",107 kg (235 lb)
+foxsports-0167.html,Anthony Morrow,New Jersey Nets,"196 cm (6'5"")",210
+msnca-0225.html,Sundiata Gaines,Utah Jazz,"185 cm (6'1"")",195
+si-0108.html,Mardy Collins,Clippers,"198 cm (6'6"")",220
+msnca-0153.html,Danny Granger,Indiana Pacers,"206 cm (6'9"")",228
+fanhouse-0392.html,Solomon Jones,Indiana Pacers,"208 cm (6'10"")",245
+usatoday-0336.html,Kris Humphries,New Jersey Nets,"206 cm (6'9"")",235
+espn-0131.html,DeMarcus Cousins,Sacramento Kings,"211 cm (6'11"")",122 kg (270 lb)
+msnca-0058.html,C.J. Watson,Chicago Bulls,"188 cm (6'2"")",175
+wiki-0175.html,Juwan Antonio Howard,Miami Heat,"206 cm (6'9"")",115 kg (254 lb)
+foxsports-0370.html,Jason Terry,Dallas Mavericks,"188 cm (6'2"")",180
+foxsports-0420.html,Antonio McDyess,San Antonio Spurs,"206 cm (6'9"")",245
+nba-0107.html,Jrue Holiday,PHI,"193 cm (6'4"")",82 kg (180 lb)
+fanhouse-0002.html,Jamal Crawford,Atlanta Hawks,"196 cm (6'5"")",200
+fanhouse-0135.html,Andris Biedrins,Golden State Warriors,"213 cm (7'0"")",240
+wiki-0158.html,Sherron Marlon Collins,Charlotte Bobcats,"180 cm (5'11"")",98 kg (216 lb)
+nba-0070.html,Kenyon Martin,Team,"206 cm (6'9"")",109 kg (240 lb)
+wiki-0369.html,Eric Gordon,Los Angeles Clippers,"191 cm (6'3"")",101 kg (223 lb)
+nba-0129.html,Reggie Williams,GSW,"198 cm (6'6"")",93 kg (205 lb)
+foxsports-0058.html,Jason Williams,Orlando Magic,"185 cm (6'1"")",190
+yahoo-0217.html,Luke Walton,Los Angeles Lakers,"203 cm (6'8"")",235
+yahoo-0119.html,Jonny Flynn,Minnesota Timberwolves,"183 cm (6'0"")",195
+msnca-0069.html,Samardo Samuels,Cleveland Cavaliers,"206 cm (6'9"")",260
+fanhouse-0258.html,Royal Ivey,Oklahoma City Thunder,"193 cm (6'4"")",215
+si-0175.html,Kevin Love,Timberwolves,"208 cm (6'10"")",260
+si-0471.html,Antawn Jamison,Cavaliers,"206 cm (6'9"")",235
+fanhouse-0209.html,Marc Gasol,Memphis Grizzlies,"216 cm (7'1"")",265
+usatoday-0425.html,Elton Brand,Philadelphia 76ers,"206 cm (6'9"")",254
+fanhouse-0001.html,Jason Collins,Atlanta Hawks,"213 cm (7'0"")",265
+yahoo-0283.html,Kevin Martin,Houston Rockets,"201 cm (6'7"")",185
+usatoday-0018.html,Brian Scalabrine,Chicago Bulls,"206 cm (6'9"")",235
+espn-0047.html,Elton Brand,Philadelphia 76ers,"206 cm (6'9"")",115 kg (254 lb)
+wiki-0283.html,Melvin Anderson Ely,Denver Nuggets,"208 cm (6'10"")",118 kg (260 lb)
+msnca-0118.html,Jeff Adrien,Golden State Warriors,"201 cm (6'7"")",243
+fanhouse-0439.html,Troy Murphy,New Jersey Nets,"211 cm (6'11"")",245
+yahoo-0267.html,Dominique Jones,Dallas Mavericks,"193 cm (6'4"")",215
+usatoday-0435.html,Jason Kapono,Philadelphia 76ers,"203 cm (6'8"")",215
+espn-0222.html,Tyson Chandler,Dallas Mavericks,"216 cm (7'1"")",107 kg (235 lb)
+nba-0229.html,DeAndre Jordan,LAC,"211 cm (6'11"")",120 kg (265 lb)
+usatoday-0217.html,O.J. Mayo,Memphis Grizzlies,"193 cm (6'4"")",210
+si-0188.html,Dante Cunningham,Trail Blazers,"203 cm (6'8"")",227
+espn-0213.html,Michael Redd,Milwaukee Bucks,"198 cm (6'6"")",98 kg (215 lb)
+fanhouse-0416.html,Earl Boykins,Milwaukee Bucks,"165 cm (5'5"")",135
+msnca-0148.html,Darren Collison,Indiana Pacers,"183 cm (6'0"")",160
+espn-0096.html,Eric Gordon,Los Angeles Clippers,"190 cm (6'3"")",98 kg (215 lb)
+foxsports-0415.html,Matt Bonner,San Antonio Spurs,"208 cm (6'10"")",235
+yahoo-0383.html,Daniel Gibson,Cleveland Cavaliers,"188 cm (6'2"")",200
+foxsports-0210.html,DeMar DeRozan,Toronto Raptors,"201 cm (6'7"")",220
+msnca-0267.html,Ryan Anderson,Orlando Magic,"208 cm (6'10"")",240
+si-0319.html,Jamaal Tinsley,Grizzlies,"190 cm (6'3"")",185
+slam-0291.html,,Memphis Grizzlies,"193 cm (6'4"")",95 kg (210 lb)
+espn-0139.html,Carl Landry,Sacramento Kings,"206 cm (6'9"")",112 kg (248 lb)
+nba-0179.html,Glen Davis,BOS,"206 cm (6'9"")",131 kg (289 lb)
+espn-0260.html,David Andersen,New Orleans Hornets,"211 cm (6'11"")",112 kg (247 lb)
+usatoday-0297.html,DeJuan Blair,San Antonio Spurs,"203 cm (6'8"")",270
+nba-0175.html,Elliot Williams,SITES,"196 cm (6'5"")",82 kg (180 lb)
+si-0038.html,Matt Carroll,Bobcats,"198 cm (6'6"")",212
+wiki-0268.html,Tim Duncan,San Antonio Spurs,"211 cm (6'11"")",118 kg (260 lb)
+si-0314.html,Tre Kelley,Thunder,"183 cm (6'0"")",188
+fanhouse-0242.html,Jarrett Jack,New Orleans Hornets,"190 cm (6'3"")",200
+msnca-0237.html,Derrick Favors,New Jersey Nets,"208 cm (6'10"")",246
+msnca-0205.html,Dwyane Wade,Miami Heat,"193 cm (6'4"")",220
+usatoday-0296.html,Tim Duncan,San Antonio Spurs,"211 cm (6'11"")",255
+wiki-0414.html,Leon Powe,Cleveland Cavaliers,"203 cm (6'8"")",109 kg (240 lb)
+msnca-0002.html,Jamal Crawford,Atlanta Hawks,"196 cm (6'5"")",200
+wiki-0143.html,Jordan Crawford,Atlanta Hawks,"193 cm (6'4"")",88 kg (194 lb)
+yahoo-0393.html,Anderson Varejao,Cleveland Cavaliers,"211 cm (6'11"")",260
+msnca-0331.html,Pooh Jeter,Sacramento Kings,"180 cm (5'11"")",175
+espn-0194.html,Roy Hibbert,Indiana Pacers,"218 cm (7'2"")",126 kg (278 lb)
+yahoo-0004.html,Kevin Garnett,Boston Celtics,"211 cm (6'11"")",253
+yahoo-0116.html,J.R. Smith,Denver Nuggets,"198 cm (6'6"")",220
+usatoday-0365.html,Kwame Brown,Charlotte Bobcats,"211 cm (6'11"")",270
+wiki-0107.html,Charlie Villanueva,Detroit Pistons,"211 cm (6'11"")",109 kg (240 lb)
+fanhouse-0421.html,Drew Gooden,Milwaukee Bucks,"208 cm (6'10"")",250
+msnca-0062.html,Manny Harris,Cleveland Cavaliers,"196 cm (6'5"")",192
+espn-0395.html,Jeff Green,Oklahoma City Thunder,"206 cm (6'9"")",107 kg (235 lb)
+nba-0422.html,Toney Douglas,NYK,"188 cm (6'2"")",84 kg (185 lb)
+msnca-0060.html,Daniel Gibson,Cleveland Cavaliers,"188 cm (6'2"")",200
+yahoo-0090.html,Jordan Crawford,Washington Wizards,"193 cm (6'4"")",195
+usatoday-0409.html,Udonis Haslem,Miami Heat,"203 cm (6'8"")",235
+fanhouse-0208.html,Mike Conley,Memphis Grizzlies,"185 cm (6'1"")",185
+msnca-0354.html,James Harden,Oklahoma City Thunder,"196 cm (6'5"")",220
+espn-0355.html,Cartier Martin,Washington Wizards,"201 cm (6'7"")",100 kg (220 lb)
+espn-0299.html,Jeff Teague,Atlanta Hawks,"188 cm (6'2"")",82 kg (180 lb)
+wiki-0352.html,Stephen Curry,Golden State Warriors,"191 cm (6'3"")",84 kg (185 lb)
+nba-0010.html,Pape Sy,Team,"201 cm (6'7"")",102 kg (225 lb)
+nba-0002.html,Jamal Crawford,ATL,"196 cm (6'5"")",91 kg (200 lb)

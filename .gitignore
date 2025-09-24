@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Data & Artifacts (large)
+datasets/*/html/
+datasets/*/raw_html/
+datasets/*/raw_html_zips/*.tmp
+work/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.tar
+*.tar.*
+*.zip
+*.7z
+*.zst
+*.gz
+
+# Results caches (keep CSV summaries only)
+results/**/tmp/
+results/**/logs/

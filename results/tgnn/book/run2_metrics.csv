@@ -1,0 +1,2 @@
+domain,pages,extracted,tp,fp,fn,precision,recall,f1
+book,2999,2720,2441,279,0,89.74,100.0,94.59

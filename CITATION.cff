@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: >-
+  If you use this repository or its benchmark in your research, please cite the
+  following work.
+title: "Topology-Aware Graph Neural Networks + BERT for Multi-Domain Web Information Extraction"
+authors:
+  - family-names: Truong
+    given-names: Vinh
+version: "1.0.0"
+date-released: 2025-09-24
+repository-code: "https://github.com/truongbavinh/swde-web-ie-tgnn"
+type: software
+abstract: >-
+  This repository provides a reproducible benchmark for Web Information Extraction (IE) on the public SWDE
+  dataset, including end-to-end pipelines for BIO labeling, BERT features, graph construction, TGNN training,
+  and baselines (GCN+BERT, Llama-3.1-8B, Mistral-7B).
+preferred-citation:
+  type: article
+  title: "Topology-Aware Graph Neural Networks + BERT for Multi-Domain Web Information Extraction"
+  authors:
+    - family-names: Truong
+      given-names: Vinh
+  year: 2025
+  journal: "Under review"
