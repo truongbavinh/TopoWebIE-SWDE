@@ -55,7 +55,7 @@ huggingface-cli login
 Then download any file from the dataset hub release assets:
 ```bash
 # Example: using 'hf_hub_download' from Python REPL
-python -c "from huggingface_hub import hf_hub_download as d; print(d('vinhvinhit/web-ie-raw-html', filename='swde/auto.zip', repo_type='dataset'))"
+python -c "from huggingface_hub import hf_hub_download as d; print(d('vinhvinhit/web-ie-raw-html', filename='auto.zip', repo_type='dataset'))"
 ```
 
 > If your environment is headless (e.g., server), pass the token via env var:  
@@ -79,7 +79,7 @@ artifacts:
   swde_auto_zip:
     target_dir: datasets/swde/raw_html_zips
     type: file
-    url: https://huggingface.co/datasets/vinhvinhit/web-ie-raw-html/resolve/main/swde/auto.zip
+    url: https://huggingface.co/datasets/vinhvinhit/web-ie-raw-html/blob/main/auto_html.zip
     sha1: <PUT-SHA1>
 ```
 
