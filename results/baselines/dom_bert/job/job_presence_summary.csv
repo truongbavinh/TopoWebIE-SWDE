@@ -1,0 +1,4 @@
+seed,mode,mean_title_presence,mean_company_presence,mean_location_presence,mean_date_presence,mean_all4_presence
+42,GOLD,99.95,91.92,89.45,99.48,80.95
+43,GOLD,99.93,92.37,88.72,99.55,80.67
+44,GOLD,99.95,92.38,89.22,99.40,81.07
