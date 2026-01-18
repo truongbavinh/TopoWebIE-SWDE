@@ -1,0 +1,2 @@
+domain,seeds,mean_model,mean_price,mean_manufacturer,mean_all3,std_model,std_price,std_manufacturer,std_all3,n_files_note
+Camera,"42,43,44",99.83,99.75,90.58,90.28,0.16,0.00,0.75,0.80,Presence on test files with gold; MODEL/PRICE/MANUFACTURER + all3
