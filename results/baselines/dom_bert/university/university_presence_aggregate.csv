@@ -1,0 +1,2 @@
+domain,seeds,mean_name,mean_website,mean_phone,mean_type,mean_all4,std_name,std_website,std_phone,std_type,std_all4,note
+University,"42,43,44",99.97,99.33,100.00,99.99,99.20,0.02,0.07,0.00,0.01,Presence on test files with gold; NAME/WEBSITE/PHONE/TYPE + ALL4
