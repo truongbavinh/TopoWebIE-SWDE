@@ -1,0 +1,2 @@
+domain,seeds,mean_title,mean_authors,mean_isbn,mean_publisher,mean_pubdate,mean_all5,std_title,std_authors,std_isbn,std_publisher,std_pubdate,std_all5,note
+Book,"42,43,44",100.00,99.87,99.99,98.09,88.53,88.09,0.00,0.04,0.01,0.15,0.29,0.33,Presence on test files with gold; TITLE/AUTHORS/ISBN_13/PUBLISHER/PUBLICATION_DATE + ALL5

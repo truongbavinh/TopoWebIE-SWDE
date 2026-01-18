@@ -1,0 +1,4 @@
+seed,mean_title_presence,mean_authors_presence,mean_isbn_presence,mean_publisher_presence,mean_pubdate_presence,mean_all5_presence
+42,100.00,99.87,100.00,97.95,88.13,87.63
+43,100.00,99.83,99.98,98.01,88.62,88.22
+44,100.00,99.92,100.00,98.30,88.83,88.41
