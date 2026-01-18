@@ -1,0 +1,2 @@
+domain,seeds,mean_name,mean_team,mean_height,mean_weight,mean_all4,std_name,std_team,std_height,std_weight,std_all4,note
+Nbaplayer,"42,43,44",100.00,99.97,100.00,99.90,99.87,0.00,0.04,0.00,0.10,0.10,Presence on test files with gold; NAME/TEAM/HEIGHT/WEIGHT + ALL4
