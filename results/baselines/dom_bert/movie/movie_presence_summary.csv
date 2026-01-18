@@ -1,0 +1,4 @@
+seed,mean_title_presence,mean_director_presence,mean_genre_presence,mean_mpaa_presence,mean_all4_presence
+42,100.00,95.04,90.49,98.12,84.16
+43,100.00,94.46,91.49,98.25,84.71
+44,100.00,96.61,90.96,98.37,86.31

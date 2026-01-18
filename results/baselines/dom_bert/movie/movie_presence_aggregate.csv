@@ -1,0 +1,2 @@
+domain,seeds,mean_title,mean_director,mean_genre,mean_mpaa,mean_all4,std_title,std_director,std_genre,std_mpaa,std_all4,note
+Movie,"42,43,44",100.00,95.37,90.98,98.25,85.06,0.00,0.91,0.41,0.10,0.91,Presence on test files with gold; TITLE/DIRECTOR/GENRE/MPAA + ALL4
