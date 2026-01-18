@@ -1,0 +1,2 @@
+domain,seeds,mean_model,mean_price,mean_engine,mean_fuel,mean_all4,std_model,std_price,std_engine,std_fuel,std_all4,note
+Auto,"42,43,44",100.00,99.93,92.29,99.14,91.63,0.00,0.01,0.28,0.05,0.26,Presence on test files with gold; MODEL/PRICE/ENGINE/FUEL + ALL4
