@@ -1,0 +1,4 @@
+seed,mean_name_presence,mean_address_presence,mean_phone_presence,mean_cuisine_presence,mean_all4_presence
+42,100.00,99.95,99.90,95.88,95.72
+43,100.00,99.93,99.88,95.92,95.72
+44,100.00,99.95,99.68,96.25,95.88

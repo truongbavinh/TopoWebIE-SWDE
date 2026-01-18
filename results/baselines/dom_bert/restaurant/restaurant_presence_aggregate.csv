@@ -1,0 +1,2 @@
+domain,seeds,mean_name,mean_address,mean_phone,mean_cuisine,mean_all4,std_name,std_address,std_phone,std_cuisine,std_all4,note
+Restaurant,"42,43,44",100.00,99.94,99.82,96.02,95.77,0.00,0.01,0.10,0.17,Presence on test files with gold; NAME/ADDRESS/PHONE/CUISINE + ALL4
