@@ -1,5 +1,5 @@
 # SWDE Web-IE Benchmark — TGNN + Baselines
-
+> Authors: Ba-Vinh Truong, Phu Pham, Loan T.T. Nguyen.<br>
 This repository provides a **reproducible benchmark** for **Web Information Extraction (IE)** on the **SWDE** dataset (8 domains, 80 sites), featuring our **Topology-Aware GNN (TGNN) + BERT** and three baselines (**GCN+BERT**, **Llama-3.1-8B-Instruct**, **Mistral-7B-Instruct-v0.2**).
 
 > **Raw HTML** is hosted externally due to size. See **Datasets** below.
